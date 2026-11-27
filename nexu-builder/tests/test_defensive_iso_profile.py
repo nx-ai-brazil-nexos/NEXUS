@@ -32,9 +32,11 @@ class DefensiveIsoProfileTests(unittest.TestCase):
         included = {"apparmor", "clamav", "lynis", "suricata", "yara"}
         self.assertTrue(included.issubset(packages), included - packages)
 
-    def test_selects_suricata_from_official_bookworm_backports(self):
+    def test_selects_suricata_and_dependency_from_official_bookworm_backports(self):
         packages = PACKAGE_LIST.read_text(encoding="utf-8").split()
-        self.assertIn("suricata/bookworm-backports", packages)
+        self.assertTrue(
+            {"libhtp2/bookworm-backports", "suricata/bookworm-backports"}.issubset(packages)
+        )
 
 
 if __name__ == "__main__":
