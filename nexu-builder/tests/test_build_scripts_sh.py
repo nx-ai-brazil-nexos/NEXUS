@@ -173,8 +173,6 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         self.assertEqual(args[args.index("--security") + 1], "false")
         self.assertEqual(args[args.index("--firmware-chroot") + 1], "false")
         self.assertEqual(args[args.index("--firmware-binary") + 1], "false")
-        self.assertEqual(args[args.index("--chroot-squashfs-compression-type") + 1], "zstd")
-        self.assertEqual(args[args.index("--chroot-squashfs-compression-level") + 1], "19")
         security_source = (
             "deb https://security.debian.org/debian-security bookworm-security "
             "main contrib non-free non-free-firmware"
@@ -214,6 +212,29 @@ class MksquashfsWrapperTests(ScriptTestCase):
 
     def test_enforces_zstd_level_and_block_size(self):
         result = self.run_wrapper(["-noappend", "rootfs.squashfs", "rootfs"])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(
+            self.args_file.read_text(encoding="utf-8").splitlines(),
+            [
+                "-noappend",
+                "rootfs.squashfs",
+                "rootfs",
+                "-comp",
+                "zstd",
+                "-Xcompression-level",
+                "19",
+                "-b",
+                "1M",
+            ],
+        )
+
+    def test_replaces_conflicting_live_build_compression_options(self):
+        result = self.run_wrapper([
+            "-comp", "xz",
+            "-Xcompression-level", "7",
+            "-b", "128K",
+            "-noappend", "rootfs.squashfs", "rootfs",
+        ])
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(
             self.args_file.read_text(encoding="utf-8").splitlines(),
