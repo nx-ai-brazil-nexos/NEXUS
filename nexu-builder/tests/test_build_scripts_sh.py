@@ -173,6 +173,8 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         self.assertEqual(args[args.index("--security") + 1], "false")
         self.assertEqual(args[args.index("--firmware-chroot") + 1], "false")
         self.assertEqual(args[args.index("--firmware-binary") + 1], "false")
+        self.assertEqual(args[args.index("--chroot-squashfs-compression-type") + 1], "zstd")
+        self.assertEqual(args[args.index("--chroot-squashfs-compression-level") + 1], "19")
         security_source = (
             "deb https://security.debian.org/debian-security bookworm-security "
             "main contrib non-free non-free-firmware"
