@@ -87,11 +87,8 @@ echo "Configuring Debian live-build..."
 lb config
 
 if [ "${NEXU_BUILD_WRAPPED:-0}" = "1" ]; then
-    echo "Preparing the build chroot to create zstd SquashFS images..."
-    lb bootstrap
-    lb chroot
-    install -D -m 0755 "$PROJECT_ROOT/nexu-builder/bin/mksquashfs" \
-        "$SCRIPT_DIR/chroot/usr/local/bin/mksquashfs"
+    PATH="$PROJECT_ROOT/nexu-builder/bin:$PATH"
+    export PATH
 fi
 
 echo "Building ISO; network access and at least 20 GB free space are recommended..."

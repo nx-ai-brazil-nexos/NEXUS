@@ -279,6 +279,16 @@ class IsoBuildScriptTests(ScriptTestCase):
 
     script = REPO / "iso" / "build.sh"
 
+    def test_wrapped_build_uses_wrapper_without_preparing_chroot(self):
+        source = self.script.read_text(encoding="utf-8")
+        wrapped_setup = source.split(
+            'if [ "${NEXU_BUILD_WRAPPED:-0}" = "1" ]; then', 1
+        )[1].split("\nfi", 1)[0]
+
+        self.assertIn('PATH="$PROJECT_ROOT/nexu-builder/bin:$PATH"', wrapped_setup)
+        self.assertNotIn("lb bootstrap", wrapped_setup)
+        self.assertNotIn("lb chroot", wrapped_setup)
+
     def test_requires_root(self):
         self.write_stub("dirname", DIRNAME_STUB)
         self.write_stub("id", "printf '1000\\n'")
