@@ -7,7 +7,10 @@ PACKAGE_LIST = PROJECT_ROOT / "iso" / "config" / "package-lists" / "nexus.list.c
 
 class DefensiveIsoProfileTests(unittest.TestCase):
     def test_excludes_intrusion_packages(self):
-        packages = set(PACKAGE_LIST.read_text(encoding="utf-8").split())
+        packages = {
+            package.split("/", maxsplit=1)[0]
+            for package in PACKAGE_LIST.read_text(encoding="utf-8").split()
+        }
         excluded = {
             "aircrack-ng",
             "ettercap-text-only",
@@ -22,9 +25,16 @@ class DefensiveIsoProfileTests(unittest.TestCase):
         self.assertTrue(excluded.isdisjoint(packages), excluded & packages)
 
     def test_includes_defensive_tools(self):
-        packages = set(PACKAGE_LIST.read_text(encoding="utf-8").split())
+        packages = {
+            package.split("/", maxsplit=1)[0]
+            for package in PACKAGE_LIST.read_text(encoding="utf-8").split()
+        }
         included = {"apparmor", "clamav", "lynis", "suricata", "yara"}
         self.assertTrue(included.issubset(packages), included - packages)
+
+    def test_selects_suricata_from_official_bookworm_backports(self):
+        packages = PACKAGE_LIST.read_text(encoding="utf-8").split()
+        self.assertIn("suricata/bookworm-backports", packages)
 
 
 if __name__ == "__main__":

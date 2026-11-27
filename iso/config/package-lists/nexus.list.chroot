@@ -14,7 +14,7 @@ network-manager
 network-manager-gnome
 firefox-esr
 lynis
-suricata
+suricata/bookworm-backports
 yara
 ca-certificates
 curl

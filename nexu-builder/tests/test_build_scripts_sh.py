@@ -178,6 +178,11 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         for stage in ("chroot", "binary"):
             source_file = REPO / "iso" / "config" / "archives" / f"debian-security.list.{stage}"
             self.assertEqual(source_file.read_text(encoding="utf-8").strip(), security_source)
+            backports_file = REPO / "iso" / "config" / "archives" / f"debian-backports.list.{stage}"
+            self.assertEqual(
+                backports_file.read_text(encoding="utf-8").strip(),
+                "deb https://deb.debian.org/debian bookworm-backports main",
+            )
 
 
 class MksquashfsWrapperTests(ScriptTestCase):
