@@ -275,7 +275,7 @@ class IsoBuildScriptTests(ScriptTestCase):
         self.write_stub("dirname", DIRNAME_STUB)
         self.write_stub("id", "printf '0\\n'")
         self.write_placeholder_stubs(
-            "lb", "debootstrap", "sha256sum", "find", "install", "chmod",
+            "lb", "grep-aptavail", "debootstrap", "sha256sum", "find", "install", "chmod",
             "git", "node", "npm", "cp", "perl",
         )
         self.write_stub("dpkg", "printf 'arm64\\n'")

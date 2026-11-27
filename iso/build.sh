@@ -14,7 +14,7 @@ fi
 
 nexus_require_root 'This build needs root privileges: sudo sh ./build.sh' || exit 1
 
-if ! nexus_require_commands lb debootstrap sha256sum find install chmod dpkg git node npm cp perl; then
+if ! nexus_require_commands lb grep-aptavail debootstrap sha256sum find install chmod dpkg git node npm cp perl; then
     echo "See README.md for Debian live-build dependencies." >&2
     exit 1
 fi

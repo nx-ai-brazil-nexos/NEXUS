@@ -27,7 +27,7 @@ Run `nexus-setup/NexusDesktopOS-Security-Setup-2026.10.exe`, select a folder on 
 
 The previous installer remains [NexusOS-13.7.0-amd64.iso](./iso/NexusOS-13.7.0-amd64.iso). Build the defensive live desktop as `iso/NexusDesktopOS-Security-2026.11-amd64.hybrid.iso` on an amd64 Debian host with at least 20 GB free space. The ISO release version is recorded in [`iso/VERSION`](./iso/VERSION), and each build writes a SHA-256 sidecar and build-information file beside the ISO.
 
-To build the full desktop, initialize submodules and install `live-build`, `debian-archive-keyring`, `squashfs-tools`, `syslinux-common`, `xorriso`, `perl`, `git`, `nodejs`, and `npm`, then run `sudo sh ./nexu-builder/build-iso.sh` from the project root. This requires an amd64 Linux host, root privileges, and network access. For the smaller network installer instead, keep the verified base image at `iso/base/debian-13.7.0-amd64-netinst.iso` and run:
+To build the full desktop, initialize submodules and install `live-build`, `debian-archive-keyring`, `dctrl-tools`, `squashfs-tools`, `syslinux-common`, `xorriso`, `perl`, `git`, `nodejs`, and `npm`, then run `sudo sh ./nexu-builder/build-iso.sh` from the project root. This requires an amd64 Linux host, root privileges, and network access. For the smaller network installer instead, keep the verified base image at `iso/base/debian-13.7.0-amd64-netinst.iso` and run:
 
 ```sh
 cd iso
