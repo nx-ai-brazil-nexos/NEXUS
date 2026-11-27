@@ -149,6 +149,53 @@ class BuildIsoScriptTests(ScriptTestCase):
         self.assertIn("Missing required command: lb", result.stderr)
 
 
+class MksquashfsWrapperTests(ScriptTestCase):
+    """nexu-builder/bin/mksquashfs -- enforce live filesystem settings."""
+
+    script = REPO / "nexu-builder" / "bin" / "mksquashfs"
+
+    def setUp(self):
+        super().setUp()
+        self.args_file = self.root / "mksquashfs-args.txt"
+        self.real_mksquashfs = self.write_stub(
+            "real-mksquashfs",
+            'printf "%s\\n" "$@" > "$NEXU_ARGS_FILE"',
+        )
+
+    def run_wrapper(self, args):
+        return self.run_script(
+            args=args,
+            path=str(self.stub),
+            env_extra={
+                "NEXU_REAL_MKSQUASHFS": posix(self.real_mksquashfs),
+                "NEXU_ARGS_FILE": posix(self.args_file),
+            },
+        )
+
+    def test_enforces_zstd_level_and_block_size(self):
+        result = self.run_wrapper(["-noappend", "rootfs.squashfs", "rootfs"])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(
+            self.args_file.read_text(encoding="utf-8").splitlines(),
+            [
+                "-noappend",
+                "rootfs.squashfs",
+                "rootfs",
+                "-comp",
+                "zstd",
+                "-Xcompression-level",
+                "19",
+                "-b",
+                "1M",
+            ],
+        )
+
+    def test_help_options_are_passed_through_unchanged(self):
+        result = self.run_wrapper(["-version"])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.args_file.read_text(encoding="utf-8").splitlines(), ["-version"])
+
+
 class IsoBuildScriptTests(ScriptTestCase):
     """iso/build.sh -- guards, including the dependency hint."""
 

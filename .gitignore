@@ -3,6 +3,8 @@
 **/obj/
 *.user
 .vs/
+!nexu-builder/bin/
+!nexu-builder/bin/mksquashfs
 
 # Test results
 TestResults/
