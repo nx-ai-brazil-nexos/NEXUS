@@ -5,6 +5,8 @@
 .vs/
 !nexu-builder/bin/
 !nexu-builder/bin/mksquashfs
+!nexu-builder/overlay/usr/local/bin/
+!nexu-builder/overlay/usr/local/bin/*
 
 # Test results
 TestResults/

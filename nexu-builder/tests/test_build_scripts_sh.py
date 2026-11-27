@@ -196,6 +196,23 @@ class MksquashfsWrapperTests(ScriptTestCase):
         self.assertEqual(self.args_file.read_text(encoding="utf-8").splitlines(), ["-version"])
 
 
+class OpenJarvisChatScriptTests(ScriptTestCase):
+    """overlay/usr/local/bin/nexus-openjarvis-chat -- launch the local chat."""
+
+    script = REPO / "nexu-builder" / "overlay" / "usr" / "local" / "bin" / "nexus-openjarvis-chat"
+
+    def test_runs_jarvis_when_installed(self):
+        self.write_stub("jarvis", 'printf "OpenJarvis started\\n"')
+        result = self.run_script(path=str(self.stub))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout.strip(), "OpenJarvis started")
+
+    def test_reports_missing_jarvis_installation(self):
+        result = self.run_script(path=str(self.stub))
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("OpenJarvis is not installed.", result.stderr)
+
+
 class IsoBuildScriptTests(ScriptTestCase):
     """iso/build.sh -- guards, including the dependency hint."""
 
