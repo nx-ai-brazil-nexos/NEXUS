@@ -165,11 +165,17 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         for option, mirror in (
             ("--mirror-bootstrap", "https://deb.debian.org/debian/"),
             ("--mirror-chroot", "https://deb.debian.org/debian/"),
-            ("--mirror-chroot-security", "https://security.debian.org/"),
             ("--mirror-binary", "https://deb.debian.org/debian/"),
-            ("--mirror-binary-security", "https://security.debian.org/"),
         ):
             self.assertEqual(args[args.index(option) + 1], mirror)
+        self.assertEqual(args[args.index("--security") + 1], "false")
+        security_source = (
+            "deb https://security.debian.org/debian-security bookworm-security "
+            "main contrib non-free non-free-firmware"
+        )
+        for stage in ("chroot", "binary"):
+            source_file = REPO / "iso" / "config" / "archives" / f"debian-security.list.{stage}"
+            self.assertEqual(source_file.read_text(encoding="utf-8").strip(), security_source)
 
 
 class MksquashfsWrapperTests(ScriptTestCase):

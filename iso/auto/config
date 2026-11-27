@@ -8,10 +8,9 @@ lb config noauto \
   --distribution bookworm \
   --mirror-bootstrap "https://deb.debian.org/debian/" \
   --mirror-chroot "https://deb.debian.org/debian/" \
-  --mirror-chroot-security "https://security.debian.org/" \
   --mirror-binary "https://deb.debian.org/debian/" \
-  --mirror-binary-security "https://security.debian.org/" \
   --archive-areas "main contrib non-free non-free-firmware" \
+  --security false \
   --binary-images iso-hybrid \
   --debian-installer false \
   --bootappend-live "boot=live components username=nexus hostname=nexus locales=pt_BR.UTF-8 keyboard-layouts=br" \
