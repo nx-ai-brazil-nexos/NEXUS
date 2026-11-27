@@ -161,6 +161,8 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         args = args_file.read_text(encoding="utf-8").splitlines()
         self.assertIn("--ignore-system-defaults", args)
+        self.assertIn("--build-with-chroot", args)
+        self.assertEqual(args[args.index("--build-with-chroot") + 1], "false")
         self.assertEqual(args[args.index("--mode") + 1], "debian")
         for option, mirror in (
             ("--mirror-bootstrap", "https://deb.debian.org/debian/"),

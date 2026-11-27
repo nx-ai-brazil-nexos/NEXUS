@@ -4,6 +4,7 @@ set -eu
 
 lb config noauto \
   --ignore-system-defaults \
+  --build-with-chroot false \
   --mode debian \
   --distribution bookworm \
   --mirror-bootstrap "https://deb.debian.org/debian/" \
