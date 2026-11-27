@@ -149,6 +149,29 @@ class BuildIsoScriptTests(ScriptTestCase):
         self.assertIn("Missing required command: lb", result.stderr)
 
 
+class LiveBuildAutoConfigTests(ScriptTestCase):
+    """iso/auto/config -- use Debian mirrors even on Ubuntu runners."""
+
+    script = REPO / "iso" / "auto" / "config"
+
+    def test_selects_debian_mode_and_mirrors(self):
+        args_file = self.root / "lb-args.txt"
+        self.write_stub("lb", 'printf "%s\\n" "$@" > "$LB_ARGS_FILE"')
+        result = self.run_script(env_extra={"LB_ARGS_FILE": posix(args_file)})
+        self.assertEqual(result.returncode, 0, result.stderr)
+        args = args_file.read_text(encoding="utf-8").splitlines()
+        self.assertIn("--ignore-system-defaults", args)
+        self.assertEqual(args[args.index("--mode") + 1], "debian")
+        for option, mirror in (
+            ("--mirror-bootstrap", "https://deb.debian.org/debian/"),
+            ("--mirror-chroot", "https://deb.debian.org/debian/"),
+            ("--mirror-chroot-security", "https://security.debian.org/"),
+            ("--mirror-binary", "https://deb.debian.org/debian/"),
+            ("--mirror-binary-security", "https://security.debian.org/"),
+        ):
+            self.assertEqual(args[args.index(option) + 1], mirror)
+
+
 class MksquashfsWrapperTests(ScriptTestCase):
     """nexu-builder/bin/mksquashfs -- enforce live filesystem settings."""
 

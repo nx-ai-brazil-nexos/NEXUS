@@ -3,7 +3,14 @@
 set -eu
 
 lb config noauto \
+  --ignore-system-defaults \
+  --mode debian \
   --distribution bookworm \
+  --mirror-bootstrap "https://deb.debian.org/debian/" \
+  --mirror-chroot "https://deb.debian.org/debian/" \
+  --mirror-chroot-security "https://security.debian.org/" \
+  --mirror-binary "https://deb.debian.org/debian/" \
+  --mirror-binary-security "https://security.debian.org/" \
   --archive-areas "main contrib non-free non-free-firmware" \
   --binary-images iso-hybrid \
   --debian-installer false \
