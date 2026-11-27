@@ -169,6 +169,8 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         ):
             self.assertEqual(args[args.index(option) + 1], mirror)
         self.assertEqual(args[args.index("--security") + 1], "false")
+        self.assertEqual(args[args.index("--firmware-chroot") + 1], "false")
+        self.assertEqual(args[args.index("--firmware-binary") + 1], "false")
         security_source = (
             "deb https://security.debian.org/debian-security bookworm-security "
             "main contrib non-free non-free-firmware"

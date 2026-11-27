@@ -23,3 +23,10 @@ nano
 locales
 keyboard-configuration
 fonts-dejavu-core
+# Explicit common hardware firmware replaces live-build's obsolete Contents scan.
+firmware-linux
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+firmware-brcm80211
+firmware-amd-graphics
