@@ -70,14 +70,18 @@ class InstallOpenJarvisTests(unittest.TestCase):
         self.stub.mkdir()
         self.home = self.root / "home"
         self.home.mkdir()
-        (self.stub / "curl").write_text(CURL_STUB, encoding="utf-8")
+        curl_stub = self.stub / "curl"
+        curl_stub.write_text(CURL_STUB, encoding="utf-8")
+        curl_stub.chmod(0o755)
 
     def tearDown(self):
         self.temporary.cleanup()
 
     def run_script(self, answer, with_jarvis=True):
         if with_jarvis:
-            (self.stub / "jarvis").write_text(JARVIS_STUB, encoding="utf-8")
+            jarvis_stub = self.stub / "jarvis"
+            jarvis_stub.write_text(JARVIS_STUB, encoding="utf-8")
+            jarvis_stub.chmod(0o755)
         env = dict(os.environ)
         env["PATH"] = tool_path(self.stub)
         env["HOME"] = str(self.home)

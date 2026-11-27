@@ -78,6 +78,7 @@ class ScriptTestCase(unittest.TestCase):
     def write_stub(self, name, body):
         path = self.stub / name
         path.write_text("#!/bin/sh\n" + body.rstrip("\n") + "\n", encoding="utf-8", newline="\n")
+        path.chmod(0o755)
         return path
 
     def write_placeholder_stubs(self, *names):
