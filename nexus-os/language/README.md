@@ -21,8 +21,9 @@ equilíbrio e coesão dos argumentos.
 ## Símbolo de harmonia
 
 O símbolo mínimo da linguagem é o token único de menor volume (1 caractere) e menor valor que
-satisfaz a condição harmônica (valor perfeito `6` como base de harmonização). O token escolhido é o
-`HARMONY_SYMBOL = "H"` com valor atômico `6` (número perfeito), minimizando tamanho e valor.
+satisfaz a condição harmônica (valor base `6` — primeiro número perfeito — com banda harmônica
+`0..12`). O alfabeto é composto pelos tokens `A`–`F` com valores `1`–`6`, sendo o símbolo mínimo
+`HARMONY_SYMBOL = "A"` com valor atômico `1`.
 
 ## Construções
 

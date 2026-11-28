@@ -107,7 +107,7 @@ public sealed class ServiceProcessesTests
     }
 
     private static ProcessStartInfo LongRunningProcess() =>
-        ServiceProcesses.CreateHidden("cmd.exe", "/c ping -n 60 127.0.0.1 >nul", Path.GetTempPath());
+        ServiceProcesses.CreateHidden("powershell.exe", "-NoProfile -Command \"Start-Sleep -Seconds 60\"", Path.GetTempPath());
 
     private static int ReserveClosedPort()
     {

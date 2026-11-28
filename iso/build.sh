@@ -39,6 +39,10 @@ chmod +x "$SCRIPT_DIR/auto/config"
 chmod +x "$SCRIPT_DIR"/config/hooks/live/*.hook.chroot
 install -D -m 0644 "$PROJECT_ROOT/nexus-os/security-center.html" \
     "$SCRIPT_DIR/config/includes.chroot/usr/share/nexus-os/index.html"
+if [ -f "$PROJECT_ROOT/nexus-os/index.html" ]; then
+    install -D -m 0644 "$PROJECT_ROOT/nexus-os/index.html" \
+        "$SCRIPT_DIR/config/includes.chroot/usr/share/nexus-os/workspace.html"
+fi
 install -D -m 0644 "$PROJECT_ROOT/nexus-os/nexus-desktopos-wallpaper.svg" \
     "$SCRIPT_DIR/config/includes.chroot/usr/share/backgrounds/nexus-desktopos.svg"
 install -D -m 0644 "$PROJECT_ROOT/sat_bench.py" \

@@ -1,5 +1,7 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import errno
 import json
+import os
 import random
 import threading
 import time
@@ -8,7 +10,9 @@ import webbrowser
 from urllib.parse import parse_qs, urlparse
 
 HOST = "127.0.0.1"
-PORT = 8765
+DEFAULT_PORT = 8765
+FALLBACK_PORT = 8767
+PORT = int(os.environ.get("SATURN_PORT", str(DEFAULT_PORT)))
 MAX_SESSIONS = 3
 MAX_VARIABLES = 50
 MAX_TSP_CITIES = 11
@@ -453,9 +457,28 @@ class Handler(BaseHTTPRequestHandler):
         print("%s - %s" % (self.address_string(), fmt % args))
 
 
+def bind_server(
+    host: str = HOST,
+    port: int | None = None,
+    fallback_port: int = FALLBACK_PORT,
+    server_factory=ThreadingHTTPServer,
+) -> tuple[ThreadingHTTPServer, int]:
+    """Bind the loopback Saturn HTTP server, falling back when default port 8765 is busy."""
+    explicit_port = "SATURN_PORT" in os.environ or port is not None
+    target_port = PORT if port is None else port
+    try:
+        server = server_factory((host, target_port), Handler)
+        return server, target_port
+    except OSError as exc:
+        if explicit_port or target_port != DEFAULT_PORT or exc.errno not in (errno.EADDRINUSE, 10048, 10013):
+            raise
+        server = server_factory((host, fallback_port), Handler)
+        return server, fallback_port
+
+
 if __name__ == "__main__":
-    url = f"http://{HOST}:{PORT}/?autostart=1"
-    server = ThreadingHTTPServer((HOST, PORT), Handler)
+    server, active_port = bind_server()
+    url = f"http://{HOST}:{active_port}/?autostart=1"
     print(f"Benchmark e painel local: {url}", flush=True)
     print("Acesso limitado a este computador (127.0.0.1). Feche com Ctrl+C.", flush=True)
     threading.Timer(0.8, lambda: webbrowser.open(url)).start()
