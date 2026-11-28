@@ -183,7 +183,7 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
             backports_file = REPO / "iso" / "config" / "archives" / f"debian-backports.list.{stage}"
             self.assertEqual(
                 backports_file.read_text(encoding="utf-8").strip(),
-                "deb https://deb.debian.org/debian bookworm-backports main",
+                "deb http://deb.debian.org/debian bookworm-backports main",
             )
 
 

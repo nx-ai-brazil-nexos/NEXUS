@@ -10,6 +10,11 @@ lb config noauto \
   --mirror-bootstrap "https://deb.debian.org/debian/" \
   --mirror-chroot "https://deb.debian.org/debian/" \
   --mirror-binary "https://deb.debian.org/debian/" \
+  --backports true \
+  --parent-mirror-chroot-backports "http://deb.debian.org/debian/" \
+  --parent-mirror-binary-backports "http://deb.debian.org/debian/" \
+  --mirror-chroot-backports "http://deb.debian.org/debian/" \
+  --mirror-binary-backports "http://deb.debian.org/debian/" \
   --archive-areas "main contrib non-free non-free-firmware" \
   --security false \
   --binary-images iso-hybrid \
