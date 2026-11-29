@@ -119,24 +119,56 @@ cat > /mnt/etc/nexus-os/personality.json <<'EOF'
 }
 EOF
 
-# --- 7. Bootloader NEXUS (animação -> login) ---
+# --- 7. Bootloader NEXUS (BIOS + EFI) ---
 log "[6/6] Configurando bootloader NEXUS..."
 mkdir -p /mnt/boot/efi/EFI/NEXUS
+mkdir -p /mnt/boot/grub
 
 cat > /mnt/boot/efi/EFI/NEXUS/startup.nsh <<'EOF'
-echo "NEXUS OS bootloader v${NEXUS_VERSION}"
+echo "NEXUS OS bootloader v2026.11"
 echo "Iniciando animacao de entrada..."
 echo "Acesse a tela de login apos a animacao."
-boot\vmlinuz-nexus initrd=\boot\initramfs-nexus.img boot=nexus locales=pt_BR.UTF-8 keyboard-layouts=br
+\boot\vmlinuz-nexus initrd=\boot\initramfs-nexus.img boot=nexus locales=pt_BR.UTF-8 keyboard-layouts=br
 EOF
 
 cat > /mnt/boot/efi/EFI/NEXUS/splash.txt <<'EOF'
 NEXUS OS - Sistema operacional do futuro
-Versao: ${NEXUS_VERSION}
+Versao: 2026.11
 Linguagem nativa: NHL (NEXUS Harmony Language)
 Criptografia de login: ChaCha20-Poly1305 (stream cipher)
 Hostname: nexus
 EOF
+
+# GRUB config (BIOS/UEFI)
+cat > /mnt/boot/grub/grub.cfg <<GRUB
+set default=0
+set timeout=1
+menuentry "NEXUS OS ${NEXUS_VERSION}" {
+    linux /boot/vmlinuz-nexus root=${ROOT_PART} ro quiet boot=nexus locales=pt_BR.UTF-8 keyboard-layouts=br
+    initrd /boot/initrd-nexus.img
+}
+GRUB
+
+# Install BIOS bootloader when possible
+if command -v grub-install >/dev/null 2>&1; then
+    grub-install --target=i386-pc --boot-directory=/mnt/boot "${TARGET_DISK}" || log "AVISO: grub-install BIOS falhou"
+elif command -v grub2-install >/dev/null 2>&1; then
+    grub2-install --target=i386-pc --boot-directory=/mnt/boot "${TARGET_DISK}" || log "AVISO: grub2-install BIOS falhou"
+else
+    log "AVISO: grub-install nao encontrado; tentando syslinux/extlinux"
+    if command -v extlinux >/dev/null 2>&1; then
+        extlinux --install /mnt/boot || true
+        dd if=/usr/lib/EXTLINUX/mbr.bin of="${TARGET_DISK}" bs=440 count=1 conv=notrunc 2>/dev/null || \
+        dd if=/usr/lib/syslinux/mbr/mbr.bin of="${TARGET_DISK}" bs=440 count=1 conv=notrunc 2>/dev/null || true
+        cat > /mnt/boot/extlinux.conf <<EXT
+DEFAULT nexus
+TIMEOUT 10
+LABEL nexus
+  KERNEL /boot/vmlinuz-nexus
+  APPEND initrd=/boot/initrd-nexus.img root=${ROOT_PART} ro quiet
+EXT
+    fi
+fi
 
 # --- Primeiro boot: animacao + login criptografado ---
 cat > /mnt/etc/nexus-os/firstboot.service <<'EOF'
