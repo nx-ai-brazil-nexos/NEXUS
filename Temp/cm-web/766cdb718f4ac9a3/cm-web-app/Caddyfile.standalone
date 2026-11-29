@@ -1,0 +1,27 @@
+{
+	auto_https off
+	admin off
+	frankenphp {
+		php_ini display_errors Off
+		php_ini display_startup_errors Off
+		php_ini error_reporting 24575
+		php_ini log_errors On
+	}
+}
+
+http://:45231 {
+	bind 127.0.0.1
+	root * C:/Users/Salles/AppData/Local/Temp/cm-web/766cdb718f4ac9a3/cm-web-app
+	encode gzip zstd
+
+	@denied path /data/* /lib/* /scraper/* /template/* /oracles/* /docs/* /docker/* /extra/* /resolve/* /.git/* /standalone/*
+	handle @denied {
+		respond "Forbidden" 403
+	}
+
+	# Extensionless PHP support (/web -> /web.php) + directory index.
+	try_files {path} {path}/index.php {path}.php =404
+
+	php_server
+	file_server
+}

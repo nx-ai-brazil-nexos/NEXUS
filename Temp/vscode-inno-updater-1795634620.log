@@ -1,0 +1,56 @@
+Nov 25 16:23:40.533 INFO Starting: D:\Microsoft VS Code\Code.exe, true, Atualizando o Visual Studio Code...
+Nov 25 16:23:40.541 INFO Inno Updater v0.26.0
+Nov 25 16:23:40.542 INFO Starting update, silent = true
+Nov 25 16:23:40.766 INFO Starting rename process: code_path="D:\\Microsoft VS Code\\Code.exe", old_exe_path="D:\\Microsoft VS Code\\old_Code.exe", new_exe_path="D:\\Microsoft VS Code\\new_Code.exe"
+Nov 25 16:23:40.767 INFO Found new executable: "D:\\Microsoft VS Code\\new_Code.exe"
+Nov 25 16:23:40.767 INFO Processing bin directory: "D:\\Microsoft VS Code\\bin"
+Nov 25 16:23:40.784 INFO Found new bin file: "D:\\Microsoft VS Code\\bin\\new_code"
+Nov 25 16:23:41.143 INFO Renaming current to old: "D:\\Microsoft VS Code\\bin\\code" -> "D:\\Microsoft VS Code\\bin\\old_code"
+Nov 25 16:23:41.147 INFO Renaming new to current: "D:\\Microsoft VS Code\\bin\\new_code" -> "D:\\Microsoft VS Code\\bin\\code"
+Nov 25 16:23:41.147 INFO Found new bin file: "D:\\Microsoft VS Code\\bin\\new_code-tunnel.exe"
+Nov 25 16:23:41.147 INFO Renaming current to old: "D:\\Microsoft VS Code\\bin\\code-tunnel.exe" -> "D:\\Microsoft VS Code\\bin\\old_code-tunnel.exe"
+Nov 25 16:23:41.149 INFO Renaming new to current: "D:\\Microsoft VS Code\\bin\\new_code-tunnel.exe" -> "D:\\Microsoft VS Code\\bin\\code-tunnel.exe"
+Nov 25 16:23:41.149 INFO Found new bin file: "D:\\Microsoft VS Code\\bin\\new_code.cmd"
+Nov 25 16:23:41.150 INFO Renaming current to old: "D:\\Microsoft VS Code\\bin\\code.cmd" -> "D:\\Microsoft VS Code\\bin\\old_code.cmd"
+Nov 25 16:23:41.151 INFO Renaming new to current: "D:\\Microsoft VS Code\\bin\\new_code.cmd" -> "D:\\Microsoft VS Code\\bin\\code.cmd"
+Nov 25 16:23:41.152 INFO Bin directory processing complete. Successfully renamed 3 files
+Nov 25 16:23:41.174 INFO Found 8 process candidates named Code.exe, verifying their executable paths
+Nov 25 16:23:41.174 INFO Found D:\Microsoft VS Code\Code.exe running as pid 12596
+Nov 25 16:23:41.174 INFO Captured Code.exe, pid 12596 for exit monitoring
+Nov 25 16:23:41.174 INFO Captured termination access for Code.exe, pid 12596
+Nov 25 16:23:41.174 INFO Found D:\Microsoft VS Code\Code.exe running as pid 13788
+Nov 25 16:23:41.174 INFO Captured Code.exe, pid 13788 for exit monitoring
+Nov 25 16:23:41.175 INFO Captured termination access for Code.exe, pid 13788
+Nov 25 16:23:41.175 INFO Found D:\Microsoft VS Code\Code.exe running as pid 13576
+Nov 25 16:23:41.175 INFO Captured Code.exe, pid 13576 for exit monitoring
+Nov 25 16:23:41.175 INFO Captured termination access for Code.exe, pid 13576
+Nov 25 16:23:41.175 INFO Found D:\Microsoft VS Code\Code.exe running as pid 10876
+Nov 25 16:23:41.175 INFO Captured Code.exe, pid 10876 for exit monitoring
+Nov 25 16:23:41.175 INFO Captured termination access for Code.exe, pid 10876
+Nov 25 16:23:41.187 INFO Code.exe, pid 11624 exited before its path could be verified, path query error: Um dispositivo conectado ao sistema não está funcionando. (os error 31)
+Nov 25 16:23:41.187 INFO Found D:\Microsoft VS Code\Code.exe running as pid 14548
+Nov 25 16:23:41.187 INFO Captured Code.exe, pid 14548 for exit monitoring
+Nov 25 16:23:41.187 INFO Captured termination access for Code.exe, pid 14548
+Nov 25 16:23:41.187 INFO Found D:\Microsoft VS Code\Code.exe running as pid 5096
+Nov 25 16:23:41.187 INFO Captured Code.exe, pid 5096 for exit monitoring
+Nov 25 16:23:41.188 INFO Captured termination access for Code.exe, pid 5096
+Nov 25 16:23:41.256 INFO Code.exe, pid 5288 exited before its path could be verified, path query error: Acesso negado. (os error 5)
+Nov 25 16:23:41.256 INFO Captured 6 running Code.exe processes: [12596, 13788, 13576, 10876, 14548, 5096]
+Nov 25 16:23:41.260 INFO Renaming current to old: "D:\\Microsoft VS Code\\Code.exe" -> "D:\\Microsoft VS Code\\old_Code.exe"
+Nov 25 16:23:41.261 INFO Renaming new to current: "D:\\Microsoft VS Code\\new_Code.exe" -> "D:\\Microsoft VS Code\\Code.exe"
+Nov 25 16:23:41.262 INFO Found new manifest file: "D:\\Microsoft VS Code\\new_Code.VisualElementsManifest.xml"
+Nov 25 16:23:41.262 INFO Renaming new to current: "D:\\Microsoft VS Code\\new_Code.VisualElementsManifest.xml" -> "D:\\Microsoft VS Code\\Code.VisualElementsManifest.xml"
+Nov 25 16:23:41.264 INFO Successfully updated manifest file
+Nov 25 16:23:41.264 INFO No proxy exe name provided, skipping proxy executable rename
+Nov 25 16:23:41.264 INFO Waiting for 6 captured Code.exe processes to exit
+Nov 25 16:23:41.264 INFO Checking if Code.exe processes are still running... (attempt 1)
+Nov 25 16:23:41.264 INFO 6 processes still running: [12596, 13788, 13576, 10876, 14548, 5096], waiting...
+Nov 25 16:23:41.764 INFO Checking if Code.exe processes are still running... (attempt 2)
+Nov 25 16:23:41.764 INFO 4 processes still running: [12596, 13788, 13576, 10876], waiting...
+Nov 25 16:23:42.264 INFO Checking if Code.exe processes are still running... (attempt 3)
+Nov 25 16:23:42.265 INFO 2 processes still running: [12596, 13788], waiting...
+Nov 25 16:23:42.765 INFO Checking if Code.exe processes are still running... (attempt 4)
+Nov 25 16:23:42.765 INFO All Code.exe processes have exited
+Nov 25 16:23:42.765 INFO cleanup_dll_files: "D:\\Microsoft VS Code\\Code.exe"
+Nov 25 16:23:42.765 INFO ffmpeg.dll not found, skipping DLL cleanup
+Nov 25 16:23:42.766 INFO Update completed successfully

@@ -1,0 +1,90 @@
+2026-11-28T23:48:55.778692Z  INFO Window attributes for id `Id(
+    1,
+)`: WindowAttributes {
+    inner_size: Some(
+        Logical(
+            LogicalSize {
+                width: 1280.0,
+                height: 720.0,
+            },
+        ),
+    ),
+    min_inner_size: None,
+    max_inner_size: None,
+    position: Some(
+        Logical(
+            LogicalPosition {
+                x: 43.0,
+                y: 0.0,
+            },
+        ),
+    ),
+    resizable: true,
+    enabled_buttons: WindowButtons(
+        CLOSE | MINIMIZE | MAXIMIZE,
+    ),
+    title: "Epic Games Launcher Setup",
+    maximized: false,
+    visible: false,
+    transparent: false,
+    blur: false,
+    decorations: false,
+    window_icon: None,
+    preferred_theme: None,
+    resize_increments: None,
+    content_protected: false,
+    window_level: Normal,
+    active: true,
+    cursor: Icon(
+        Default,
+    ),
+    parent_window: None,
+    fullscreen: None,
+    platform_specific: PlatformSpecificWindowAttributes {
+        owner: None,
+        menu: None,
+        taskbar_icon: None,
+        no_redirection_bitmap: false,
+        drag_and_drop: true,
+        skip_taskbar: false,
+        class_name: "Window Class",
+        decoration_shadow: false,
+        backdrop_type: Auto,
+        clip_children: true,
+        border_color: None,
+        title_background_color: None,
+        title_text_color: None,
+        corner_preference: None,
+    },
+}
+2026-11-28T23:48:55.801549Z  INFO system locale pt-BR resolved to catalog pt-BR
+2026-11-28T23:48:56.315802Z  INFO Uninstall confirmation: games=1 engines_and_tools=2 fab_downloads=0 fab_records=false fab_custom_dir=false unsized=3
+2026-11-28T23:48:58.815517Z  INFO Uninstall confirmed; removing RemoveSections { games: true, engines: true, fab: false }
+2026-11-28T23:48:58.816007Z  INFO Using registry-recorded install dir: C:\Users\Salles\AppData\Local\Epic Games\Launcher
+2026-11-28T23:48:58.819507Z  WARN GUI uninstall handoff failed (Espaço insuficiente no disco. (os error 112)); falling back to in-place uninstall
+2026-11-28T23:48:58.820347Z  INFO Starting uninstall from C:\Users\Salles\AppData\Local\Epic Games\Launcher
+2026-11-28T23:48:58.991298Z  INFO Uninstall plan: remove_games=true remove_engines=true remove_fab=false recorded_dirs=3 kept_dirs=0 kept_games=0 keep_game_records=false keep_fab=false
+2026-11-28T23:48:59.148628Z  INFO Removing shortcut: C:\Users\Salles\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Epic Games Launcher.lnk
+2026-11-28T23:48:59.167213Z  INFO Removing shortcut: C:\Users\Salles\Desktop\Epic Games Launcher.lnk
+2026-11-28T23:48:59.440599Z  INFO Removed game shortcut: C:\Users\Salles\Desktop\INDUSTRIA.url
+2026-11-28T23:48:59.442925Z  INFO Removed 1 game shortcut(s)
+2026-11-28T23:48:59.445304Z  INFO Unregistered URL protocol: com.epicgames.launcher:// (ours)
+2026-11-28T23:48:59.446054Z  INFO Removed HKCU\SOFTWARE\Epic Games\EOS\OverlayPath (C:\Users\Salles\AppData\Local\Epic Games\Launcher\Overlay) so EOS titles fall back to the machine-wide overlay registration
+2026-11-28T23:48:59.459114Z  INFO Withdrew the launcher's per-user .uproject association (26 values)
+2026-11-28T23:51:19.089261Z  INFO Removing Games content INDUSTRIA: C:\Users\Salles\Epic Games\INDUSTRIA
+2026-11-28T23:51:19.174650Z  INFO Removing EnginesAndTools content Twinmotion2026.1: D:\(EPICA GAMES UNREAL ENGINE) toolkit e ferramentas\Twinmotion2026.1
+2026-11-28T23:51:25.450296Z  INFO Removing EnginesAndTools content UE_5.8: D:\Nova pasta (2)\UE_5.8
+2026-11-28T23:55:57.981732Z  INFO Removed 3 of 3 content item(s), 0 failed, 141152404889 bytes, in 418517 ms
+2026-11-28T23:55:57.981958Z  INFO Removing directory: C:\Users\Salles\AppData\Local\Epic Games\Launcher
+2026-11-28T23:55:59.038989Z  WARN Could not fully remove install dir C:\Users\Salles\AppData\Local\Epic Games\Launcher (IO error: Acesso negado. (os error 5)); scheduling cleanup at next logon and continuing
+2026-11-28T23:55:59.041139Z  INFO Scheduled leftover cleanup at next logon: cmd /c rmdir /s /q "C:\Users\Salles\AppData\Local\Epic Games\Launcher"
+2026-11-28T23:55:59.042041Z  INFO Removing directory: C:\Users\Salles\AppData\Local\com.epicgames.eglv2
+2026-11-28T23:56:09.313845Z  INFO Scheduled temp-file cleanup at next logon: cmd /c del /f /q "C:\Users\Salles\AppData\Local\Temp\EpicGamesLauncher-setup.log"
+2026-11-28T23:56:09.315668Z  INFO Removing HKCU\Software\EpicGames\Unreal Engine\INSTALLDIR (written by this product)
+2026-11-28T23:56:09.315791Z  INFO Removing HKCU\Software\EpicGames\Unreal Engine\InstalledVersion (written by this product)
+2026-11-28T23:56:09.317521Z  INFO Removing HKCU\SOFTWARE\Epic Games\EpicGamesLauncher\AppDataPath (written by this product)
+2026-11-28T23:56:09.321290Z  WARN uninstall: SURVIVED install dir: C:\Users\Salles\AppData\Local\Epic Games\Launcher
+2026-11-28T23:56:09.321327Z  WARN uninstall: 1 tracked artifact(s) still present (locked leftovers, if any, clear at next logon)
+2026-11-28T23:56:09.321342Z  INFO uninstall summary: removed 3 content director(ies), kept 0 on disk (0 games and apps), kept Fab data: false
+2026-11-28T23:56:09.321355Z  INFO Uninstall complete
+2026-11-28T23:56:09.321454Z  INFO Uninstall result: removed 3 (1 games, 2 engines and tools, 0 Fab), kept 0, failed 0, 141152404889 bytes, 430501 ms, category none

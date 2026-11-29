@@ -1,0 +1,35 @@
+test_rejects_unknown_arguments (test_build_scripts_sh.BuildIsoScriptTests.test_rejects_unknown_arguments) ... ok
+test_reports_the_first_missing_build_command (test_build_scripts_sh.BuildIsoScriptTests.test_reports_the_first_missing_build_command) ... ok
+test_requires_amd64_host (test_build_scripts_sh.BuildIsoScriptTests.test_requires_amd64_host) ... ok
+test_requires_root (test_build_scripts_sh.BuildIsoScriptTests.test_requires_root) ... ok
+test_boot_status_over_serial_is_verified (test_build_scripts_sh.IsoBootHeadlessTests.test_boot_status_over_serial_is_verified) ... ok
+test_missing_boot_status_fails (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_boot_status_fails) ... ok
+test_missing_iso_file_is_a_usage_error (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_iso_file_is_a_usage_error) ... ok
+test_missing_qemu_and_timeout_are_reported (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_qemu_and_timeout_are_reported) ... ok
+test_qemu_failure_is_propagated (test_build_scripts_sh.IsoBootHeadlessTests.test_qemu_failure_is_propagated) ... ok
+test_requires_exactly_one_existing_iso (test_build_scripts_sh.IsoBootHeadlessTests.test_requires_exactly_one_existing_iso) ... ok
+test_timeout_exit_status_is_accepted (test_build_scripts_sh.IsoBootHeadlessTests.test_timeout_exit_status_is_accepted) ... ok
+test_defaults_to_tcg_with_the_documented_resources (test_build_scripts_sh.IsoBootQemuTests.test_defaults_to_tcg_with_the_documented_resources) ... ok
+test_memory_and_cpu_can_be_overridden (test_build_scripts_sh.IsoBootQemuTests.test_memory_and_cpu_can_be_overridden) ... ok
+test_requires_qemu (test_build_scripts_sh.IsoBootQemuTests.test_requires_qemu) ... ok
+test_usage_error_without_arguments (test_build_scripts_sh.IsoBootQemuTests.test_usage_error_without_arguments) ... ok
+test_missing_command_prints_the_dependency_hint (test_build_scripts_sh.IsoBuildScriptTests.test_missing_command_prints_the_dependency_hint) ... ok
+test_requires_amd64_host (test_build_scripts_sh.IsoBuildScriptTests.test_requires_amd64_host) ... ok
+test_requires_root (test_build_scripts_sh.IsoBuildScriptTests.test_requires_root) ... ok
+test_wrapped_build_uses_wrapper_without_preparing_chroot (test_build_scripts_sh.IsoBuildScriptTests.test_wrapped_build_uses_wrapper_without_preparing_chroot) ... ok
+test_selects_debian_mode_and_mirrors (test_build_scripts_sh.LiveBuildAutoConfigTests.test_selects_debian_mode_and_mirrors) ... ok
+test_enforces_zstd_level_and_block_size (test_build_scripts_sh.MksquashfsWrapperTests.test_enforces_zstd_level_and_block_size) ... ok
+test_help_options_are_passed_through_unchanged (test_build_scripts_sh.MksquashfsWrapperTests.test_help_options_are_passed_through_unchanged) ... ok
+test_replaces_conflicting_live_build_compression_options (test_build_scripts_sh.MksquashfsWrapperTests.test_replaces_conflicting_live_build_compression_options) ... ok
+test_base_iso_sha512_mismatch_is_rejected (test_build_scripts_sh.NetInstScriptTests.test_base_iso_sha512_mismatch_is_rejected) ... ok
+test_missing_base_iso_is_reported (test_build_scripts_sh.NetInstScriptTests.test_missing_base_iso_is_reported) ... ok
+test_missing_xorriso_is_reported (test_build_scripts_sh.NetInstScriptTests.test_missing_xorriso_is_reported) ... ok
+test_reports_boot_marker_services_and_docker (test_build_scripts_sh.NexuStatusScriptTests.test_reports_boot_marker_services_and_docker) ... ok
+test_reports_docker_as_unavailable (test_build_scripts_sh.NexuStatusScriptTests.test_reports_docker_as_unavailable) ... ok
+test_reports_missing_jarvis_installation (test_build_scripts_sh.OpenJarvisChatScriptTests.test_reports_missing_jarvis_installation) ... ok
+test_runs_jarvis_when_installed (test_build_scripts_sh.OpenJarvisChatScriptTests.test_runs_jarvis_when_installed) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 8.477s
+
+OK

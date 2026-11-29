@@ -1,0 +1,230 @@
+491: 2026-11-27T20:10:01.9089193Z (Reading database ... 100%
+492: 2026-11-27T20:10:01.9089946Z (Reading database ... 9277 files and directories currently installed.)
+493: 2026-11-27T20:10:01.9097726Z Removing dctrl-tools (2.24-3+b1) ...
+494: 2026-11-27T20:10:02.0300946Z (Reading database ... 
+495: 2026-11-27T20:10:02.0301515Z (Reading database ... 5%
+496: 2026-11-27T20:10:02.0302039Z (Reading database ... 10%
+497: 2026-11-27T20:10:02.0302527Z (Reading database ... 15%
+498: 2026-11-27T20:10:02.0303208Z (Reading database ... 20%
+499: 2026-11-27T20:10:02.0303607Z (Reading database ... 25%
+500: 2026-11-27T20:10:02.0304097Z (Reading database ... 30%
+501: 2026-11-27T20:10:02.0313573Z (Reading database ... 35%
+502: 2026-11-27T20:10:02.0324311Z (Reading database ... 40%
+503: 2026-11-27T20:10:02.0325046Z (Reading database ... 45%
+504: 2026-11-27T20:10:02.0325679Z (Reading database ... 50%
+505: 2026-11-27T20:10:02.0326284Z (Reading database ... 55%
+506: 2026-11-27T20:10:02.0326957Z (Reading database ... 60%
+507: 2026-11-27T20:10:02.0332042Z (Reading database ... 65%
+508: 2026-11-27T20:10:02.0335740Z (Reading database ... 70%
+509: 2026-11-27T20:10:02.0340736Z (Reading database ... 75%
+510: 2026-11-27T20:10:02.0346053Z (Reading database ... 80%
+511: 2026-11-27T20:10:02.0348788Z (Reading database ... 85%
+512: 2026-11-27T20:10:02.0353740Z (Reading database ... 90%
+513: 2026-11-27T20:10:02.0361914Z (Reading database ... 95%
+514: 2026-11-27T20:10:02.0362596Z (Reading database ... 100%
+515: 2026-11-27T20:10:02.0363436Z (Reading database ... 9236 files and directories currently installed.)
+516: 2026-11-27T20:10:02.0369552Z Purging configuration files for dctrl-tools (2.24-3+b1) ...
+517: 2026-11-27T20:10:02.1805363Z Reading package lists...
+518: 2026-11-27T20:10:02.2861953Z Building dependency tree...
+519: 2026-11-27T20:10:02.2862489Z Reading state information...
+520: 2026-11-27T20:10:02.3433734Z [2026-11-27 20:10:02] lb_chroot_install-packages install
+521: 2026-11-27T20:10:02.3711285Z P: Begin installing packages (install pass)...
+522: 2026-11-27T20:10:02.4192072Z Reading package lists...
+523: 2026-11-27T20:10:02.5099747Z Building dependency tree...
+524: 2026-11-27T20:10:02.5100433Z Reading state information...
+525: 2026-11-27T20:10:02.6150682Z systemd-sysv is already the newest version (252.39-1~deb12u2).
+526: 2026-11-27T20:10:02.6151687Z ca-certificates is already the newest version (20250419~deb12u2).
+527: 2026-11-27T20:10:02.6152514Z less is already the newest version (590-2.1~deb12u2).
+528: 2026-11-27T20:10:02.6153449Z nano is already the newest version (7.2-1+deb12u1).
+529: 2026-11-27T20:10:02.6154231Z The following additional packages will be installed:
+530: 2026-11-27T20:10:02.6155275Z   adwaita-icon-theme at-spi2-common busybox clamav-base clamav-freshclam cpp
+531: 2026-11-27T20:10:02.6156363Z   cpp-12 dbus dbus-bin dbus-daemon dbus-session-bus-common
+532: 2026-11-27T20:10:02.6157214Z   dbus-system-bus-common dbus-user-session dconf-gsettings-backend
+533: 2026-11-27T20:10:02.6158124Z   dconf-service desktop-file-utils exo-utils firmware-linux-free
+534: 2026-11-27T20:10:02.6159090Z   firmware-linux-nonfree firmware-misc-nonfree fontconfig fontconfig-config
+535: 2026-11-27T20:10:02.6160040Z   gtk-update-icon-cache hicolor-icon-theme initramfs-tools
+536: 2026-11-27T20:10:02.6160947Z   initramfs-tools-core klibc-utils libasound2 libasound2-data libasyncns0
+537: 2026-11-27T20:10:02.6161883Z   libatk-bridge2.0-0 libatk1.0-0 libatspi2.0-0 libavahi-client3
+538: 2026-11-27T20:10:02.6163045Z   libavahi-common-data libavahi-common3 libayatana-appindicator3-1
+539: 2026-11-27T20:10:02.6164420Z   libayatana-ido3-0.4-0 libayatana-indicator3-7 libbluetooth3 libbrotli1
+540: 2026-11-27T20:10:02.6165388Z   libc-l10n libcairo-gobject2 libcairo2 libclamav12 libcolord2 libcups2
+541: 2026-11-27T20:10:02.6166360Z   libcurl3-gnutls libcurl4 libdatrie1 libdbus-1-3 libdbusmenu-glib4
+542: 2026-11-27T20:10:02.6167260Z   libdbusmenu-gtk3-4 libdconf1 libdeflate0 libduktape207 libepoxy0
+543: 2026-11-27T20:10:02.6168129Z   libevent-2.1-7 libevent-core-2.1-7 libevent-pthreads-2.1-7 libexif12
+544: 2026-11-27T20:10:02.6168976Z   libexo-2-0 libexo-common libexpat1 libfdt1 libflac12 libfontconfig1
+545: 2026-11-27T20:10:02.6169956Z   libfreetype6 libfribidi0 libgarcon-1-0 libgarcon-common libgarcon-gtk3-1-0
+546: 2026-11-27T20:10:02.6170937Z   libgck-1-0 libgcr-base-3-1 libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common
+547: 2026-11-27T20:10:02.6171915Z   libglib2.0-0 libgraphite2-3 libgtk-3-0 libgtk-3-common libgtop-2.0-11
+548: 2026-11-27T20:10:02.6173079Z   libgtop2-common libgudev-1.0-0 libharfbuzz0b libhiredis0.14 libhyperscan5
+549: 2026-11-27T20:10:02.6174215Z   libice6 libicu72 libisl23 libjbig0 libjpeg62-turbo libkeybinder-3.0-0
+550: 2026-11-27T20:10:02.6175150Z   libklibc liblcms2-2 libldap-2.5-0 liblerc4 liblightdm-gobject-1-0
+551: 2026-11-27T20:10:02.6176108Z   libluajit-5.1-2 libluajit-5.1-common libmagic-mgc libmagic1 libmaxminddb0
+552: 2026-11-27T20:10:02.6177365Z   libmm-glib0 libmp3lame0 libmpc3 libmpfr6 libmpg123-0 libmspack0 libndp0
+553: 2026-11-27T20:10:02.6178417Z   libnet1 libnetfilter-log1 libnetfilter-queue1 libnfnetlink0 libnghttp2-14
+554: 2026-11-27T20:10:02.6179429Z   libnm0 libnma-common libnma0 libnotify4 libnsl2 libnspr4 libnuma1 libogg0
+555: 2026-11-27T20:10:02.6180437Z   libopus0 libpam-systemd libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0
+556: 2026-11-27T20:10:02.6181347Z   libpcap0.8 libpixman-1-0 libpng16-16 libpolkit-agent-1-0
+557: 2026-11-27T20:10:02.6182174Z   libpolkit-gobject-1-0 libpsl5 libpulse-mainloop-glib0 libpulse0
+558: 2026-11-27T20:10:02.6183198Z   libpython3-stdlib libpython3.11-minimal libpython3.11-stdlib
+559: 2026-11-27T20:10:02.6184056Z   librte-bus-pci23 librte-bus-vdev23 librte-eal23 librte-ethdev23
+560: 2026-11-27T20:10:02.6184900Z   librte-hash23 librte-ip-frag23 librte-kvargs23 librte-mbuf23
+561: 2026-11-27T20:10:02.6185804Z   librte-mempool23 librte-meter23 librte-net-bond23 librte-net23 librte-pci23
+562: 2026-11-27T20:10:02.6186811Z   librte-rcu23 librte-ring23 librte-sched23 librte-telemetry23 librtmp1
+563: 2026-11-27T20:10:02.6187732Z   libsasl2-2 libsasl2-modules-db libsecret-1-0 libsecret-common libsm6
+564: 2026-11-27T20:10:02.6188670Z   libsndfile1 libsqlite3-0 libssh2-1 libstartup-notification0 libteamdctl0
+565: 2026-11-27T20:10:02.6189649Z   libthai-data libthai0 libthunarx-3-0 libtiff6 libupower-glib3 libutempter0
+566: 2026-11-27T20:10:02.6190583Z   libvorbis0a libvorbisenc2 libvpx7 libvte-2.91-0 libvte-2.91-common
+567: 2026-11-27T20:10:02.6191520Z   libwayland-client0 libwayland-cursor0 libwayland-egl1 libwebp7 libwnck-3-0
+568: 2026-11-27T20:10:02.6192451Z   libwnck-3-common libx11-6 libx11-data libx11-xcb1 libxau6 libxaw7
+569: 2026-11-27T20:10:02.6193524Z   libxcb-render0 libxcb-shm0 libxcb-util1 libxcb1 libxcomposite1 libxcursor1
+570: 2026-11-27T20:10:02.6194512Z   libxdamage1 libxdmcp6 libxdp1 libxext6 libxfce4panel-2.0-4 libxfce4ui-2-0
+571: 2026-11-27T20:10:02.6195453Z   libxfce4ui-common libxfce4ui-utils libxfce4util-common libxfce4util7
+572: 2026-11-27T20:10:02.6196386Z   libxfconf-0-3 libxfixes3 libxi6 libxinerama1 libxkbcommon0 libxkbfile1
+573: 2026-11-27T20:10:02.6197323Z   libxklavier16 libxml2 libxmu6 libxmuu1 libxpm4 libxpresent1 libxrandr2
+574: 2026-11-27T20:10:02.6198192Z   libxrender1 libxres1 libxt6 libxxf86vm1 libyaml-0-2 libyara9
+575: 2026-11-27T20:10:02.6198985Z   lightdm-gtk-greeter linux-base linux-image-6.1.0-57-amd64
+576: 2026-11-27T20:10:02.6199872Z   live-boot-initramfs-tools media-types policykit-1-gnome polkitd python3
+577: 2026-11-27T20:10:02.6200849Z   python3-minimal python3-six python3-urllib3 python3.11 python3.11-minimal
+578: 2026-11-27T20:10:02.6201815Z   sgml-base shared-mime-info thunar thunar-data ucf x11-common x11-xkb-utils
+579: 2026-11-27T20:10:02.6202730Z   x11-xserver-utils xfce4-appfinder xfce4-helpers xfce4-panel
+580: 2026-11-27T20:10:02.6203964Z   xfce4-pulseaudio-plugin xfce4-session xfce4-settings xfconf xfdesktop4
+581: 2026-11-27T20:10:02.6204758Z   xfdesktop4-data xfwm4 xkb-data xml-core
+582: 2026-11-27T20:10:02.6205311Z Suggested packages:
+583: 2026-11-27T20:10:02.6205963Z   apparmor-profiles-extra apparmor-utils libclamunrar clamav-doc cpp-doc
+584: 2026-11-27T20:10:02.6206920Z   gcc-12-locales cpp-12-doc fonts-stix | otf-stix fonts-lmodern libcanberra0
+585: 2026-11-27T20:10:02.6207865Z   pulseaudio bash-completion libasound2-plugins alsa-utils libclamunrar12
+586: 2026-11-27T20:10:02.6208822Z   colord cups-common low-memory-monitor gvfs liblcms2-utils file mmdb-bin
+587: 2026-11-27T20:10:02.6209771Z   notification-daemon opus-tools devhelp iso-codes accountsservice upower
+588: 2026-11-27T20:10:02.6210746Z   xserver-xephyr linux-doc-6.1 debian-kernel-handbook grub-pc | grub-efi-amd64
+589: 2026-11-27T20:10:02.6211752Z   | extlinux cryptsetup curlftpfs httpfs2 wget pciutils dnsutils apt-listbugs
+590: 2026-11-27T20:10:02.6212710Z   debsecan debsums tripwire samhain aide fail2ban libteam-utils iptables
+591: 2026-11-27T20:10:02.6213898Z   network-manager-openconnect-gnome network-manager-openvpn-gnome
+592: 2026-11-27T20:10:02.6214842Z   network-manager-vpnc-gnome network-manager-pptp-gnome polkitd-pkla
+593: 2026-11-27T20:10:02.6215971Z   python3-doc python3-tk python3-venv python3-brotli python3-cryptography
+594: 2026-11-27T20:10:02.6216954Z   python3-idna python3-openssl python3-socks python3.11-venv python3.11-doc
+595: 2026-11-27T20:10:02.6217852Z   binutils binfmt-support sgml-base-doc libtcmalloc-minimal4
+596: 2026-11-27T20:10:02.6218762Z   thunar-archive-plugin thunar-media-tags-plugin gvfs-backends nickle cairo-5c
+597: 2026-11-27T20:10:02.6219748Z   xorg-docs-core xfce4-goodies xfce4-power-manager fortune-mod debhelper
+598: 2026-11-27T20:10:02.6220490Z Recommended packages:
+599: 2026-11-27T20:10:02.6221111Z   librsvg2-common libavcodec63 | libavcodec-extra63 | libavcodec62
+600: 2026-11-27T20:10:02.6222001Z   | libavcodec-extra62 | libavcodec61 | libavcodec-extra61 | libavcodec60
+601: 2026-11-27T20:10:02.6223070Z   | libavcodec-extra60 | libavcodec59 | libavcodec-extra59 | libavcodec58
+602: 2026-11-27T20:10:02.6223998Z   | libavcodec-extra58 | libavcodec57 | libavcodec-extra57 | libavcodec56
+603: 2026-11-27T20:10:02.6224920Z   | libavcodec-extra56 | libavcodec55 | libavcodec-extra55 | libavcodec54
+604: 2026-11-27T20:10:02.6225843Z   | libavcodec-extra54 | libavcodec53 | libavcodec-extra53 intel-microcode
+605: 2026-11-27T20:10:02.6226772Z   amd64-microcode zstd alsa-ucm-conf alsa-topology-conf at-spi2-core
+606: 2026-11-27T20:10:02.6227714Z   liburi-perl libgdk-pixbuf2.0-bin libglib2.0-data xdg-user-dirs libgtk-3-bin
+607: 2026-11-27T20:10:02.6228662Z   libldap-common modemmanager publicsuffix libsasl2-modules upower
+608: 2026-11-27T20:10:02.6229591Z   libxfce4util-bin xserver-xorg desktop-base gnome-themes-extra policykit-1
+609: 2026-11-27T20:10:02.6230590Z   live-boot-doc live-tools rsync uuid-runtime live-config-doc user-setup menu
+610: 2026-11-27T20:10:02.6231539Z   ppp dnsmasq-base wireless-regdb wpasupplicant notification-daemon
+611: 2026-11-27T20:10:02.6232489Z   gnome-keyring gnome-icon-theme mobile-broadband-provider-info iso-codes
+612: 2026-11-27T20:10:02.6233581Z   snort-rules-default suricata-update gvfs thunar-volman tumbler udisks2
+613: 2026-11-27T20:10:02.6234539Z   tango-icon-theme xfce4-notifyd xorg pavucontrol pulseaudio light-locker
+614: 2026-11-27T20:10:02.6235493Z   | xfce4-screensaver | xscreensaver | gnome-screensaver | mate-screensaver
+615: 2026-11-27T20:10:02.6236253Z   colord x11-utils xiccd
+616: 2026-11-27T20:10:02.6840434Z The following NEW packages will be installed:
+617: 2026-11-27T20:10:02.6841624Z   adwaita-icon-theme apparmor at-spi2-common busybox clamav clamav-base
+618: 2026-11-27T20:10:02.6843064Z   clamav-freshclam cpp cpp-12 curl dbus dbus-bin dbus-daemon
+619: 2026-11-27T20:10:02.6844088Z   dbus-session-bus-common dbus-system-bus-common dbus-user-session
+620: 2026-11-27T20:10:02.6845089Z   dconf-gsettings-backend dconf-service desktop-file-utils exo-utils
+621: 2026-11-27T20:10:02.6846094Z   firefox-esr firmware-amd-graphics firmware-atheros firmware-brcm80211
+622: 2026-11-27T20:10:02.6847586Z   firmware-iwlwifi firmware-linux firmware-linux-free firmware-linux-nonfree
+623: 2026-11-27T20:10:02.6848691Z   firmware-misc-nonfree firmware-realtek fontconfig fontconfig-config
+624: 2026-11-27T20:10:02.6849792Z   fonts-dejavu-core gtk-update-icon-cache hicolor-icon-theme initramfs-tools
+625: 2026-11-27T20:10:02.6850873Z   initramfs-tools-core keyboard-configuration klibc-utils libasound2
+626: 2026-11-27T20:10:02.6851910Z   libasound2-data libasyncns0 libatk-bridge2.0-0 libatk1.0-0 libatspi2.0-0
+627: 2026-11-27T20:10:02.6853061Z   libavahi-client3 libavahi-common-data libavahi-common3
+628: 2026-11-27T20:10:02.6854133Z   libayatana-appindicator3-1 libayatana-ido3-0.4-0 libayatana-indicator3-7
+629: 2026-11-27T20:10:02.6855255Z   libbluetooth3 libbrotli1 libc-l10n libcairo-gobject2 libcairo2 libclamav12
+630: 2026-11-27T20:10:02.6856311Z   libcolord2 libcups2 libcurl3-gnutls libcurl4 libdatrie1 libdbus-1-3
+631: 2026-11-27T20:10:02.6857360Z   libdbusmenu-glib4 libdbusmenu-gtk3-4 libdconf1 libdeflate0 libduktape207
+632: 2026-11-27T20:10:02.6858406Z   libepoxy0 libevent-2.1-7 libevent-core-2.1-7 libevent-pthreads-2.1-7
+633: 2026-11-27T20:10:02.6859487Z   libexif12 libexo-2-0 libexo-common libexpat1 libfdt1 libflac12
+634: 2026-11-27T20:10:02.6860484Z   libfontconfig1 libfreetype6 libfribidi0 libgarcon-1-0 libgarcon-common
+635: 2026-11-27T20:10:02.6861802Z   libgarcon-gtk3-1-0 libgck-1-0 libgcr-base-3-1 libgdk-pixbuf-2.0-0
+636: 2026-11-27T20:10:02.6862844Z   libgdk-pixbuf2.0-common libglib2.0-0 libgraphite2-3 libgtk-3-0
+637: 2026-11-27T20:10:02.6864074Z   libgtk-3-common libgtop-2.0-11 libgtop2-common libgudev-1.0-0 libharfbuzz0b
+638: 2026-11-27T20:10:02.6865140Z   libhiredis0.14 libhtp2 libhyperscan5 libice6 libicu72 libisl23 libjbig0
+639: 2026-11-27T20:10:02.6866147Z   libjpeg62-turbo libkeybinder-3.0-0 libklibc liblcms2-2 libldap-2.5-0
+640: 2026-11-27T20:10:02.6867144Z   liblerc4 liblightdm-gobject-1-0 libluajit-5.1-2 libluajit-5.1-common
+641: 2026-11-27T20:10:02.6868141Z   libmagic-mgc libmagic1 libmaxminddb0 libmm-glib0 libmp3lame0 libmpc3
+642: 2026-11-27T20:10:02.6869120Z   libmpfr6 libmpg123-0 libmspack0 libndp0 libnet1 libnetfilter-log1
+643: 2026-11-27T20:10:02.6870146Z   libnetfilter-queue1 libnfnetlink0 libnghttp2-14 libnm0 libnma-common libnma0
+644: 2026-11-27T20:10:02.6871196Z   libnotify4 libnsl2 libnspr4 libnuma1 libogg0 libopus0 libpam-systemd
+645: 2026-11-27T20:10:02.6872157Z   libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpcap0.8
+646: 2026-11-27T20:10:02.6873279Z   libpixman-1-0 libpng16-16 libpolkit-agent-1-0 libpolkit-gobject-1-0 libpsl5
+647: 2026-11-27T20:10:02.6874362Z   libpulse-mainloop-glib0 libpulse0 libpython3-stdlib libpython3.11-minimal
+648: 2026-11-27T20:10:02.6875402Z   libpython3.11-stdlib librte-bus-pci23 librte-bus-vdev23 librte-eal23
+649: 2026-11-27T20:10:02.6876441Z   librte-ethdev23 librte-hash23 librte-ip-frag23 librte-kvargs23 librte-mbuf23
+650: 2026-11-27T20:10:02.6877538Z   librte-mempool23 librte-meter23 librte-net-bond23 librte-net23 librte-pci23
+651: 2026-11-27T20:10:02.6878583Z   librte-rcu23 librte-ring23 librte-sched23 librte-telemetry23 librtmp1
+652: 2026-11-27T20:10:02.6879599Z   libsasl2-2 libsasl2-modules-db libsecret-1-0 libsecret-common libsm6
+653: 2026-11-27T20:10:02.6880617Z   libsndfile1 libsqlite3-0 libssh2-1 libstartup-notification0 libteamdctl0
+654: 2026-11-27T20:10:02.6881676Z   libthai-data libthai0 libthunarx-3-0 libtiff6 libupower-glib3 libutempter0
+655: 2026-11-27T20:10:02.6882703Z   libvorbis0a libvorbisenc2 libvpx7 libvte-2.91-0 libvte-2.91-common
+656: 2026-11-27T20:10:02.6883862Z   libwayland-client0 libwayland-cursor0 libwayland-egl1 libwebp7 libwnck-3-0
+657: 2026-11-27T20:10:02.6884908Z   libwnck-3-common libx11-6 libx11-data libx11-xcb1 libxau6 libxaw7
+658: 2026-11-27T20:10:02.6885904Z   libxcb-render0 libxcb-shm0 libxcb-util1 libxcb1 libxcomposite1 libxcursor1
+659: 2026-11-27T20:10:02.6886955Z   libxdamage1 libxdmcp6 libxdp1 libxext6 libxfce4panel-2.0-4 libxfce4ui-2-0
+660: 2026-11-27T20:10:02.6887999Z   libxfce4ui-common libxfce4ui-utils libxfce4util-common libxfce4util7
+661: 2026-11-27T20:10:02.6889006Z   libxfconf-0-3 libxfixes3 libxi6 libxinerama1 libxkbcommon0 libxkbfile1
+662: 2026-11-27T20:10:02.6890219Z   libxklavier16 libxml2 libxmu6 libxmuu1 libxpm4 libxpresent1 libxrandr2
+663: 2026-11-27T20:10:02.6891214Z   libxrender1 libxres1 libxt6 libxxf86vm1 libyaml-0-2 libyara9 lightdm
+664: 2026-11-27T20:10:02.6892246Z   lightdm-gtk-greeter linux-base linux-image-6.1.0-57-amd64 linux-image-amd64
+665: 2026-11-27T20:10:02.6893474Z   live-boot live-boot-initramfs-tools live-config live-config-systemd locales
+666: 2026-11-27T20:10:02.6894554Z   lynis media-types network-manager network-manager-gnome policykit-1-gnome
+667: 2026-11-27T20:10:02.6895632Z   polkitd python3 python3-minimal python3-six python3-urllib3 python3.11
+668: 2026-11-27T20:10:02.6896668Z   python3.11-minimal sgml-base shared-mime-info sudo suricata thunar
+669: 2026-11-27T20:10:02.6897704Z   thunar-data ucf x11-common x11-xkb-utils x11-xserver-utils xfce4
+670: 2026-11-27T20:10:02.6898749Z   xfce4-appfinder xfce4-helpers xfce4-panel xfce4-pulseaudio-plugin
+671: 2026-11-27T20:10:02.6899801Z   xfce4-session xfce4-settings xfce4-terminal xfconf xfdesktop4
+672: 2026-11-27T20:10:02.6900711Z   xfdesktop4-data xfwm4 xkb-data xml-core yara
+673: 2026-11-27T20:10:02.7491278Z 0 upgraded, 283 newly installed, 0 to remove and 0 not upgraded.
+674: 2026-11-27T20:10:02.7492185Z Need to get 317 MB of archives.
+675: 2026-11-27T20:10:02.7493148Z After this operation, 1455 MB of additional disk space will be used.
+676: 2026-11-27T20:10:02.7494418Z Get:1 https://deb.debian.org/debian bookworm/main amd64 libdbus-1-3 amd64 1.14.10-1~deb12u1 [201 kB]
+677: 2026-11-27T20:10:02.7669107Z Get:2 https://security.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u5 [108 kB]
+678: 2026-11-27T20:10:02.7693541Z Get:3 https://deb.debian.org/debian bookworm/main amd64 dbus-bin amd64 1.14.10-1~deb12u1 [105 kB]
+679: 2026-11-27T20:10:02.7708894Z Get:4 https://deb.debian.org/debian bookworm/main amd64 dbus-session-bus-common all 1.14.10-1~deb12u1 [78.2 kB]
+680: 2026-11-27T20:10:02.7716760Z Get:5 https://deb.debian.org/debian bookworm/main amd64 dbus-daemon amd64 1.14.10-1~deb12u1 [184 kB]
+681: 2026-11-27T20:10:02.7763466Z Get:6 https://deb.debian.org/debian bookworm/main amd64 dbus-system-bus-common all 1.14.10-1~deb12u1 [79.3 kB]
+682: 2026-11-27T20:10:02.7769186Z Get:7 https://deb.debian.org/debian bookworm/main amd64 dbus amd64 1.14.10-1~deb12u1 [97.4 kB]
+683: 2026-11-27T20:10:02.7783978Z Get:8 https://deb.debian.org/debian bookworm/main amd64 xkb-data all 2.35.1-1 [764 kB]
+684: 2026-11-27T20:10:02.7835684Z Get:9 https://deb.debian.org/debian bookworm/main amd64 keyboard-configuration all 1.221 [416 kB]
+685: 2026-11-27T20:10:02.7913496Z Get:10 https://security.debian.org/debian-security bookworm-security/main amd64 libpython3.11-minimal amd64 3.11.2-6+deb12u9 [821 kB]
+686: 2026-11-27T20:10:02.7983805Z Get:11 https://deb.debian.org/debian bookworm/main amd64 libhyperscan5 amd64 5.4.0-2 [2489 kB]
+687: 2026-11-27T20:10:02.8104331Z Get:12 https://deb.debian.org/debian bookworm/main amd64 python3-minimal amd64 3.11.2-1+b1 [26.3 kB]
+688: 2026-11-27T20:10:02.8126718Z Get:13 https://security.debian.org/debian-security bookworm-security/main amd64 python3.11-minimal amd64 3.11.2-6+deb12u9 [2055 kB]
+689: 2026-11-27T20:10:02.8143970Z Get:14 https://deb.debian.org/debian bookworm/main amd64 media-types all 10.0.0 [26.1 kB]
+690: 2026-11-27T20:10:02.8151694Z Get:15 https://deb.debian.org/debian bookworm/main amd64 libnsl2 amd64 1.3.0-2 [39.5 kB]
+691: 2026-11-27T20:10:02.8153190Z Get:16 https://deb.debian.org/debian bookworm/main amd64 libsqlite3-0 amd64 3.40.1-2+deb12u2 [839 kB]
+692: 2026-11-27T20:10:02.8176205Z Get:17 https://deb.debian.org/debian bookworm/main amd64 libpython3-stdlib amd64 3.11.2-1+b1 [9312 B]
+693: 2026-11-27T20:10:02.8190784Z Get:18 https://deb.debian.org/debian bookworm/main amd64 python3 amd64 3.11.2-1+b1 [26.3 kB]
+694: 2026-11-27T20:10:02.8213906Z Get:19 https://deb.debian.org/debian bookworm/main amd64 sgml-base all 1.31 [15.4 kB]
+695: 2026-11-27T20:10:02.8216108Z Get:20 https://deb.debian.org/debian bookworm/main amd64 sudo amd64 1.9.13p3-1+deb12u4 [1890 kB]
+696: 2026-11-27T20:10:02.8235184Z Get:21 https://security.debian.org/debian-security bookworm-security/main amd64 libpython3.11-stdlib amd64 3.11.2-6+deb12u9 [1798 kB]
+697: 2026-11-27T20:10:02.8281586Z Get:22 https://deb.debian.org/debian bookworm/main amd64 libhiredis0.14 amd64 0.14.1-3 [35.9 kB]
+698: 2026-11-27T20:10:02.8290133Z Get:23 https://deb.debian.org/debian bookworm-backports/main amd64 libhtp2 amd64 1:0.5.50-1+deb13u1~bpo12+1 [73.0 kB]
+699: 2026-11-27T20:10:02.8333487Z Get:24 https://deb.debian.org/debian bookworm/main amd64 libluajit-5.1-common all 2.1.0~beta3+git20220320+dfsg-4.1+deb12u1 [46.9 kB]
+700: 2026-11-27T20:10:02.8391597Z Get:25 https://deb.debian.org/debian bookworm/main amd64 libluajit-5.1-2 amd64 2.1.0~beta3+git20220320+dfsg-4.1+deb12u1 [255 kB]
+701: 2026-11-27T20:10:02.8477212Z Get:26 https://security.debian.org/debian-security bookworm-security/main amd64 python3.11 amd64 3.11.2-6+deb12u9 [575 kB]
+702: 2026-11-27T20:10:02.8521001Z Get:27 https://deb.debian.org/debian bookworm/main amd64 libmagic-mgc amd64 1:5.44-3 [305 kB]
+703: 2026-11-27T20:10:02.8547267Z Get:28 https://deb.debian.org/debian bookworm/main amd64 libmagic1 amd64 1:5.44-3 [104 kB]
+704: 2026-11-27T20:10:02.8562354Z Get:29 https://deb.debian.org/debian bookworm/main amd64 libmaxminddb0 amd64 1.7.1-1 [29.8 kB]
+705: 2026-11-27T20:10:02.8599198Z Get:30 https://security.debian.org/debian-security bookworm-security/main amd64 libevent-2.1-7 amd64 2.1.12-stable-8+deb12u1 [181 kB]
+706: 2026-11-27T20:10:02.8674937Z Get:31 https://security.debian.org/debian-security bookworm-security/main amd64 libevent-core-2.1-7 amd64 2.1.12-stable-8+deb12u1 [131 kB]
+707: 2026-11-27T20:10:02.8727970Z Get:32 https://security.debian.org/debian-security bookworm-security/main amd64 libevent-pthreads-2.1-7 amd64 2.1.12-stable-8+deb12u1 [53.8 kB]
+708: 2026-11-27T20:10:02.8790490Z Get:33 https://deb.debian.org/debian bookworm/main amd64 libnet1 amd64 1.1.6+dfsg-3.2 [60.3 kB]
+709: 2026-11-27T20:10:02.8805533Z Get:34 https://deb.debian.org/debian bookworm/main amd64 libnfnetlink0 amd64 1.0.2-2 [15.1 kB]
+710: 2026-11-27T20:10:02.8837766Z Get:35 https://security.debian.org/debian-security bookworm-security/main amd64 libpng16-16 amd64 1.6.39-2+deb12u6 [277 kB]
+711: 2026-11-27T20:10:02.8895981Z Get:36 https://security.debian.org/debian-security bookworm-security/main amd64 clamav-base all 1.4.6+dfsg-0+deb12u1 [102 kB]
+712: 2026-11-27T20:10:02.8931109Z Get:37 https://deb.debian.org/debian bookworm/main amd64 libnetfilter-log1 amd64 1.0.2-3 [13.4 kB]
+713: 2026-11-27T20:10:02.8957823Z Get:38 https://deb.debian.org/debian bookworm/main amd64 libnetfilter-queue1 amd64 1.0.5-3 [14.7 kB]
+714: 2026-11-27T20:10:02.8964360Z Get:39 https://deb.debian.org/debian bookworm/main amd64 libnuma1 amd64 2.0.16-1 [21.0 kB]
+715: 2026-11-27T20:10:02.8975178Z Get:40 https://security.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+716: 2026-11-27T20:10:02.8990608Z Get:41 https://security.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+717: 2026-11-27T20:10:02.8994137Z Get:42 https://security.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+718: 2026-11-27T20:10:02.9004298Z Get:43 https://deb.debian.org/debian bookworm/main amd64 libpcap0.8 amd64 1.10.3-1 [157 kB]
+719: 2026-11-27T20:10:02.9031471Z Get:44 https://deb.debian.org/debian bookworm/main amd64 libfdt1 amd64 1.6.1-4+b1 [19.0 kB]
+720: 2026-11-27T20:10:02.9049710Z Get:45 https://security.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]

@@ -1,0 +1,370 @@
+﻿11/25/2026 15:27:30 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/25/2026 15:27:35 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 108
+
+{"jsonrpc":"2.0","id":2,"method":"UpdateClientInfoAsync","params":[{"clientName":"VsHubClient","pid":8100}]}
+11/25/2026 15:27:35 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 659
+
+{"jsonrpc":"2.0","id":2,"result":{"ClientWatchServerName":"net.pipe://15564FF1B8B4EB054F33B201D50EECD3EDA0A","ControllerConfig":{"Executable":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-controller.win32-x64/Microsoft.VisualStudio.Code.ServiceController","Args":["4b77b63a54ecd791a0dd7defd5f50bcadbb285bd309967193cc79856a7add4f1"],"PipeName":"4b77b63a54ecd791a0dd7defd5f50bcadbb285bd309967193cc79856a7add4f1"},"HostsConfig":{"AggressiveProcessConsolidation":false,"ServiceHostRedirects":{},"RootDir":".","AppConfigFallback":""}}}
+11/25/2026 15:27:35 Hora oficial do Brasil : Information : Connected to Hub Controller's client watch 'net.pipe://15564FF1B8B4EB054F33B201D50EECD3EDA0A
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 108
+
+{"jsonrpc":"2.0","id":2,"method":"UpdateClientInfoAsync","params":[{"clientName":"VsHubClient","pid":8100}]}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 659
+
+{"jsonrpc":"2.0","id":2,"result":{"ClientWatchServerName":"net.pipe://15564FF1B8B4EB054F33B201D50EECD3EDA0A","ControllerConfig":{"Executable":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-controller.win32-x64/Microsoft.VisualStudio.Code.ServiceController","Args":["4b77b63a54ecd791a0dd7defd5f50bcadbb285bd309967193cc79856a7add4f1"],"PipeName":"4b77b63a54ecd791a0dd7defd5f50bcadbb285bd309967193cc79856a7add4f1"},"HostsConfig":{"AggressiveProcessConsolidation":false,"ServiceHostRedirects":{},"RootDir":".","AppConfigFallback":""}}}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 25431
+
+
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: {"jsonrpc":"2.0","id":3,"method":"RegisterServicesAsync","params":[{"Microsoft.VisualStudio.CpsProjectIconSourceService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectIconSourceServiceFactory"}},"Microsoft.VisualStudio.LaunchConfigurationService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.LaunchConfigurationServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.CompositionService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.CompositionServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.ProjectActivationService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectActivationServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectInitializationStatusServiceFactory"}},"Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.ProjectTreeProviderFactory"}},"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\CPS\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-projectsystem-server.win32-x64\\Microsoft.VisualStudio.ProjectSystem.Server.Implementation.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Server.QueryExecutionServiceFactory"}},"Microsoft.VisualStudio.AspireRunSettingService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireRunSettingServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.AspireServer":{"host":"dotnet.aspireServer","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.WebTools.AspireServer.dll","fullClassName":"Microsoft.WebTools.AspireServer.ServiceFactory"}},"Microsoft.VisualStudio.AspireService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.AspireService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.WebTools.Aspire.VSCode.Services.AspireDebugServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.GenericHotReloadAgentManagerService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.GenericHotReloadAgentManagerServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.HotReloadAgentManagerService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.HotReloadAgentManagerServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.HotReloadClientService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.HotReloadClientServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.HotReloadSessionNotificationService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.HotReloadSessionNotificationServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedEditAndContinueCsDevKitEngineService2":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedEditAndContinueCsDevKitEngineServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedEditAndContinueEngineRegistration":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedEditAndContinueEngineRegistrationFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedEditAndContinueEngineRegistrationManager":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedEditAndContinueEngineRegistrationManagerFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedEditAndContinueRemoteDebuggerService2":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedEditAndContinueRemoteDebuggerServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedHotReloadAgentManagerService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedHotReloadAgentManagerServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedHotReloadLanguageServices":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedHotReloadLanguageServicesFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ManagedHotReloadService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ManagedHotReloadServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.Debugger.ProcessTrackingService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ProcessTrackingServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.HotReload.ProcessTrackingService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.ProcessTrackingServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.HotReload.ProjectHotReloadSession":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.HotReload.RemoteProjectHotReloadSessionServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Services.DebugTargetFrameworkServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusServiceFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.WebTools.CssVisualDiagnosticsService":{"host":"dotnet.projectSystem","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\dnpsv\\platforms\\win32-x64\\node_modules\\@microsoft\\vscode.projectsystem.managed.win32-x64\\Services/Microsoft.ProjectSystem.Managed.VSCode.Services.dll","fullClassName":"Microsoft.VisualStudio.ProjectSystem.Services.CssVisualDiagnosticsFactory"},"friendServices":["Microsoft.VisualStudio.ProjectSystem.CompositionService"]},"Microsoft.VisualStudio.CsDKSourceBasedTestDiscovery.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKSourceBasedTestDiscoveryServiceFactory"}},"Microsoft.VisualStudio.CsDKTestWindow.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory"}},"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory"}},"Microsoft.VisualStudio.TestWindow.VSCode.Service":{"host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.Service.TestWindowVSCodeServiceFactory"}}}]}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 38
+
+{"jsonrpc":"2.0","id":3,"result":null}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 340
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"14726c8aa1a94772b0f6e34e44e8938a"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}Content-Length: 351
+
+{"jsonrpc":"2.0","id":4,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.Debugger.HotReloadSessionNotificationService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"f242b86744d14fb79e7ae51a80c9c321"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 329
+
+{"jsonrpc":"2.0","id":5,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.CsDKTestWindow.Service","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"1bd210caef334462ae658d13ac505f2f"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:02 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 317
+
+{"jsonrpc":"2.0","id":6,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.LaunchConfigurationService"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"de0edb618d984164b1514ddc890c4e0c"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}Content-Length: 340
+
+{"jsonrpc":"2.0","id":7,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"c11e76831cce40d5a140a2af01293682"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}Content-Length: 353
+
+{"jsonrpc":"2.0","id":8,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"35d2e25b0ff6435693cae0eaad05baf6"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}Content-Length: 355
+
+{"jsonrpc":"2.0","id":9,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"55ab05bcfa9e4ba6bfd3eeacbe1356a2"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:04 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 354
+
+{"jsonrpc":"2.0","id":10,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"87825891e3704e90918bcfca98b78449"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:04 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 356
+
+{"jsonrpc":"2.0","id":11,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"183ff8d559e5400a979838c92b7b2c0c"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:04 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 356
+
+{"jsonrpc":"2.0","id":12,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"7cc7793b190e4e0f913ca29c5b1b2580"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:07 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 148
+
+{"jsonrpc":"2.0","id":5,"result":{"RequestId":"0e62ce8d-8950-4b30-9797-e48790f26fca","PipeName":"21e4932831c142e3b0cbc0bbe909469f","IsEmpty":false}}
+11/25/2026 15:28:07 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 346
+
+{"jsonrpc":"2.0","id":13,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectActivationService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"998222f92c68477ebe509da59577b999"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:07 Hora oficial do Brasil : Information : Disposing ServiceBroker server '1bd210caef334462ae658d13ac505f2f'.
+11/25/2026 15:28:07 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CsDKTestWindow.Service-RemoteServiceBrokerServer read: Content-Length: 195
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"10.0.15"}}]}
+11/25/2026 15:28:07 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CsDKTestWindow.Service-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":13,"result":{"RequestId":"e59e3503-d979-4d63-be08-b1f08f01444a","PipeName":"2e81bda81c7e46dab464bd3721b0bf96","IsEmpty":false}}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 148
+
+{"jsonrpc":"2.0","id":3,"result":{"RequestId":"7174b18a-94bd-41e3-b7ea-4d5c0f4c46ac","PipeName":"17b4844023524dafb983eaea8c427cff","IsEmpty":false}}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":12,"result":{"RequestId":"78c0c9d9-675b-4f30-8d2c-68109b2b4d1c","PipeName":"5f2bde4e99b3471a8eaa99a1c3904076","IsEmpty":false}}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":11,"result":{"RequestId":"584d4f76-751b-4a87-92aa-18b77233a24b","PipeName":"f164d98cbbc8443eaee25443e26954c0","IsEmpty":false}}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Disposing ServiceBroker server '14726c8aa1a94772b0f6e34e44e8938a'.
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":10,"result":{"RequestId":"b2812ada-89b2-49db-8eab-ce904b3df02b","PipeName":"9000d084189a42d0bc844a99dcdd92d3","IsEmpty":false}}Content-Length: 148
+
+{"jsonrpc":"2.0","id":9,"result":{"RequestId":"00f13d38-f6a6-4f72-90cc-08031047f1a0","PipeName":"5e24f5b985be450a8aa5f96015ec9a00","IsEmpty":false}}Content-Length: 148
+
+{"jsonrpc":"2.0","id":8,"result":{"RequestId":"3210ba50-eab7-4368-a7df-761b523db5b5","PipeName":"d4054feb43db4ad8bc4ba658a6fcefb6","IsEmpty":false}}Content-Length: 148
+
+{"jsonrpc":"2.0","id":7,"result":{"RequestId":"6ebf16dd-ec4e-4fd1-89b1-0cca5de4f430","PipeName":"29cbdbd954ec4c83895197f6ef6d4033","IsEmpty":false}}Content-Length: 148
+
+{"jsonrpc":"2.0","id":6,"result":{"RequestId":"7e379f28-16d0-44cd-8d5d-4acc2731fdc7","PipeName":"8e97863b8b604e07bab73bf0bf81a2a1","IsEmpty":false}}Content-Length: 148
+
+{"jsonrpc":"2.0","id":4,"result":{"RequestId":"658c186b-5883-4805-8690-9880783a2867","PipeName":"0a52f3c8fba344898b857aa232b4fcac","IsEmpty":false}}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Disposing ServiceBroker server '7cc7793b190e4e0f913ca29c5b1b2580'.
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Disposing ServiceBroker server '998222f92c68477ebe509da59577b999'.
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectActivationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Disposing ServiceBroker server '183ff8d559e5400a979838c92b7b2c0c'.
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectActivationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:10 Hora oficial do Brasil : Information : Disposing ServiceBroker server '55ab05bcfa9e4ba6bfd3eeacbe1356a2'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'c11e76831cce40d5a140a2af01293682'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'de0edb618d984164b1514ddc890c4e0c'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectTreeProvider-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Disposing ServiceBroker server '35d2e25b0ff6435693cae0eaad05baf6'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'f242b86744d14fb79e7ae51a80c9c321'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Disposing ServiceBroker server '87825891e3704e90918bcfca98b78449'.
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.Debugger.HotReloadSessionNotificationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.LanguageServiceLoadStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:11 Hora oficial do Brasil : Information : Microsoft.VisualStudio.Debugger.HotReloadSessionNotificationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CsDKTestWindow.Service-RemoteServiceBrokerServer read: Content-Length: 269
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}],"traceparent":"00-8b4b3f2945685c47a2071cce6594cf36-94e1fd1da5d5cd4f-00"}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CsDKTestWindow.Service-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"1f287287-afed-4ae4-a06c-137ac7cd31de","pipeName":"96c0b82b4cbc45ecbde189f6eb85b3f3"}}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 355
+
+{"jsonrpc":"2.0","id":14,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"494e1c8ba8304ab58833dbf78e6b6531"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":14,"result":{"RequestId":"75319943-ae50-4ce8-a7c6-9a22a425da1c","PipeName":"a1c8c81e1dda4738b868c45b2c6a9634","IsEmpty":false}}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer read: Content-Length: 195
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"10.0.15"}}]}
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : Disposing ServiceBroker server '494e1c8ba8304ab58833dbf78e6b6531'.
+11/25/2026 15:28:12 Hora oficial do Brasil : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:13 Hora oficial do Brasil : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer read: Content-Length: 293
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","version":"0.3"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}],"traceparent":"00-e122edeb45359c4fa4e0c39409f714ad-d4c1b1b6b61b5e4f-00"}
+11/25/2026 15:28:13 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 358
+
+{"jsonrpc":"2.0","id":15,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","Version":"0.3"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"db66d8a44a87476892856260eec3f2d5"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:21 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":15,"result":{"RequestId":"b916107e-997e-4833-8f4e-6c8715714237","PipeName":"24ef6f0403b74d9fbb4d1d80d0bf5b8a","IsEmpty":false}}
+11/25/2026 15:28:21 Hora oficial do Brasil : Information : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"b916107e-997e-4833-8f4e-6c8715714237","pipeName":"24ef6f0403b74d9fbb4d1d80d0bf5b8a"}}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'db66d8a44a87476892856260eec3f2d5'.
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 203
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectSystem.CompositionService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 340
+
+{"jsonrpc":"2.0","id":16,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.CompositionService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"266d7c0ef956453a97bccd54b7b27e9e"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":16,"result":{"RequestId":"4273d612-5175-4d77-af9e-c5abf6952c40","PipeName":"8aa3e68021c444dfb9ce3f95bf884145","IsEmpty":false}}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"4273d612-5175-4d77-af9e-c5abf6952c40","pipeName":"8aa3e68021c444dfb9ce3f95bf884145"}}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Disposing ServiceBroker server '266d7c0ef956453a97bccd54b7b27e9e'.
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:22 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:23 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":3,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ComponentExportsService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:23 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 197
+
+{"jsonrpc":"2.0","id":4,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:23 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":3,"result":{"requestId":"95d27dc4-8d5d-44f7-913d-e14d4dfb6db9","pipeName":"2965b9a490cb4cb29d5ba45604566a56"}}Content-Length: 132
+
+{"jsonrpc":"2.0","id":4,"result":{"requestId":"133ed4e7-817b-49cf-84d0-fc0a9231386a","pipeName":"e528361df41a40f892fc2d63ebd57a95"}}
+11/25/2026 15:28:27 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 195
+
+{"jsonrpc":"2.0","id":5,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectCacheStateService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:27 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 242
+
+{"jsonrpc":"2.0","id":6,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NuGetSolutionRestoreService","version":"0.1"},{"activationArguments":{"needEvents":"True"},"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}Content-Length: 204
+
+{"jsonrpc":"2.0","id":7,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ActiveDocumentsInformationService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:27 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":5,"result":{"requestId":"b70b4137-8b50-4ca6-9e4b-0d4339e7d39b","pipeName":"8a1a4e524e7d4bc19d936addf3cfeede"}}Content-Length: 132
+
+{"jsonrpc":"2.0","id":6,"result":{"requestId":"56b14335-9019-4499-b152-c6441d80b5ba","pipeName":"30156b6835f34d33bb618f22307621c2"}}Content-Length: 132
+
+{"jsonrpc":"2.0","id":7,"result":{"requestId":"474911d1-5628-4167-8cb1-527e4efd2e82","pipeName":"f5472746f69946d2a97d5b34b817f82c"}}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 257
+
+{"jsonrpc":"2.0","id":8,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.DiagnosticCollectionService","version":"0.1"},{"activationArguments":{"collectionName":"DesignTimeBuild"},"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":8,"result":{"requestId":"dd8f74a0-66e2-4096-aa22-5bbddcf04be6","pipeName":"f3eba934737d45be93ce3b88dadd8516"}}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 197
+
+{"jsonrpc":"2.0","id":9,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 132
+
+{"jsonrpc":"2.0","id":9,"result":{"requestId":"6b2d1af2-e49e-40ce-91bd-a6a3861c109c","pipeName":"075850ad8cd74451b7be4478dfb8bfbe"}}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 220
+
+{"jsonrpc":"2.0","id":10,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:28 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 356
+
+{"jsonrpc":"2.0","id":17,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"9286690b855a47a6837dfe4b86bb3915"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:29 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":17,"result":{"RequestId":"f4addb0d-0e84-484f-8d0d-16336e2d4ae3","PipeName":"8f80e6b445e144cd88fe40646b8cec82","IsEmpty":false}}
+11/25/2026 15:28:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":10,"result":{"requestId":"f4addb0d-0e84-484f-8d0d-16336e2d4ae3","pipeName":"8f80e6b445e144cd88fe40646b8cec82"}}
+11/25/2026 15:28:29 Hora oficial do Brasil : Information : Disposing ServiceBroker server '9286690b855a47a6837dfe4b86bb3915'.
+11/25/2026 15:28:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 271
+
+{"jsonrpc":"2.0","id":11,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.CpsProjectIconSourceService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}],"traceparent":"00-859df75ed272634da27f653f9cc4db6e-ad340463d755b449-00"}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 335
+
+{"jsonrpc":"2.0","id":18,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.CpsProjectIconSourceService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"33ee899dac57487199713b111dcc7b70"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":18,"result":{"RequestId":"79bf8036-6bb2-4dec-abf3-3f31791d3413","PipeName":"bce903e23904400fbb1c51dd9743c238","IsEmpty":false}}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":11,"result":{"requestId":"79bf8036-6bb2-4dec-abf3-3f31791d3413","pipeName":"bce903e23904400fbb1c51dd9743c238"}}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : Disposing ServiceBroker server '33ee899dac57487199713b111dcc7b70'.
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CpsProjectIconSourceService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:30 Hora oficial do Brasil : Information : Microsoft.VisualStudio.CpsProjectIconSourceService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:46 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 185
+
+{"jsonrpc":"2.0","id":12,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.OptionService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:46 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":12,"result":{"requestId":"7ff446aa-525f-4cea-be4c-b34f3a577198","pipeName":"92556404ad314e3990edd368e8b4a739"}}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 203
+
+{"jsonrpc":"2.0","id":13,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.LanguageServices.WorkspaceProjectFactoryService"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 198
+
+{"jsonrpc":"2.0","id":14,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NoDelay.EnvironmentService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":14,"result":{"requestId":"e9a7603f-de6b-467c-b27e-e6eaa37351b8","pipeName":"c8c1222f81944faf80f8bcb2ac54b6fd"}}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 356
+
+{"jsonrpc":"2.0","id":19,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"45f43f875f0844c7b9c25921fb599329"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":19,"result":{"RequestId":"f80fbba5-5469-43f8-8ffc-a9efe103d677","PipeName":"940d708a774d49af88df9eeacdb0ef25","IsEmpty":false}}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectInitializationStatusService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 15:28:49 Hora oficial do Brasil : Information : Disposing ServiceBroker server '45f43f875f0844c7b9c25921fb599329'.
+11/25/2026 15:28:50 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":13,"result":{"requestId":"8ae8b5ff-31a2-4e8e-9f44-b05d6c07a5b6","pipeName":"ee245e2c2eda48ad9a10339c484b71a6"}}
+11/25/2026 15:29:05 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 199
+
+{"jsonrpc":"2.0","id":15,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.NuGetSolutionRestoreService","version":"0.1"},{"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:29:05 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":15,"result":{"requestId":"0a58c275-b6e1-488d-bcb3-249bfad518e6","pipeName":"f7964851e58f4bd1a236acde636e1512"}}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer read: Content-Length: 250
+
+{"jsonrpc":"2.0","id":16,"method":"requestServiceChannel","params":[{"name":"Microsoft.VisualStudio.LogOutputChannelService","version":"0.1"},{"activationArguments":{"outputChannelName":"Projects"},"clientCulture":"pt-BR","clientUICulture":"pt-BR"}]}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.CompositionService-RemoteServiceBrokerServer write: Content-Length: 133
+
+{"jsonrpc":"2.0","id":16,"result":{"requestId":"1f64a438-2908-4cd2-8759-e2165b74d087","pipeName":"6cfd51f3eb4b4b69a684507463b6fb8e"}}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 349
+
+{"jsonrpc":"2.0","id":20,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService","Version":"0.1"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"d74e993df33e42ecb89d5a63e55831e8"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":20,"result":{"RequestId":"9c8af4fd-82d6-4b2f-a716-09e753e72a7c","PipeName":"3cc149ffb04f485e8ba2ccb7188e8f49","IsEmpty":false}}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'd74e993df33e42ecb89d5a63e55831e8'.
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 15:29:29 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.DebugTargetFrameworkService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 318
+
+{"jsonrpc":"2.0","id":21,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.LaunchConfigurationService"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"fe3224969d6d4bb9bb7114c302bb86a0"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : VsHubClient-hubController write: Content-Length: 358
+
+{"jsonrpc":"2.0","id":22,"method":"requestServiceChannel","params":[{"Name":"Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService","Version":"0.3"},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"871d37f9d0eb4a039c2b42ea48cf9f41"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":22,"result":{"RequestId":"2985cd28-9a3d-40a5-b13b-81ed4487acaa","PipeName":"da7a2e98fbdb4674a403e1ed7faab03b","IsEmpty":false}}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : VsHubClient-hubController read: Content-Length: 149
+
+{"jsonrpc":"2.0","id":21,"result":{"RequestId":"a0915112-a484-4393-8c3c-2556b9bd3839","PipeName":"e9a84331ce30450ea07a54aebd8c233a","IsEmpty":false}}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : Disposing ServiceBroker server 'fe3224969d6d4bb9bb7114c302bb86a0'.
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : Disposing ServiceBroker server '871d37f9d0eb4a039c2b42ea48cf9f41'.
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 16:23:39 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer read: Content-Length: 194
+
+{"jsonrpc":"2.0","id":2,"method":"handshake","params":[{"supportedConnections":"IpcPipe","localServiceHost":{"operatingSystem":0,"processArchitecture":1,"runtime":2,"runtimeVersion":"11.0.0"}}]}
+11/25/2026 16:23:40 Hora oficial do Brasil : Information : Microsoft.VisualStudio.LaunchConfigurationService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}
+11/25/2026 16:23:40 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.Query.Remoting.QueryExecutionService-RemoteServiceBrokerServer write: Content-Length: 38
+
+{"jsonrpc":"2.0","id":2,"result":null}

@@ -1,0 +1,5 @@
+Exception during registration:
+System.ComponentModel.Win32Exception (2): An error occurred trying to start process 'dotnet-suggest' with working directory 'c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64'. O sistema não pode encontrar o arquivo especificado.
+   at System.Diagnostics.Process.StartWithCreateProcess(ProcessStartInfo startInfo)
+   at System.CommandLine.Invocation.Process.StartProcess(String command, String args, String workingDir, Action`1 stdOut, Action`1 stdErr, ValueTuple`2[] environmentVariables)
+   at System.CommandLine.CommandLineBuilderExtensions.<>c.<<RegisterWithDotnetSuggest>b__4_1>d.MoveNext()

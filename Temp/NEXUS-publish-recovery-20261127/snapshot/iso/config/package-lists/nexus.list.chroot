@@ -1,0 +1,22 @@
+# Minimal Debian live desktop and basic, authorized diagnostics.
+# No Kali repositories or unreviewed third-party packages are added.
+live-boot
+live-config
+live-config-systemd
+systemd-sysv
+sudo
+xfce4
+xfce4-terminal
+lightdm
+network-manager
+network-manager-gnome
+firefox-esr
+nmap
+lynis
+ca-certificates
+curl
+less
+nano
+locales
+keyboard-configuration
+fonts-dejavu-core

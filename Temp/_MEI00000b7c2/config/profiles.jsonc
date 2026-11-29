@@ -1,0 +1,148 @@
+{
+  "$schema": "./profiles.schema.json",
+  // Product and service capabilities are embedded per endpoint profile.
+  "current": "maruti",
+  "profiles": {
+    "dev": {
+      "urls": {
+        "baseDomain": "codemate.ai",
+        "autocomplete": "https://autocomplete.codemate.ai",
+        "embeddings": "https://embeddings.codemate.ai",
+        "backend": "http://localhost:8000",
+        "identityApi": "https://api.identity.codemate.ai",
+        "identityClient": "https://identity.codemate.ai",
+        "analytics": "https://analytics.codemate.ai",
+        "releaseCenter": "https://api.devdash.codemate.ai",
+        "memory": "http://localhost:8096",
+        "webApps": {
+          "build": "https://build.codemate.ai",
+          "dashboard": "https://app.codemate.ai",
+        },
+        "urls": {
+          "docs": "https://docs.codemate.ai/",
+          "contact": "https://app.codemate.ai/contact",
+          "pricing": "https://codemate.ai/pricing#faq",
+          "github": "https://github.com/CodeMate-AI",
+        },
+      },
+      "flags": {
+        "enable_websearch": true,
+        "enable_autocomplete": false,
+        "enable_workspace_agent": true,
+        "enable_memory": true,
+        "enable_stt": true,
+        "available_products": ["cora", "cora_cli", "build", "c-dash"],
+      },
+    },
+    "codemate": {
+      "urls": {
+        "baseDomain": "codemate.ai",
+        "autocomplete": "https://autocomplete.codemate.ai",
+        "embeddings": "https://embeddings.codemate.ai",
+        "backend": "https://backend.codemate.ai",
+        "identityApi": "https://api.identity.codemate.ai",
+        "identityClient": "https://identity.codemate.ai",
+        "analytics": "https://analytics.codemate.ai",
+        "releaseCenter": "https://api.devdash.codemate.ai",
+        "memory": "https://memory.codemate.ai",
+        "webApps": {
+          "build": "https://build.codemate.ai",
+          "dashboard": "https://app.codemate.ai",
+        },
+        "urls": {
+          "docs": "https://docs.codemate.ai/",
+          "contact": "https://app.codemate.ai/contact",
+          "pricing": "https://codemate.ai/pricing#faq",
+          "github": "https://github.com/CodeMate-AI",
+        },
+      },
+      "flags": {
+        "enable_websearch": true,
+        "enable_autocomplete": false,
+        "enable_workspace_agent": true,
+        "enable_memory": false,
+        "enable_stt": true,
+        "available_products": [
+          "cora",
+          // Not available to B2C as of now
+          "cora_cli",
+          "build",
+          "c-dash",
+        ],
+      },
+    },
+    "maruti": {
+      "urls": {
+        "baseDomain": "aisdlcmarutisuzuki.com",
+        "autocomplete": "https://autocomplete.codemate.ai",
+        "embeddings": "https://embeddings.codemate.ai",
+        "backend": "https://backend.aisdlcmarutisuzuki.com",
+        "identityApi": "https://api-identity.aisdlcmarutisuzuki.com",
+        "identityClient": "https://identity.aisdlcmarutisuzuki.com",
+        "analytics": "https://analytics.aisdlcmarutisuzuki.com",
+        "releaseCenter": "https://app-dash.aisdlcmarutisuzuki.com",
+        "memory": "https://memory.aisdlcmarutisuzuki.com",
+        "webApps": {
+          "build": "https://build.aisdlcmarutisuzuki.com",
+          "dashboard": "https://app.aisdlcmarutisuzuki.com",
+        },
+        "urls": {
+          "docs": "https://docs.codemate.ai/",
+          "contact": "https://app.codemate.ai/contact",
+          "pricing": "https://codemate.ai/pricing#faq",
+          "github": "https://github.com/CodeMate-AI",
+        },
+      },
+      "flags": {
+        "enable_websearch": true,
+        "enable_autocomplete": true,
+        "enable_workspace_agent": true,
+        "enable_memory": true,
+        "enable_stt": false,
+        "available_products": ["cora", "cora_cli", "build", "c-dash"],
+      },
+    },
+    "hp": {
+      // HPE deployment URLs:
+      // Base URL: https://codemate.ai-application.lr5ftc.local/
+      // Web application: https://codemate.ai-application.lr5ftc.local/ or /app
+      // Build frontend: https://codemate.ai-application.lr5ftc.local/build
+      // Build backend: https://codemate.ai-application.lr5ftc.local/build/api
+      // IAM client: https://codemate.ai-application.lr5ftc.local/identity
+      // IAM API/server: https://codemate.ai-application.lr5ftc.local/api/identity
+      // Main backend: https://codemate.ai-application.lr5ftc.local/backend or /api/v3
+      // Analytics: https://codemate.ai-application.lr5ftc.local/analytics
+      // PR Agent: https://codemate.ai-application.lr5ftc.local/pr-agent
+      // Web OAuth callback: https://codemate.ai-application.lr5ftc.local/secure__
+      // Build OAuth callback: https://codemate.ai-application.lr5ftc.local/secure__build
+      "urls": {
+        "baseDomain": "codemate.ai-application.lr5ftc.local",
+        "autocomplete": "https://autocomplete.codemate.ai",
+        "embeddings": "https://embeddings.codemate.ai",
+        "backend": "https://codemate.ai-application.lr5ftc.local/backend",
+        "identityApi": "https://codemate.ai-application.lr5ftc.local/api/identity",
+        "identityClient": "https://codemate.ai-application.lr5ftc.local/identity",
+        "analytics": "https://codemate.ai-application.lr5ftc.local/analytics",
+        "releaseCenter": "https://api.devdash.codemate.ai",
+        "webApps": {
+          "build": "https://codemate.ai-application.lr5ftc.local/build",
+          "dashboard": "https://codemate.ai-application.lr5ftc.local/app",
+        },
+        "urls": {
+          "docs": "https://docs.codemate.ai/",
+          "contact": "https://app.codemate.ai/contact",
+          "pricing": "https://codemate.ai/pricing#faq",
+          "github": "https://github.com/CodeMate-AI",
+        },
+      },
+      "flags": {
+        "enable_websearch": true,
+        "enable_autocomplete": true,
+        "enable_workspace_agent": true,
+        "enable_memory": false,
+        "enable_stt": false,
+        "available_products": ["cora", "cora_cli", "build", "c-dash"],
+      },
+    },
+  },
+}

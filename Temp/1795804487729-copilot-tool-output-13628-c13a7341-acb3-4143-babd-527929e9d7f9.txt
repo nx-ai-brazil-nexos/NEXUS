@@ -1,0 +1,558 @@
+--- refs ---
+a042100e2b9ccc42100565b90891e1bd6ffd6338
+0ebb1b1127277e2a3ecc9945074eda1be182fec4
+8bbc52dd2f7b68ea4ecc81a44f4fddb5289b6f3d
+baf072ee82a1e39d4789c07d1c11b347ad04bdcf
+--- commit ancestry and tree ids ---
+tree 20b39439dc0819f906f20d3dffd361f3d6f7e6c3
+author THE DEV <80784964+THZWolf@users.noreply.github.com> 1795761137 -0300
+committer THE DEV <80784964+THZWolf@users.noreply.github.com> 1795761137 -0300
+
+NEXUS: initialize repository
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+tree 2e909072de71c1d738aa249d53168f18f4a3051b
+parent 8bbc52dd2f7b68ea4ecc81a44f4fddb5289b6f3d
+author THE DEV <80784964+THZWolf@users.noreply.github.com> 1795761191 -0300
+committer THE DEV <80784964+THZWolf@users.noreply.github.com> 1795761191 -0300
+
+NEXUS: add defensive desktop and build tooling
+
+Import the defensive Debian desktop, Windows launcher and setup, and ISO build and validation workflows. Pin OpenJarvis and Godseye as upstream submodules.
+--- diff paths vs feature ---
+A	.kilo/agents/data.md
+A	.kilo/skills/adbc/LICENSE
+A	.kilo/skills/adbc/SKILL.md
+A	.kilo/skills/adbc/resources/connection-profiles.md
+A	.kilo/skills/adbc/resources/drivers/duckdb.md
+A	.kilo/skills/adbc/resources/drivers/flightsql.md
+A	.kilo/skills/adbc/resources/drivers/mysql.md
+A	.kilo/skills/adbc/resources/drivers/postgresql.md
+A	.kilo/skills/adbc/resources/drivers/snowflake.md
+A	.kilo/skills/adbc/resources/drivers/sqlite.md
+A	.kilo/skills/adbc/resources/languages/cpp.md
+A	.kilo/skills/adbc/resources/languages/go.md
+A	.kilo/skills/adbc/resources/languages/javascript.md
+A	.kilo/skills/adbc/resources/languages/python.md
+A	.kilo/skills/adbc/resources/languages/r.md
+A	.kilo/skills/adbc/resources/languages/rust.md
+A	.kilo/skills/agent-md-refactor/LICENSE
+A	.kilo/skills/agent-md-refactor/README.md
+A	.kilo/skills/agent-md-refactor/SKILL.md
+A	Google AI Studio/8d868224-8833-40a4-84b9-b075c07a229d.png
+A	"Google AI Studio/Arquitetura L\303\263gica e Simula\303\247\303\243o Python"
+A	"Google AI Studio/Desafio de Tradu\303\247\303\243o de Tabuletas Ass\303\255rias"
+A	Google AI Studio/March Madness Data Processing
+A	Google AI Studio/Model Loading and Generation_
+A	Google AI Studio/Modelagem de Dados de Basquete
+A	Google AI Studio/Shadowed Parallel Channels TSP Solver
+A	Google AI Studio/applet_access_history.json
+A	Google AI Studio/basquete-machine-learning-mania-2026-perquet.ipynb
+A	Google AI Studio/especificacao_tecnica_np_unificado(1).pdf
+A	Google AI Studio/especificacao_tecnica_np_unificado.pdf
+A	"Kit de Certifica\303\247\303\243o de Aplicativos Windows [Windows App Certification Kit] - Resultados do Teste.html"
+A	NEXUS--BETA-TESTE-V1-
+A	NEXUSOSS/NEXUSOSS.viso
+A	iso/VERSION
+M	iso/auto/config
+A	iso/config/archives/nexus-security.list.chroot
+D	iso/config/includes.chroot/usr/share/applications/nexus-preview.desktop
+A	iso/config/package-lists/live.list.chroot
+M	iso/config/package-lists/nexus.list.chroot
+A	iso/config/preseed.cfg
+A	nexus os project
+M	nexus-os/index.html
+--- commit-specific summary ---
+ .kilo/agents/data.md                               |   27 +
+ .kilo/skills/adbc/LICENSE                          |  201 ++
+ .kilo/skills/adbc/SKILL.md                         |  101 +
+ .kilo/skills/adbc/resources/connection-profiles.md |   64 +
+ .kilo/skills/adbc/resources/drivers/duckdb.md      |   17 +
+ .kilo/skills/adbc/resources/drivers/flightsql.md   |   40 +
+ .kilo/skills/adbc/resources/drivers/mysql.md       |   43 +
+ .kilo/skills/adbc/resources/drivers/postgresql.md  |   33 +
+ .kilo/skills/adbc/resources/drivers/snowflake.md   |  150 ++
+ .kilo/skills/adbc/resources/drivers/sqlite.md      |   26 +
+ .kilo/skills/adbc/resources/languages/cpp.md       |  270 ++
+ .kilo/skills/adbc/resources/languages/go.md        |  217 ++
+ .../skills/adbc/resources/languages/javascript.md  |  111 +
+ .kilo/skills/adbc/resources/languages/python.md    |   91 +
+ .kilo/skills/adbc/resources/languages/r.md         |   66 +
+ .kilo/skills/adbc/resources/languages/rust.md      |  155 ++
+ .kilo/skills/agent-md-refactor/LICENSE             |   21 +
+ .kilo/skills/agent-md-refactor/README.md           |  227 ++
+ .kilo/skills/agent-md-refactor/SKILL.md            |  296 +++
+ .../8d868224-8833-40a4-84b9-b075c07a229d.png       |  Bin 0 -> 2598224 bytes
+ ...L\303\263gica e Simula\303\247\303\243o Python" |  426 ++++
+ ...\303\247\303\243o de Tabuletas Ass\303\255rias" |  568 +++++
+ Google AI Studio/March Madness Data Processing     | 1039 ++++++++
+ Google AI Studio/Model Loading and Generation_     |  849 +++++++
+ Google AI Studio/Modelagem de Dados de Basquete    | 2577 ++++++++++++++++++++
+ .../Shadowed Parallel Channels TSP Solver          |  403 +++
+ Google AI Studio/applet_access_history.json        |  461 ++++
+ ...quete-machine-learning-mania-2026-perquet.ipynb |  154 ++
+ .../especificacao_tecnica_np_unificado(1).pdf      |  Bin 0 -> 37742 bytes
+ .../especificacao_tecnica_np_unificado.pdf         |  Bin 0 -> 37742 bytes
+ ... Certification Kit] - Resultados do Teste.html" |  Bin 0 -> 31248 bytes
+ NEXUS--BETA-TESTE-V1-                              |    1 +
+ NEXUSOSS/NEXUSOSS.viso                             |    4 +
+ iso/VERSION                                        |    1 +
+ iso/auto/config                                    |   16 +-
+ iso/config/archives/nexus-security.list.chroot     |    1 +
+ .../usr/share/applications/nexus-preview.desktop   |    9 -
+ iso/config/package-lists/live.list.chroot          |    7 +
+ iso/config/package-lists/nexus.list.chroot         |   39 +-
+ iso/config/preseed.cfg                             |   11 +
+ nexus os project                                   |    1 +
+ nexus-os/index.html                                |  234 +-
+ 42 files changed, 8918 insertions(+), 39 deletions(-)
+--- parent diff names ---
+A	.gitattributes
+A	.github/workflows/test-iso.yml
+A	.gitignore
+A	.kilo/agents/data.md
+A	.kilo/skills/adbc/LICENSE
+A	.kilo/skills/adbc/SKILL.md
+A	.kilo/skills/adbc/resources/connection-profiles.md
+A	.kilo/skills/adbc/resources/drivers/duckdb.md
+A	.kilo/skills/adbc/resources/drivers/flightsql.md
+A	.kilo/skills/adbc/resources/drivers/mysql.md
+A	.kilo/skills/adbc/resources/drivers/postgresql.md
+A	.kilo/skills/adbc/resources/drivers/snowflake.md
+A	.kilo/skills/adbc/resources/drivers/sqlite.md
+A	.kilo/skills/adbc/resources/languages/cpp.md
+A	.kilo/skills/adbc/resources/languages/go.md
+A	.kilo/skills/adbc/resources/languages/javascript.md
+A	.kilo/skills/adbc/resources/languages/python.md
+A	.kilo/skills/adbc/resources/languages/r.md
+A	.kilo/skills/adbc/resources/languages/rust.md
+A	.kilo/skills/agent-md-refactor/LICENSE
+A	.kilo/skills/agent-md-refactor/README.md
+A	.kilo/skills/agent-md-refactor/SKILL.md
+A	Google AI Studio/8d868224-8833-40a4-84b9-b075c07a229d.png
+A	"Google AI Studio/Arquitetura L\303\263gica e Simula\303\247\303\243o Python"
+A	"Google AI Studio/Desafio de Tradu\303\247\303\243o de Tabuletas Ass\303\255rias"
+A	Google AI Studio/March Madness Data Processing
+A	Google AI Studio/Model Loading and Generation_
+A	Google AI Studio/Modelagem de Dados de Basquete
+A	Google AI Studio/Shadowed Parallel Channels TSP Solver
+A	Google AI Studio/applet_access_history.json
+A	Google AI Studio/basquete-machine-learning-mania-2026-perquet.ipynb
+A	Google AI Studio/especificacao_tecnica_np_unificado(1).pdf
+A	Google AI Studio/especificacao_tecnica_np_unificado.pdf
+A	"Kit de Certifica\303\247\303\243o de Aplicativos Windows [Windows App Certification Kit] - Resultados do Teste.html"
+A	NEXUS--BETA-TESTE-V1-
+A	NEXUSOSS/NEXUSOSS.viso
+A	README.md
+M	iso/.gitignore
+M	iso/README.md
+A	iso/VERSION
+M	iso/auto/config
+A	iso/build-netinst.sh
+M	iso/build.sh
+A	iso/config/archives/nexus-security.list.chroot
+D	iso/config/includes.chroot/usr/share/applications/nexus-preview.desktop
+D	iso/config/includes.chroot/usr/share/nexus-os/index.html
+A	iso/config/package-lists/live.list.chroot
+M	iso/config/package-lists/nexus.list.chroot
+A	iso/config/preseed.cfg
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Accessibility.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/KaliHyperVLauncher.deps.json
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/KaliHyperVLauncher.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/KaliHyperVLauncher.exe
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/KaliHyperVLauncher.pdb
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/KaliHyperVLauncher.runtimeconfig.json
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.CSharp.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.DiaSymReader.Native.amd64.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.VisualBasic.Core.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.VisualBasic.Forms.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.VisualBasic.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.Win32.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.Win32.Registry.AccessControl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.Win32.Registry.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/Microsoft.Win32.SystemEvents.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.AppContext.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Buffers.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.CodeDom.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Collections.Concurrent.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Collections.Immutable.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Collections.NonGeneric.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Collections.Specialized.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Collections.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.Annotations.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.DataAnnotations.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.EventBasedAsync.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.TypeConverter.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ComponentModel.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Configuration.ConfigurationManager.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Configuration.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Console.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Core.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Data.Common.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Data.DataSetExtensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Data.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Design.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.Contracts.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.Debug.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.DiagnosticSource.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.EventLog.Messages.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.EventLog.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.FileVersionInfo.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.PerformanceCounter.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.Process.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.StackTrace.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.TextWriterTraceListener.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.Tools.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.TraceSource.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Diagnostics.Tracing.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.DirectoryServices.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Drawing.Common.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Drawing.Design.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Drawing.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Drawing.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Dynamic.Runtime.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Formats.Asn1.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Formats.Nrbf.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Formats.Tar.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Globalization.Calendars.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Globalization.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Globalization.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Compression.Brotli.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Compression.FileSystem.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Compression.Native.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Compression.ZipFile.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Compression.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.FileSystem.AccessControl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.FileSystem.DriveInfo.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.FileSystem.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.FileSystem.Watcher.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.FileSystem.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.IsolatedStorage.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.MemoryMappedFiles.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Packaging.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Pipelines.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Pipes.AccessControl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.Pipes.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.UnmanagedMemoryStream.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.IO.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Linq.AsyncEnumerable.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Linq.Expressions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Linq.Parallel.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Linq.Queryable.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Linq.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Memory.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Http.Json.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Http.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.HttpListener.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Mail.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.NameResolution.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.NetworkInformation.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Ping.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Quic.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Requests.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Security.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.ServerSentEvents.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.ServicePoint.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.Sockets.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.WebClient.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.WebHeaderCollection.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.WebProxy.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.WebSockets.Client.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.WebSockets.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Net.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Numerics.Vectors.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Numerics.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ObjectModel.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.CoreLib.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.DataContractSerialization.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.Uri.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.Windows.Core.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.Windows.GdiPlus.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.Xml.Linq.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Private.Xml.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.DispatchProxy.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Emit.ILGeneration.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Emit.Lightweight.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Emit.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Metadata.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.TypeExtensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Reflection.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Resources.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Resources.Reader.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Resources.ResourceManager.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Resources.Writer.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.CompilerServices.Unsafe.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.CompilerServices.VisualC.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Handles.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.InteropServices.JavaScript.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.InteropServices.RuntimeInformation.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.InteropServices.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Intrinsics.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Loader.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Numerics.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Serialization.Formatters.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Serialization.Json.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Serialization.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Serialization.Xml.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.Serialization.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Runtime.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.AccessControl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Claims.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Algorithms.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Cng.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Csp.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Encoding.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.OpenSsl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Pkcs.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.ProtectedData.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.X509Certificates.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.Xml.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Cryptography.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Permissions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Principal.Windows.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.Principal.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.SecureString.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Security.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ServiceModel.Web.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ServiceProcess.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.Encoding.CodePages.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.Encoding.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.Encoding.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.Encodings.Web.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.Json.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Text.RegularExpressions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.AccessControl.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Channels.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Overlapped.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Tasks.Dataflow.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Tasks.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Tasks.Parallel.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Tasks.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Thread.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.ThreadPool.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.Timer.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Threading.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Transactions.Local.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Transactions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.ValueTuple.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Web.HttpUtility.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Web.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.Extensions.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.Forms.Design.Editors.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.Forms.Design.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.Forms.Primitives.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.Forms.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Windows.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.Linq.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.ReaderWriter.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.Serialization.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.XDocument.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.XPath.XDocument.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.XPath.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.XmlDocument.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.XmlSerializer.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.Xml.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/System.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/WindowsBase.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/clretwrc.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/clrgc.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/clrgcexp.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/clrjit.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/coreclr.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/createdump.exe
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/cs/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/cs/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/cs/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/cs/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/de/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/de/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/de/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/de/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/es/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/es/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/es/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/es/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/fr/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/fr/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/fr/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/fr/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/hostfxr.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/hostpolicy.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/it/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/it/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/it/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/it/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ja/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ja/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ja/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ja/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ko/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ko/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ko/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ko/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/mscordaccore.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/mscordaccore_amd64_amd64_10.0.1326.50504.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/mscordbi.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/mscorlib.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/mscorrc.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/msquic.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/netstandard.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pl/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pl/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pl/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pl/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pt-BR/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pt-BR/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pt-BR/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/pt-BR/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ru/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ru/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ru/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/ru/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/tr/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/tr/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/tr/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/tr/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hans/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hans/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hans/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hans/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hant/Microsoft.VisualBasic.Forms.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hant/System.Windows.Forms.Design.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hant/System.Windows.Forms.Primitives.resources.dll
+D	kali-hyperv-launcher/bin/Release/net10.0-windows/win-x64/zh-Hant/System.Windows.Forms.resources.dll
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/KaliHyperVLauncher.AssemblyInfo.cs
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/KaliHyperVLauncher.AssemblyInfoInputs.cache
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/KaliHyperVLauncher.GeneratedMSBuildEditorConfig.editorconfig
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/KaliHyperVLauncher.GlobalUsings.g.cs
+D	kali-hyperv-launcher/obj/Debug/net10.0-windows/win-x64/KaliHyperVLauncher.assets.cache
+D	kali-hyperv-launcher/obj/KaliHyperVLauncher.csproj.nuget.dgspec.json
+D	kali-hyperv-launcher/obj/KaliHyperVLauncher.csproj.nuget.g.props
+D	kali-hyperv-launcher/obj/KaliHyperVLauncher.csproj.nuget.g.targets
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHype.CE06EC39.Up2Date
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.AssemblyInfo.cs
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.AssemblyInfoInputs.cache
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.GeneratedMSBuildEditorConfig.editorconfig
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.GlobalUsings.g.cs
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.assets.cache
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.csproj.CoreCompileInputs.cache
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.csproj.FileListAbsolute.txt
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.dll
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.genruntimeconfig.cache
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/KaliHyperVLauncher.pdb
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/apphost.exe
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/ref/KaliHyperVLauncher.dll
+D	kali-hyperv-launcher/obj/Release/net10.0-windows/win-x64/refint/KaliHyperVLauncher.dll
+D	kali-hyperv-launcher/obj/project.assets.json
+D	kali-hyperv-launcher/obj/project.nuget.cache
+A	nexu-builder/apply-profile.py
+A	nexu-builder/build-iso.sh
+A	nexu-builder/hooks/0500-nexus-services.hook.chroot
+A	nexu-builder/lib/build-common.sh
+A	nexu-builder/overlay/etc/docker/daemon.json
+A	nexu-builder/overlay/etc/nexus-os/trusted-imports.json
+A	nexu-builder/overlay/etc/nexus-os/win32-apps.json
+A	nexu-builder/overlay/etc/systemd/journald.conf
+A	nexu-builder/overlay/etc/systemd/system/docker.service.d/iowait.conf
+A	nexu-builder/overlay/etc/systemd/system/nexu-sanity-firstboot.service
+A	nexu-builder/overlay/etc/systemd/system/nexu-status-boot.service
+A	nexu-builder/overlay/etc/systemd/system/nexus-avatar.service
+A	nexu-builder/overlay/etc/systemd/system/nexus-docker-cleanup.service
+A	nexu-builder/overlay/etc/systemd/system/nexus-docker-cleanup.timer
+A	nexu-builder/overlay/etc/systemd/system/nexus-launch.service
+A	nexu-builder/overlay/etc/systemd/system/nexus-server.service
+A	nexu-builder/overlay/etc/systemd/system/open-eye.service
+A	nexu-builder/overlay/etc/systemd/system/open-jarvis.service
+A	nexu-builder/overlay/etc/systemd/system/postgresql.service.d/iowait.conf
+A	nexu-builder/overlay/usr/share/applications/nexu-avatar.desktop
+A	nexu-builder/overlay/usr/share/applications/nexus-openjarvis-chat.desktop
+A	nexu-builder/overlay/usr/share/applications/nexus-openjarvis-install.desktop
+A	nexu-builder/test-iso-headless.sh
+A	nexu-builder/test-iso-qemu.sh
+A	nexu-builder/tests/test_apply_profile.py
+A	nexu-builder/tests/test_avatar_personality.py
+A	nexu-builder/tests/test_build_common_sh.py
+A	nexu-builder/tests/test_build_scripts_sh.py
+A	nexu-builder/tests/test_build_setup_ps1.py
+A	nexu-builder/tests/test_defensive_iso_profile.py
+A	nexu-builder/tests/test_event_store.py
+A	nexu-builder/tests/test_hybrid_runtime.py
+A	nexu-builder/tests/test_install_openjarvis.py
+A	nexu-builder/tests/test_installer_wizard.py
+A	nexu-builder/tests/test_kali_catalog.py
+A	nexu-builder/tests/test_nexus_launch.py
+A	nexu-builder/tests/test_profile_schema.py
+A	nexu-builder/tests/test_server_policy.py
+A	nexu-builder/tests/test_service_coordinator.py
+A	nexu-builder/tests/test_web_importer.py
+A	nexus os project
+A	nexus-cpu-gpu-launcher/LauncherForm.cs
+A	nexus-cpu-gpu-launcher/NexusCpuGpuLauncher.csproj
+A	nexus-cpu-gpu-launcher/Program.cs
+A	nexus-cpu-gpu-launcher/README.md
+A	nexus-desktop.tests/DesktopPresenterTests.cs
+A	nexus-desktop.tests/FakeModuleLauncher.cs
+A	nexus-desktop.tests/FakeView.cs
+A	nexus-desktop.tests/ModuleLauncherTests.cs
+A	nexus-desktop.tests/NavigationPolicyTests.cs
+A	nexus-desktop.tests/NexusDesktop.Tests.csproj
+A	nexus-desktop.tests/NexusPathsTests.cs
+A	nexus-desktop.tests/ServiceProcessesTests.cs
+A	nexus-desktop.tests/TestPaths.cs
+A	nexus-desktop/.gitignore
+A	nexus-desktop/AppTheme.cs
+A	nexus-desktop/DesktopForm.cs
+A	nexus-desktop/DesktopPresenter.cs
+A	nexus-desktop/IDesktopView.cs
+A	nexus-desktop/Modules/IModuleLauncher.cs
+A	nexus-desktop/Modules/ModuleLauncher.cs
+A	nexus-desktop/Modules/NavigationPolicy.cs
+A	nexus-desktop/Modules/NexusPaths.cs
+A	nexus-desktop/Modules/ServiceProcesses.cs
+A	nexus-desktop/NexusDesktop.csproj
+A	nexus-desktop/Program.cs
+A	nexus-desktop/UI/ModuleBrowser.cs
+A	nexus-desktop/UI/ModuleToolbar.cs
+A	nexus-desktop/UI/StatusLogPanel.cs
+A	nexus-os/ai/__init__.py
+A	nexus-os/ai/avatar_core.py
+A	nexus-os/ai/personality.json
+A	nexus-os/ai/personality.py
+A	nexus-os/cleanup-docker.sh
+A	nexus-os/core/__init__.py
+A	nexus-os/core/event_store.py
+A	nexus-os/core/hybrid_runtime.py
+A	nexus-os/core/local_server.py
+A	nexus-os/core/profile_schema.py
+A	nexus-os/core/server_policy.py
+A	nexus-os/core/service_coordinator.py
+A	nexus-os/core/web_importer.py
+M	nexus-os/index.html
+A	nexus-os/kali-tools-data.js
+A	nexus-os/kali-tools.html
+A	nexus-os/nexus-desktopos-wallpaper.svg
+A	nexus-os/nexus_launch.py
+A	nexus-os/sanity-test.sh
+A	nexus-os/security-center.html
+A	nexus-os/ui/__init__.py
+A	nexus-os/ui/dragon-mage.svg
+A	nexus-os/ui/installer_wizard.py
+A	nexus-setup/.gitignore
+A	nexus-setup/Build-Setup.ps1
+A	nexus-setup/BuildSetup.Common.ps1
+A	nexus-setup/NexusDesktopOS-Security-Setup-2026.10.exe.sha256
+A	nexus-setup/NexusSetup.csproj
+A	nexus-setup/Program.cs
+A	nexus-setup/README.md
+A	nexus-setup/SetupForm.cs
+A	patches/godseye-loopback-bind.patch
+A	scripts/install-openjarvis.sh
+A	scripts/update_kali_catalog.py
