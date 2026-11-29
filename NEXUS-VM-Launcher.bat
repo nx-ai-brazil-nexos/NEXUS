@@ -1,6 +1,7 @@
 @echo off
 setlocal
-set "VBM=C:\Program Files\Oracle\VirtualBox\VBoxManage.exe"
+set "VBM=C:\Program Files\Oracle\VBoxManage.exe"
+if not exist "%VBM%" set "VBM=C:\Program Files\Oracle\VirtualBox\VBoxManage.exe"
 set "VM_NAME=NEXUS-NEW"
 
 if not exist "%VBM%" (
