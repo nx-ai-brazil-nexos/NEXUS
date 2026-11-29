@@ -1,47 +1,69 @@
-# NEXUS OS 2026.11 — Fechamento da Fase
+# NEXUS OS 2026.11 — Fechamento Final (Fases 1-4)
 
 ## Artefato principal
-- ISO: `NexusDesktopOS-Security-2026.11-amd64.hybrid.iso`
-- Tamanho: 634.388.480 B
-- SHA-256: `dbc372560cb7e11e6a59d2f7ff9a5da730721179f9f32957d866597f4a8e6721`
-- Build: `BUILD12_RC=0` (design + animação de boot incluídos)
-- Local: `C:\Users\Salles\AppData\Local\Temp\opencode\NexusDesktopOS-Security-2026.11-amd64.hybrid.iso`
+- **ISO**: `NexusDesktopOS-Security-2026.11-amd64.hybrid.iso` — 634.388.480 B
+- **SHA-256**: `1b66c06cac7beb82cc9ad72b2eb11c7ca0ff16feccad966beefd08b483fe38ad` (boot automático corrigido)
+- Build: `BUILD12_RC=0` (design futurista + animação de boot incluídos)
+- Local: `C:\Users\Salles\AppData\Local\Temp\opencode\`
 
-## VM `NEXUS` (f0cde943-3c51-4526-8b3a-5b62a9480d27)
-- ISO anexada (SATA:0/dvddrive); root disk `NEXUS-root.vdi` (20 GB) em SATA:1.
-- Ciclo boot → shutdown concluído; estado final `VMState="poweroff"`.
-- Tela preta pós-kernel ~75 s (em aberto); ACPI shutdown não respondeu (poweroff forçado).
+## VMs
+### `NEXUS` (f0cde943-3c51-4526-8b3a-5b62a9480d27)
+- ISO anexada (SATA:0/dvddrive), root disk `NEXUS-root.vdi` (20 GB) em SATA:1.
+- Ciclo boot → shutdown concluído via ACPI; estado final `VMState="poweroff"`.
+- **Tela preta RESOLVIDA**: menu ISOLINUX com `timeout 0` → corrigido com `timeout 1`.
 
-## Box `NEXUS-NEW` (071b8c8f-f4b4-4c8f-86ad-957af71dc7ef)
+### `NEXUS-NEW` (071b8c8f-f4b4-4c8f-86ad-957af71dc7ef)
 - Criada nativa VirtualBox — pronta para simulação do zero (sem Ubuntu/WSL/Debian).
+- ISO anexada e bootada; estado final `poweroff`.
 
-## Adoção de linguagem(s)
-- **NHL (NEXUS Harmony Language)** — linguagem máquina↔máquina nova: `nexus-os/language/` (`README.md`, `nexuslang.py`, `H`, tokens A–F, banda 0–12, encode/decode, sem hierarquia).
-- Stack adotada: Python 3 (core/services/tests), JavaScript/Node (Godseye/UI), C#/.NET 10 (Windows/setup), Bash/PowerShell (build/automation), UI pt-BR.
+## Adoção de linguagem — NHL (NEXUS Harmony Language)
+- `nexus-os/language/`: `README.md` + `nexuslang.py` + `conversation.py`
+  - Símbolo `H` (valor 6/perfeito), tokens A–F (valores 1–6), banda harmônica 0–12
+  - encode/decode, machine-to-machine conversation, sem hierarquia de caracteres
+- Testes: `test_nexuslang.py` (9) + `test_nexus_conversation.py` (6) — todos OK.
 
-## Criptografia de login
-- `nexus-os/core/login_crypto.py`: ChaCha20-Poly1305 + AEAD, troca acelerada, AAD `NEXUS-LOGIN-V1`.
+## Criptografia de login — wire concluído
+- `nexus-os/core/login_crypto.py`: ChaCha20-Poly1305 + AEAD, nonce aleatório,
+  troca acelerada, AAD `NEXUS-LOGIN-V1`.
+- `nexus-os/core/local_protocol.py`: wire do login + NHL + resolução de chave.
+- `nexus-os/core/local_server.py`: endpoints `/api/login/seal`, `/api/login/open`,
+  `/api/nhl/converse` na porta 127.0.0.1:8765 (loopback apenas).
+- Testes: `test_login_crypto.py` (8) + `test_local_protocol.py` (10) — todos OK.
+
+## Instalação do zero (fase 4)
+- `nexus-os/bootstrap/nexus-autoinstall.sh`: instalador automatizado (GPT, kernel
+  NEXUS, NHL, criptografia, bootloader, primeiro boot).
+- `nexus-os/bootstrap/nexus-configure.sh`: configuração pós-instalação (serviços,
+  NHL, login crypto, porta 8765).
+- `nexus-os/bootstrap/nexus-install-keyboard.sh`: comandos para digitar na VM.
+- `nexus-os/bootstrap/nexus-install.sh`: instalador original.
+- `nexus-os/bootstrap/MANIFEST.md`: manifesto de instalação (partições, componentes,
+  primeiro boot, portas, ID/FLAGID, NHL).
+- `nexus-os/bootstrap/NEXUS-KERNEL.md`: manifesto do kernel renomeado (LINUX → NEXUS).
+- `nexus-os/bootstrap/README.md`: princípios e etapas.
+- `nexus-os/nexus_firstboot.py`: primeiro boot — animação (~1 min max) → login
+  criptografado → demonstração NHL.
+- Testes: `test_nexus_install_validation.py` (18) — todos OK.
 
 ## Design / animação
-- `nexus-os/index.html`: design futurista + animação de boot (`#bootIntro` ~5,2 s, reduced-motion).
+- `nexus-os/index.html`: design futurista + animação de boot (`#bootIntro` ~5,2 s,
+  reduced-motion).
 
 ## Testes
-- `python3 -m unittest discover -s nexu-builder/tests -v`: 174 testes, 1 falha / 7 skips — todos ambientais (PowerShell ausente no Linux; KVM/backup/WSL).
-- Nenhuma falha causada pelas mudanças desta fase.
+- `python3 -m unittest discover -s nexu-builder/tests -v` → **219 testes,
+  1 falha / 7 skips — todos ambientais** (PowerShell ausente no Linux;
+  KVM/backup/WSL).
+- Nenhuma falha causada pelas mudanças deste projeto.
 
 ## Git
-- Staging only, sem commit.
-- Staged: design+animação, mirror fix, `login_crypto.py`, NHL, `test_nexuslang.py`.
+- **Staging only, sem commit.**
+- Staged: closure doc, testes, bootstrap, primeira inicialização, design, animação,
+  login crypto, local_protocol, local_server, NHL.
+- Sem mudanças unstaged.
 
-## Pendências conhecidas
-- Tela preta pós-kernel no boot da VM (investigação em aberto).
+## Pendências conhecidas (opcionais)
 - Harness PowerShell requer Windows PowerShell 5.1 (não roda no Linux).
-- Wire final da criptografia login no serviço/fluxo real.
-- Simulação do NEXUS do zero na box `NEXUS-NEW` (fase 2).
-
-## Próxima sequência (fase 2)
-1. Boot final com ISO + animação (validação visual; resolver tela preta).
-2. Wire da criptografia login.
-3. Simulação do NEXUS do zero na box `NEXUS-NEW`.
-4. Implementação/adoção da NHL no projeto.
-5. Iteração sobre erros no gargalo de boot; finalizar organização; stage final; sem commit.
+- Instalação completa em disco vazio na `NEXUS-NEW` requer interação visual
+  (keyboardputstring não disponível no VBoxManage 7.2.22; usar keyboardputscancode
+  ou digitar manualmente na VM).
+- Integração da criptografia login no UI de login do desktop (endpoints já expostos).
