@@ -25,7 +25,7 @@ if [ "$#" -ne 0 ]; then
     exit 2
 fi
 
-if ! nexus_require_commands lb mksquashfs unsquashfs sha256sum find install chmod cp python3; then
+if ! nexus_require_commands lb grep-aptavail mksquashfs unsquashfs sha256sum find install chmod cp python3; then
     exit 1
 fi
 

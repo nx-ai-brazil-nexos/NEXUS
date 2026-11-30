@@ -1,0 +1,191 @@
+test_main_requires_exactly_two_arguments (test_apply_profile.ApplyProfileTests.test_main_requires_exactly_two_arguments) ... Usage: apply-profile.py PROFILE.json DESTINATION_DIR
+ok
+test_rejects_markup_in_personality_name (test_apply_profile.ApplyProfileTests.test_rejects_markup_in_personality_name) ... Invalid avatar name or tone.
+ok
+test_rejects_unreadable_profile (test_apply_profile.ApplyProfileTests.test_rejects_unreadable_profile) ... Invalid build profile: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+ok
+test_rejects_unsupported_package (test_apply_profile.ApplyProfileTests.test_rejects_unsupported_package) ... Build profile contains unsupported package or visual settings.
+ok
+test_rejects_wrong_schema_version (test_apply_profile.ApplyProfileTests.test_rejects_wrong_schema_version) ... Unsupported build profile schema.
+ok
+test_writes_personality_and_selected_profile (test_apply_profile.ApplyProfileTests.test_writes_personality_and_selected_profile) ... ok
+test_loads_valid_personality (test_avatar_personality.LoadPersonalityTests.test_loads_valid_personality) ... ok
+test_rejects_invalid_json (test_avatar_personality.LoadPersonalityTests.test_rejects_invalid_json) ... ok
+test_rejects_missing_file (test_avatar_personality.LoadPersonalityTests.test_rejects_missing_file) ... ok
+test_rejects_non_string_name (test_avatar_personality.LoadPersonalityTests.test_rejects_non_string_name) ... ok
+test_rejects_unsupported_theme (test_avatar_personality.LoadPersonalityTests.test_rejects_unsupported_theme) ... ok
+test_applies_the_selected_theme (test_avatar_personality.RenderInterfaceTests.test_applies_the_selected_theme) ... ok
+test_contains_the_local_only_interface_copy (test_avatar_personality.RenderInterfaceTests.test_contains_the_local_only_interface_copy) ... ok
+test_escapes_ampersands (test_avatar_personality.RenderInterfaceTests.test_escapes_ampersands) ... ok
+test_escapes_markup_in_the_avatar_name (test_avatar_personality.RenderInterfaceTests.test_escapes_markup_in_the_avatar_name) ... ok
+test_uses_the_same_themes_as_the_build_contract (test_avatar_personality.RenderInterfaceTests.test_uses_the_same_themes_as_the_build_contract) ... ok
+test_library_passes_shell_syntax_check (test_build_common_sh.BuildCommonLibTests.test_library_passes_shell_syntax_check) ... ok
+test_release_iso_name_matches_the_artifact_convention (test_build_common_sh.BuildCommonLibTests.test_release_iso_name_matches_the_artifact_convention) ... ok
+test_require_amd64_fails_for_other_architectures (test_build_common_sh.BuildCommonLibTests.test_require_amd64_fails_for_other_architectures) ... ok
+test_require_amd64_passes_for_amd64 (test_build_common_sh.BuildCommonLibTests.test_require_amd64_passes_for_amd64) ... ok
+test_require_commands_accepts_resolvable_commands (test_build_common_sh.BuildCommonLibTests.test_require_commands_accepts_resolvable_commands) ... ok
+test_require_commands_reports_the_first_missing_command (test_build_common_sh.BuildCommonLibTests.test_require_commands_reports_the_first_missing_command) ... ok
+test_require_root_fails_with_the_caller_message (test_build_common_sh.BuildCommonLibTests.test_require_root_fails_with_the_caller_message) ... ok
+test_require_root_passes_for_root (test_build_common_sh.BuildCommonLibTests.test_require_root_passes_for_root) ... ok
+test_sourcing_has_no_side_effects (test_build_common_sh.BuildCommonLibTests.test_sourcing_has_no_side_effects) ... ok
+test_validate_version_accepts_only_yyyy_mm (test_build_common_sh.BuildCommonLibTests.test_validate_version_accepts_only_yyyy_mm) ... ok
+test_verify_squashfs_metadata_accepts_zstd_at_one_mib (test_build_common_sh.BuildCommonLibTests.test_verify_squashfs_metadata_accepts_zstd_at_one_mib) ... ok
+test_verify_squashfs_metadata_rejects_other_compression (test_build_common_sh.BuildCommonLibTests.test_verify_squashfs_metadata_rejects_other_compression) ... ok
+test_verify_squashfs_metadata_rejects_wrong_block_size (test_build_common_sh.BuildCommonLibTests.test_verify_squashfs_metadata_rejects_wrong_block_size) ... ok
+test_rejects_unknown_arguments (test_build_scripts_sh.BuildIsoScriptTests.test_rejects_unknown_arguments) ... ok
+test_reports_the_first_missing_build_command (test_build_scripts_sh.BuildIsoScriptTests.test_reports_the_first_missing_build_command) ... ok
+test_requires_amd64_host (test_build_scripts_sh.BuildIsoScriptTests.test_requires_amd64_host) ... ok
+test_requires_root (test_build_scripts_sh.BuildIsoScriptTests.test_requires_root) ... ok
+test_boot_status_over_serial_is_verified (test_build_scripts_sh.IsoBootHeadlessTests.test_boot_status_over_serial_is_verified) ... ok
+test_missing_boot_status_fails (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_boot_status_fails) ... ok
+test_missing_iso_file_is_a_usage_error (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_iso_file_is_a_usage_error) ... ok
+test_missing_qemu_and_timeout_are_reported (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_qemu_and_timeout_are_reported) ... ok
+test_qemu_failure_is_propagated (test_build_scripts_sh.IsoBootHeadlessTests.test_qemu_failure_is_propagated) ... ok
+test_requires_exactly_one_existing_iso (test_build_scripts_sh.IsoBootHeadlessTests.test_requires_exactly_one_existing_iso) ... ok
+test_timeout_exit_status_is_accepted (test_build_scripts_sh.IsoBootHeadlessTests.test_timeout_exit_status_is_accepted) ... ok
+test_defaults_to_tcg_with_the_documented_resources (test_build_scripts_sh.IsoBootQemuTests.test_defaults_to_tcg_with_the_documented_resources) ... ok
+test_memory_and_cpu_can_be_overridden (test_build_scripts_sh.IsoBootQemuTests.test_memory_and_cpu_can_be_overridden) ... ok
+test_requires_qemu (test_build_scripts_sh.IsoBootQemuTests.test_requires_qemu) ... ok
+test_usage_error_without_arguments (test_build_scripts_sh.IsoBootQemuTests.test_usage_error_without_arguments) ... ok
+test_missing_command_prints_the_dependency_hint (test_build_scripts_sh.IsoBuildScriptTests.test_missing_command_prints_the_dependency_hint) ... ok
+test_requires_amd64_host (test_build_scripts_sh.IsoBuildScriptTests.test_requires_amd64_host) ... ok
+test_requires_root (test_build_scripts_sh.IsoBuildScriptTests.test_requires_root) ... ok
+test_base_iso_sha512_mismatch_is_rejected (test_build_scripts_sh.NetInstScriptTests.test_base_iso_sha512_mismatch_is_rejected) ... ok
+test_missing_base_iso_is_reported (test_build_scripts_sh.NetInstScriptTests.test_missing_base_iso_is_reported) ... ok
+test_missing_xorriso_is_reported (test_build_scripts_sh.NetInstScriptTests.test_missing_xorriso_is_reported) ... ok
+test_reports_boot_marker_services_and_docker (test_build_scripts_sh.NexuStatusScriptTests.test_reports_boot_marker_services_and_docker) ... ok
+test_reports_docker_as_unavailable (test_build_scripts_sh.NexuStatusScriptTests.test_reports_docker_as_unavailable) ... ok
+test_packaging_and_retry_bodies_came_from_the_original (test_build_setup_ps1.BackupEquivalenceTests.test_packaging_and_retry_bodies_came_from_the_original) ... skipped 'the pre-refactor Build-Setup.ps1 backup is not present'
+test_path_literals_came_from_the_original (test_build_setup_ps1.BackupEquivalenceTests.test_path_literals_came_from_the_original) ... skipped 'the pre-refactor Build-Setup.ps1 backup is not present'
+test_transform_statements_came_from_the_original (test_build_setup_ps1.BackupEquivalenceTests.test_transform_statements_came_from_the_original) ... skipped 'the pre-refactor Build-Setup.ps1 backup is not present'
+test_harness_reports_no_failures (test_build_setup_ps1.PowerShellHarnessTests.test_harness_reports_no_failures) ... ok
+test_common_defines_every_helper (test_build_setup_ps1.SourceLayoutTests.test_common_defines_every_helper) ... ok
+test_files_keep_utf8_no_bom_and_lf_endings (test_build_setup_ps1.SourceLayoutTests.test_files_keep_utf8_no_bom_and_lf_endings) ... ok
+test_orchestrator_delegates_to_the_common_helpers (test_build_setup_ps1.SourceLayoutTests.test_orchestrator_delegates_to_the_common_helpers) ... ok
+test_orchestrator_stays_thin (test_build_setup_ps1.SourceLayoutTests.test_orchestrator_stays_thin) ... ok
+test_publish_paths_are_preserved (test_build_setup_ps1.SourceLayoutTests.test_publish_paths_are_preserved) ... ok
+test_excludes_intrusion_packages (test_defensive_iso_profile.DefensiveIsoProfileTests.test_excludes_intrusion_packages) ... FAIL
+test_includes_defensive_tools (test_defensive_iso_profile.DefensiveIsoProfileTests.test_includes_defensive_tools) ... FAIL
+test_events_are_persisted_and_queryable_by_cursor (test_event_store.EventStoreTests.test_events_are_persisted_and_queryable_by_cursor) ... ok
+test_loads_json_object (test_hybrid_runtime.AllowlistTests.test_loads_json_object) ... ok
+test_rejects_invalid_json (test_hybrid_runtime.AllowlistTests.test_rejects_invalid_json) ... ok
+test_rejects_missing_file (test_hybrid_runtime.AllowlistTests.test_rejects_missing_file) ... ok
+test_rejects_non_object_json (test_hybrid_runtime.AllowlistTests.test_rejects_non_object_json) ... ok
+test_accepts_a_normal_name (test_hybrid_runtime.AppNameTests.test_accepts_a_normal_name) ... ok
+test_rejects_empty_and_oversized_names (test_hybrid_runtime.AppNameTests.test_rejects_empty_and_oversized_names) ... ok
+test_capabilities_always_report_linux (test_hybrid_runtime.HybridRuntimeTests.test_capabilities_always_report_linux) ... ok
+test_launch_is_rejected_outside_wsl (test_hybrid_runtime.HybridRuntimeTests.test_launch_is_rejected_outside_wsl) ... ok
+test_rejects_non_approved_paths (test_hybrid_runtime.ResolveExecutableTests.test_rejects_non_approved_paths) ... ok
+test_rejects_non_string_values (test_hybrid_runtime.ResolveExecutableTests.test_rejects_non_string_values) ... ok
+test_rejects_unknown_application (test_hybrid_runtime.ResolveExecutableTests.test_rejects_unknown_application) ... ok
+test_returns_approved_executable (test_hybrid_runtime.ResolveExecutableTests.test_returns_approved_executable) ... ok
+test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) ... ok
+test_cancel_never_touches_the_network (test_install_openjarvis.InstallOpenJarvisTests.test_cancel_never_touches_the_network) ... ok
+test_confirm_downloads_and_initialises_the_preset (test_install_openjarvis.InstallOpenJarvisTests.test_confirm_downloads_and_initialises_the_preset) ... ok
+test_fails_when_the_jarvis_command_is_unavailable (test_install_openjarvis.InstallOpenJarvisTests.test_fails_when_the_jarvis_command_is_unavailable) ... ok
+test_shows_banner_and_prompt (test_install_openjarvis.InstallOpenJarvisTests.test_shows_banner_and_prompt) ... ok
+test_every_preset_produces_a_valid_profile (test_installer_wizard.MakeProfileTests.test_every_preset_produces_a_valid_profile) ... ok
+test_shape_satisfies_the_build_contract (test_installer_wizard.MakeProfileTests.test_shape_satisfies_the_build_contract) ... ok
+test_stamps_schema_version_and_defaults (test_installer_wizard.MakeProfileTests.test_stamps_schema_version_and_defaults) ... ok
+test_expands_and_sorts_a_single_preset (test_installer_wizard.ResolvePackagesTests.test_expands_and_sorts_a_single_preset) ... ok
+test_ignores_blank_entries (test_installer_wizard.ResolvePackagesTests.test_ignores_blank_entries) ... ok
+test_merges_and_deduplicates_presets (test_installer_wizard.ResolvePackagesTests.test_merges_and_deduplicates_presets) ... ok
+test_rejects_unknown_profile_with_legacy_message (test_installer_wizard.ResolvePackagesTests.test_rejects_unknown_profile_with_legacy_message) ... ok
+test_strips_and_lowercases_entries (test_installer_wizard.ResolvePackagesTests.test_strips_and_lowercases_entries) ... ok
+test_curated_default_description_constant (test_kali_catalog.BuildCatalogTests.test_curated_default_description_constant) ... ok
+test_curated_entry_gets_description_category_and_aliases (test_kali_catalog.BuildCatalogTests.test_curated_entry_gets_description_category_and_aliases) ... ok
+test_entries_are_sorted_case_insensitively (test_kali_catalog.BuildCatalogTests.test_entries_are_sorted_case_insensitively) ... ok
+test_non_alphanumeric_slug_falls_back_to_hash_initial (test_kali_catalog.BuildCatalogTests.test_non_alphanumeric_slug_falls_back_to_hash_initial) ... ok
+test_only_well_formed_kali_tool_links_become_entries (test_kali_catalog.BuildCatalogTests.test_only_well_formed_kali_tool_links_become_entries) ... ok
+test_uncurated_entry_gets_rule_category_and_default_description (test_kali_catalog.BuildCatalogTests.test_uncurated_entry_gets_rule_category_and_default_description) ... ok
+test_curated_slug_wins (test_kali_catalog.CategoryTests.test_curated_slug_wins) ... ok
+test_default_category_when_nothing_matches (test_kali_catalog.CategoryTests.test_default_category_when_nothing_matches) ... ok
+test_falls_back_to_rules (test_kali_catalog.CategoryTests.test_falls_back_to_rules) ... ok
+test_first_matching_rule_wins (test_kali_catalog.CategoryTests.test_first_matching_rule_wins) ... ok
+test_catalog_is_substantial (test_kali_catalog.CommittedDataFileTests.test_catalog_is_substantial) ... ok
+test_curated_nmap_entry_is_present (test_kali_catalog.CommittedDataFileTests.test_curated_nmap_entry_is_present) ... ok
+test_entries_are_sorted (test_kali_catalog.CommittedDataFileTests.test_entries_are_sorted) ... ok
+test_every_entry_has_the_required_fields (test_kali_catalog.CommittedDataFileTests.test_every_entry_has_the_required_fields) ... ok
+test_payload_has_the_expected_shape (test_kali_catalog.CommittedDataFileTests.test_payload_has_the_expected_shape) ... ok
+test_generates_payload_from_an_input_file (test_kali_catalog.MainCliTests.test_generates_payload_from_an_input_file) ... ok
+test_missing_input_file_fails_fast (test_kali_catalog.MainCliTests.test_missing_input_file_fails_fast) ... ok
+test_keeps_non_ascii_characters_raw (test_kali_catalog.PayloadTests.test_keeps_non_ascii_characters_raw) ... ok
+test_round_trips_through_json (test_kali_catalog.PayloadTests.test_round_trips_through_json) ... ok
+test_wraps_json_in_the_expected_assignment (test_kali_catalog.PayloadTests.test_wraps_json_in_the_expected_assignment) ... ok
+test_captures_anchor_attributes_and_text (test_kali_catalog.ToolIndexParserTests.test_captures_anchor_attributes_and_text) ... ok
+test_collapses_whitespace_in_anchor_text (test_kali_catalog.ToolIndexParserTests.test_collapses_whitespace_in_anchor_text) ... ok
+test_collects_text_from_nested_elements (test_kali_catalog.ToolIndexParserTests.test_collects_text_from_nested_elements) ... ok
+test_ignores_text_outside_anchors (test_kali_catalog.ToolIndexParserTests.test_ignores_text_outside_anchors) ... ok
+test_keeps_links_in_document_order (test_kali_catalog.ToolIndexParserTests.test_keeps_links_in_document_order) ... ok
+test_strips_dollar_signs_from_anchor_text (test_kali_catalog.ToolIndexParserTests.test_strips_dollar_signs_from_anchor_text) ... ok
+test_valueless_attributes_become_empty_strings (test_kali_catalog.ToolIndexParserTests.test_valueless_attributes_become_empty_strings) ... ok
+test_fails_when_browser_cannot_open (test_nexus_launch.LaunchEntryTests.test_fails_when_browser_cannot_open) ... Could not open a browser; visit http://127.0.0.1:8766/ manually.
+ok
+test_fails_when_services_never_become_healthy (test_nexus_launch.LaunchEntryTests.test_fails_when_services_never_become_healthy) ... NEXU-OS local services did not become healthy.
+ok
+test_no_open_returns_after_successful_start (test_nexus_launch.LaunchEntryTests.test_no_open_returns_after_successful_start) ... ok
+test_opens_browser_after_health_checks (test_nexus_launch.LaunchEntryTests.test_opens_browser_after_health_checks) ... ok
+test_requires_systemctl (test_nexus_launch.LaunchEntryTests.test_requires_systemctl) ... systemctl is required to start Nexus services.
+ok
+test_returns_service_exit_code_on_start_failure (test_nexus_launch.LaunchEntryTests.test_returns_service_exit_code_on_start_failure) ... Failed to start nexus-server.service: boom
+ok
+test_unknown_arguments_still_exit (test_nexus_launch.LaunchEntryTests.test_unknown_arguments_still_exit) ... usage: python.exe -m unittest [-h] [--no-open]
+python.exe -m unittest: error: unrecognized arguments: --bogus
+ok
+test_accepts_a_well_formed_profile (test_profile_schema.ProfileSchemaTests.test_accepts_a_well_formed_profile) ... ok
+test_allowed_packages_equals_union_of_presets (test_profile_schema.ProfileSchemaTests.test_allowed_packages_equals_union_of_presets) ... ok
+test_allowed_packages_matches_the_legacy_allowlist (test_profile_schema.ProfileSchemaTests.test_allowed_packages_matches_the_legacy_allowlist) ... ok
+test_constants_match_the_documented_contract (test_profile_schema.ProfileSchemaTests.test_constants_match_the_documented_contract) ... ok
+test_presets_only_offer_allowed_packages (test_profile_schema.ProfileSchemaTests.test_presets_only_offer_allowed_packages) ... ok
+test_rejects_bad_tone (test_profile_schema.ProfileSchemaTests.test_rejects_bad_tone) ... ok
+test_rejects_control_characters_in_name (test_profile_schema.ProfileSchemaTests.test_rejects_control_characters_in_name) ... ok
+test_rejects_empty_and_oversized_name (test_profile_schema.ProfileSchemaTests.test_rejects_empty_and_oversized_name) ... ok
+test_rejects_markup_in_avatar_name (test_profile_schema.ProfileSchemaTests.test_rejects_markup_in_avatar_name) ... ok
+test_rejects_missing_personality (test_profile_schema.ProfileSchemaTests.test_rejects_missing_personality) ... ok
+test_rejects_non_mapping_profile (test_profile_schema.ProfileSchemaTests.test_rejects_non_mapping_profile) ... ok
+test_rejects_non_string_package (test_profile_schema.ProfileSchemaTests.test_rejects_non_string_package) ... ok
+test_rejects_unknown_package (test_profile_schema.ProfileSchemaTests.test_rejects_unknown_package) ... ok
+test_rejects_unknown_theme (test_profile_schema.ProfileSchemaTests.test_rejects_unknown_theme) ... ok
+test_rejects_wrong_icon (test_profile_schema.ProfileSchemaTests.test_rejects_wrong_icon) ... ok
+test_rejects_wrong_schema_version (test_profile_schema.ProfileSchemaTests.test_rejects_wrong_schema_version) ... ok
+test_theme_colors_cover_every_theme (test_profile_schema.ProfileSchemaTests.test_theme_colors_cover_every_theme) ... ok
+test_allowed_origins_set_is_explicit (test_server_policy.OriginPolicyTests.test_allowed_origins_set_is_explicit) ... ok
+test_allows_missing_origin_header (test_server_policy.OriginPolicyTests.test_allows_missing_origin_header) ... ok
+test_allows_the_loopback_service_origin (test_server_policy.OriginPolicyTests.test_allows_the_loopback_service_origin) ... ok
+test_rejects_every_other_origin (test_server_policy.OriginPolicyTests.test_rejects_every_other_origin) ... ok
+test_default_services_and_endpoints (test_service_coordinator.ContractTests.test_default_services_and_endpoints) ... ok
+test_requests_captured_text_output (test_service_coordinator.StartServicesTests.test_requests_captured_text_output) ... ok
+test_starts_every_service_in_order (test_service_coordinator.StartServicesTests.test_starts_every_service_in_order) ... ok
+test_stops_at_first_failure (test_service_coordinator.StartServicesTests.test_stops_at_first_failure) ... ok
+test_uses_stdout_when_stderr_is_empty (test_service_coordinator.StartServicesTests.test_uses_stdout_when_stderr_is_empty) ... ok
+test_gives_up_after_timeout (test_service_coordinator.WaitForEndpointTests.test_gives_up_after_timeout) ... ok
+test_retries_after_connection_errors (test_service_coordinator.WaitForEndpointTests.test_retries_after_connection_errors) ... ok
+test_retries_non_200_responses_without_extra_sleep (test_service_coordinator.WaitForEndpointTests.test_retries_non_200_responses_without_extra_sleep) ... ok
+test_returns_true_on_first_healthy_response (test_service_coordinator.WaitForEndpointTests.test_returns_true_on_first_healthy_response) ... ok
+test_imports_trusted_data_archive_without_executable_permissions (test_web_importer.OfflineImporterTests.test_imports_trusted_data_archive_without_executable_permissions) ... ok
+test_rejects_archive_without_trusted_digest (test_web_importer.OfflineImporterTests.test_rejects_archive_without_trusted_digest) ... ok
+test_rejects_path_traversal_and_executable_members (test_web_importer.OfflineImporterTests.test_rejects_path_traversal_and_executable_members) ... ok
+test_rolls_back_files_if_event_bus_registration_fails (test_web_importer.OfflineImporterTests.test_rolls_back_files_if_event_bus_registration_fails) ... ok
+
+======================================================================
+FAIL: test_excludes_intrusion_packages (test_defensive_iso_profile.DefensiveIsoProfileTests.test_excludes_intrusion_packages)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\submission.zip\NEXUS\nexu-builder\tests\test_defensive_iso_profile.py", line 22, in test_excludes_intrusion_packages
+    self.assertTrue(excluded.isdisjoint(packages), excluded & packages)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'nmap'}
+
+======================================================================
+FAIL: test_includes_defensive_tools (test_defensive_iso_profile.DefensiveIsoProfileTests.test_includes_defensive_tools)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\submission.zip\NEXUS\nexu-builder\tests\test_defensive_iso_profile.py", line 27, in test_includes_defensive_tools
+    self.assertTrue(included.issubset(packages), included - packages)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'yara', 'suricata', 'apparmor', 'clamav'}
+
+----------------------------------------------------------------------
+Ran 157 tests in 19.803s
+
+FAILED (failures=2, skipped=3)

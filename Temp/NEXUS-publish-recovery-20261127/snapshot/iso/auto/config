@@ -1,0 +1,17 @@
+#!/bin/sh
+# Debian Live configuration; see https://live-team.pages.debian.net/live-manual/
+set -eu
+
+lb config noauto \
+  --distribution bookworm \
+  --archive-areas "main contrib non-free non-free-firmware" \
+  --binary-images iso-hybrid \
+  --debian-installer false \
+  --bootappend-live "boot=live components username=nexus hostname=nexus locales=pt_BR.UTF-8 keyboard-layouts=br" \
+  --firmware-chroot true \
+  --firmware-binary true \
+  --apt-recommends false \
+  --apt-options "--yes -oAcquire::Retries=3" \
+  --iso-application "Nexus OS Community Preview" \
+  --iso-publisher "Nexus OS community project" \
+  --iso-volume "NEXUS_OS"

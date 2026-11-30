@@ -1,0 +1,21 @@
+﻿2026-11-28 14:05:25.330   Log opened. (Time zone: UTC-03:00)
+2026-11-28 14:05:25.330   Setup version: Inno Setup version 6.7.1
+2026-11-28 14:05:25.330   Original Setup EXE: D:\DOLORDES\OllamaSetup (1).exe
+2026-11-28 14:05:25.331   Setup command line: /SL5="$F069E,1952669731,845824,D:\DOLORDES\OllamaSetup (1).exe" 
+2026-11-28 14:05:25.331   Windows version: 10.0.26300
+2026-11-28 14:05:25.331   Windows architecture: x64 (64-bit)
+2026-11-28 14:05:25.331   Machine types supported by system: x86 x64
+2026-11-28 14:05:25.331   User privileges: None
+2026-11-28 14:05:25.358   Administrative install mode: No
+2026-11-28 14:05:25.358   Install mode root key: HKEY_CURRENT_USER
+2026-11-28 14:05:25.358   64-bit install mode: Yes
+2026-11-28 14:05:25.358   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-11-28 14:05:25.364   Created temporary directory: C:\Users\Salles\AppData\Local\Temp\is-AG2ZGN36IS.tmp
+2026-11-28 14:05:25.368   Message box (OK/Cancel):
+                          Another Ollama installer is running.
+                          
+                          Please cancel or finish the other installer, then click OK to continue with this install, or Cancel to exit.
+2026-11-28 14:05:43.478   User chose Cancel.
+2026-11-28 14:05:43.478   Got EAbort exception.
+2026-11-28 14:05:43.478   Deinitializing Setup.
+2026-11-28 14:05:43.481   Log closed.

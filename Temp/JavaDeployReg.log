@@ -1,0 +1,240 @@
+[2026/11/26 14:10:27.397]  InstallType InstallHint SET to 0 
+[2026/11/26 14:10:27.397] UnregisterDeploy, version 11.511.2 
+[2026/11/26 14:10:27.397]  ForceInstall InstallHint SET to 0 
+[2026/11/26 14:10:27.397]  ForceInstall InstallHint SET to 0 
+[2026/11/26 14:10:27.398]  System WebJava ENABLED 
+[2026/11/26 14:10:27.398] shouldDeleteDeployKeys, version  
+[2026/11/26 14:10:27.398] 11.511.2 
+[2026/11/26 14:10:27.398] Delete Java Plugin subkey in registry FAIL, error code[2] 
+[2026/11/26 14:10:27.398] UnregisterDeploy: getLatestInstalledVersion(plugin) FAIL 
+[2026/11/26 14:10:27.398] empty pluginVersion 
+[2026/11/26 14:10:27.398] UnregisterDeploy: getPluginHome FAIL 
+[2026/11/26 14:10:27.398] UnregisterDeploy: No JRE exists on system 
+[2026/11/26 14:10:27.862] Unset IE plugin registry keys OK 
+[2026/11/26 14:10:27.863]   checking mozilla plugin[@java.com/DTPlugin,version=11.511.2] 
+[2026/11/26 14:10:27.869]   checking mozilla plugin[@java.com/JavaPlugin,version=11.511.2] MATCH! 
+[2026/11/26 14:10:27.869] Wipe Mozilla plugin keys OK 
+[2026/11/26 14:10:27.869] Unset Mozilla plugin registry keys OK 
+[2026/11/26 14:10:27.869] Unregister JCP 
+[2026/11/26 14:10:27.869]   get system dir [C:\WINDOWS\system32] FAIL, error code[-1] 
+[2026/11/26 14:10:27.875] Unregister Java Control Panel OK 
+[2026/11/26 14:10:27.875] UnregisterJavaWS 
+[2026/11/26 14:10:27.882] Unset WebStart current version keys OK 
+[2026/11/26 14:10:27.882] Unregister Java Webstart 
+[2026/11/26 14:10:27.890] Unset WebStart compat keys OK 
+[2026/11/26 14:10:27.907] Remove Webstart Browser keys OK 
+[2026/11/26 14:10:28.141] Unregister Webstart from DLLServer OK 
+[2026/11/26 14:10:28.141] GetLatestJavaws32or64Home(): 
+[2026/11/26 14:10:28.141] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:28.141]    checking 32-bit 
+[2026/11/26 14:10:28.141]    failed to open SOFTWARE\JavaSoft\Java Web Start 
+[2026/11/26 14:10:28.141] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:28.141]    checking 64-bit 
+[2026/11/26 14:10:28.141]    cannot find any javaws 
+[2026/11/26 14:10:28.141] RestoreJNLPProtocolAssociation(): 
+[2026/11/26 14:10:28.141]    Delete HKLM jnlp OK 
+[2026/11/26 14:10:28.142]    Delete HKLM jnlps OK 
+[2026/11/26 14:10:28.142] Set JNLP/JNLPS protocol association OK 
+[2026/11/26 14:10:28.142] GetLatestJavaws32or64Home(): 
+[2026/11/26 14:10:28.142] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:28.142]    checking 32-bit 
+[2026/11/26 14:10:28.142]    failed to open SOFTWARE\JavaSoft\Java Web Start 
+[2026/11/26 14:10:28.142] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:28.142]    checking 64-bit 
+[2026/11/26 14:10:28.142]    cannot find any javaws 
+[2026/11/26 14:10:28.142] RestoreJNLPfileAssociation(): 
+[2026/11/26 14:10:28.142]    Delete HKLM .jnlp OK 
+[2026/11/26 14:10:28.142]    Delete HKLM JNLPFile OK 
+[2026/11/26 14:10:28.142] Unregister Java Webstart OK 
+[2026/11/26 14:10:28.142] Skip SSVSetup: no previous deploy exists 
+[2026/11/26 14:10:28.142] UnregisterforElevation 
+[2026/11/26 14:10:28.145] UnregisterforElevation  OK 
+[2026/11/26 14:10:28.145]   isFileExist for [\bin\new_plugin] return FALSE 
+[2026/11/26 14:10:28.145]  Remove Keys for current active user other than one we're loggin in 
+[2026/11/26 14:10:28.146]    Remove from user:.DEFAULT 
+[2026/11/26 14:10:28.146]    Failed to open CLSID keys in user:S-1-5-19 
+[2026/11/26 14:10:28.146]    Failed to open CLSID keys in user:S-1-5-20 
+[2026/11/26 14:10:28.146]    Remove from user:S-1-5-21-2846763527-125666229-2058763918-1001 
+[2026/11/26 14:10:30.335]    Failed to open CLSID keys in user:S-1-5-21-2846763527-125666229-2058763918-1001_Classes 
+[2026/11/26 14:10:30.335]    Remove from user:S-1-5-18 
+[2026/11/26 14:10:30.335]  Remove Static Version Redirect Keys for other users 
+[2026/11/26 14:10:30.335]    Open ProfilePath key OK 
+[2026/11/26 14:10:33.285] RemoveStaticVersionRedirectKeys OK 
+[2026/11/26 14:10:33.286]   checking mozilla plugin[@java.com/DTPlugin,version=11.511.2] MATCH! 
+[2026/11/26 14:10:33.288]    Delete HKLM DT CLSID OK 
+[2026/11/26 14:10:33.288]    Delete HKLM OLD DT CLSID OK 
+[2026/11/26 14:10:33.290]    Delete HKLM OLD DT ActiveX Comp. OK 
+[2026/11/26 14:10:33.290]    Delete HKCR application/java-deployment-toolkit OK 
+[2026/11/26 14:10:33.290] UnRegister Deployment Toolkit OK 
+[2026/11/26 14:10:33.290] DeleteEmptyDeploymentKeysInHLKM: failed to open JRE key 
+[2026/11/26 14:10:33.291] Cleanup bogus RegKeys in Java Plugin-in and Web Start OK 
+[2026/11/26 14:10:33.292] Cleanup bogus JavaFX disabled entry OK 
+[2026/11/26 14:10:33.292] Cleanup SSV disabled entry OK 
+[2026/11/26 14:10:33.293] Cleanup new SSV disabled entry OK 
+[2026/11/26 14:10:33.293] Cleanup HKCU dynamic clsid OK 
+[2026/11/26 14:10:33.294] Cleanup HKCU new dynamic clsid OK 
+[2026/11/26 14:10:33.294]   get system dir [C:\WINDOWS\system32] FAIL, error code[-1] 
+[2026/11/26 14:10:33.294]   isFileExist for [C:\WINDOWS\system32\npDeployJava1.dll] return FALSE 
+[2026/11/26 14:10:33.294]   isFileExist for [C:\WINDOWS\system32\npdeploytk.dll] return FALSE 
+[2026/11/26 14:10:33.294]   isFileExist for [C:\WINDOWS\system32\deployJava1.dll] return FALSE 
+[2026/11/26 14:10:33.385] UnRegisterDeployEx return: TRUE 
+[2026/11/26 14:10:50.314] isQueryRequest: InstallType InstallHint SET to 0 
+[2026/11/26 14:10:50.314]  InstallType InstallHint SET to 0 
+[2026/11/26 14:10:50.314] RegisterDeploy, version 11.513.2 
+[2026/11/26 14:10:50.314]  ForceInstall InstallHint SET to 0 
+[2026/11/26 14:10:50.314]  ForceInstall InstallHint SET to 0 
+[2026/11/26 14:10:50.314]  SecurityLevel InstallHint SET to 0 
+[2026/11/26 14:10:50.314] setSecurityLevel - no hints 
+[2026/11/26 14:10:50.314] Set WebJava system security Level  OK 
+[2026/11/26 14:10:50.314]  System WebJava ENABLED 
+[2026/11/26 14:10:50.314] RegisterDeploy - getLatestInstalledVersion FAIL 
+[2026/11/26 14:10:50.314] empty pluginVersion 
+[2026/11/26 14:10:50.314] RegisterDeploy - getPluginHome FAIL 
+[2026/11/26 14:10:50.314]  System WebJava ENABLED 
+[2026/11/26 14:10:50.314] registerGivenDeployBin 
+[2026/11/26 14:10:50.316] RegisterWS keys 
+[2026/11/26 14:10:50.318] SetWSCurVersion: JAVAWS_INSTALL:  OK 
+[2026/11/26 14:10:50.320] SetWSCurVersion: JAVAWS_REG_CAPS:  OK 
+[2026/11/26 14:10:50.320] Set system default Webstart Version Keys OK 
+[2026/11/26 14:10:50.320] Webstart version is newer 
+[2026/11/26 14:10:50.323] Set WebStart compat keys OK 
+[2026/11/26 14:10:50.328] create Webstart browser keys OK 
+[2026/11/26 14:10:50.342] register Webstart with DLLServier OK 
+[2026/11/26 14:10:50.342] GetLatestJavaws32or64Home(): 
+[2026/11/26 14:10:50.342] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:50.342]    checking 32-bit 
+[2026/11/26 14:10:50.342]    failed to open SOFTWARE\JavaSoft\Java Web Start 
+[2026/11/26 14:10:50.342] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:50.342]    checking 64-bit 
+[2026/11/26 14:10:50.342]    Processing key: 1.0.1 
+[2026/11/26 14:10:50.342]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.342]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.342]    Processing key: 1.0.1_02 
+[2026/11/26 14:10:50.344]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.344]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.344]    Processing key: 1.0.1_03 
+[2026/11/26 14:10:50.344]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.344]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.344]    Processing key: 1.0.1_04 
+[2026/11/26 14:10:50.345]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.345]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.345]    Processing key: 1.2 
+[2026/11/26 14:10:50.345]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.345]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.345]    Processing key: 1.2.0_01 
+[2026/11/26 14:10:50.346]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.346]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.346]    Processing key: 11.513.2 
+[2026/11/26 14:10:50.347] GetWebStartCaps(): 
+[2026/11/26 14:10:50.347]    latestVersion: 11.513.2 latestHome: C:\Program Files\Java\jre1.8.0_513\bin 
+[2026/11/26 14:10:50.347] RestoreJNLPProtocolAssociation(): 
+[2026/11/26 14:10:50.347]    Create HKLM jnlp default OK 
+[2026/11/26 14:10:50.347]    Create HKLM jnlp URL Protocol OK 
+[2026/11/26 14:10:50.348]    Create HKLM jnlp Shell Open Command OK 
+[2026/11/26 14:10:50.348]    Create HKLM jnlps default OK 
+[2026/11/26 14:10:50.348]    Create HKLM jnlps URL Protocol OK 
+[2026/11/26 14:10:50.348]    Create HKLM jnlps Shell Open Command OK 
+[2026/11/26 14:10:50.348] Set JNLP/JNLPS protocol association OK 
+[2026/11/26 14:10:50.348] GetLatestJavaws32or64Home(): 
+[2026/11/26 14:10:50.348] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:50.348]    checking 32-bit 
+[2026/11/26 14:10:50.349]    failed to open SOFTWARE\JavaSoft\Java Web Start 
+[2026/11/26 14:10:50.349] GetLatestJavawsVersion(): 
+[2026/11/26 14:10:50.349]    checking 64-bit 
+[2026/11/26 14:10:50.349]    Processing key: 1.0.1 
+[2026/11/26 14:10:50.349]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.349]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.349]    Processing key: 1.0.1_02 
+[2026/11/26 14:10:50.350]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.350]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.350]    Processing key: 1.0.1_03 
+[2026/11/26 14:10:50.350]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.350]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.350]    Processing key: 1.0.1_04 
+[2026/11/26 14:10:50.351]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.351]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.351]    Processing key: 1.2 
+[2026/11/26 14:10:50.351]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.351]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.351]    Processing key: 1.2.0_01 
+[2026/11/26 14:10:50.351]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:10:50.351]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:10:50.351]    Processing key: 11.513.2 
+[2026/11/26 14:10:50.352] GetWebStartCaps(): 
+[2026/11/26 14:10:50.352]    latestVersion: 11.513.2 latestHome: C:\Program Files\Java\jre1.8.0_513\bin 
+[2026/11/26 14:10:50.352] RestoreJNLPfileAssociation(): 
+[2026/11/26 14:10:50.352]    Create HKLM .jnlp default OK 
+[2026/11/26 14:10:50.352]    Create HKLM .jnlp Content Type OK 
+[2026/11/26 14:10:50.352]    Create HKLM JNLPFile default OK 
+[2026/11/26 14:10:50.352]    Create HKLM JNLPFile EditFlags OK 
+[2026/11/26 14:10:50.352]    Create HKLM JNLPFile Shell Open OK 
+[2026/11/26 14:10:50.354]    Create HKLM JNLPFile Shell Open Command OK 
+[2026/11/26 14:10:50.354] Register JavaWS OK 
+[2026/11/26 14:10:50.354] SetMozillaPluginREGKeys: wipeRegistry:  OK 
+[2026/11/26 14:10:50.354] Latest JRE version:  
+[2026/11/26 14:10:50.354] 1.8.0_513 
+[2026/11/26 14:10:50.366] SetMozillaPluginREGKeys: RegJavaPlugin2Mozilla:  OK 
+[2026/11/26 14:10:50.370] set up Mozilla plugin keys  OK 
+[2026/11/26 14:10:50.388] set up IE plugin keys OK 
+[2026/11/26 14:10:50.388] setIEPluginFolderPermissions 
+[2026/11/26 14:10:50.388] DeployHome: C:\Program Files\Java\jre1.8.0_513 
+[2026/11/26 14:10:50.518] set up folder permissions for IE plugin OK 
+[2026/11/26 14:11:06.647] SSVSetup: RedirectAllStaticVersionKeys OK 
+[2026/11/26 14:11:06.701] SSVSetup: RedirectSelectedStaticVersionKeys OK 
+[2026/11/26 14:11:06.707] doHKCUSSVSetup() cmd: "C:\Program Files\Java\jre1.8.0_513\bin\ssvagent.exe" -doHKCUSSVSetup 
+[2026/11/26 14:11:06.708] RunAsDesktopUser - OnVistaOrLater, use CreateProcessWithTokenW 
+[2026/11/26 14:11:06.708] RunAsDesktopUser - calling _CreateProcessWithTokenW 
+[2026/11/26 14:11:16.843] SSVSetup OK 
+[2026/11/26 14:11:16.843] Register for elevation 
+[2026/11/26 14:11:16.845] update elevation policy for ssvagent OK 
+[2026/11/26 14:11:16.847] update elevation policy for jp2launcher OK 
+[2026/11/26 14:11:16.862] tell IE to refresh elevation policies after undate registry OK 
+[2026/11/26 14:11:16.862] RegisterforElevation OK 
+[2026/11/26 14:11:16.864]   checking mozilla plugin[@java.com/JavaPlugin,version=11.513.2] 
+[2026/11/26 14:11:16.865]    Delete HKLM DT CLSID OK 
+[2026/11/26 14:11:16.865]    Delete HKLM OLD DT CLSID OK 
+[2026/11/26 14:11:16.865]    Delete HKLM OLD DT ActiveX Comp. OK 
+[2026/11/26 14:11:16.865]    Delete HKCR application/java-deployment-toolkit OK 
+[2026/11/26 14:11:16.865] RegisterDT: try to register dlls in jre 
+[2026/11/26 14:11:16.865]    FF DT deploy path: C:\Program Files\Java\jre1.8.0_513\bin\dtplugin\npDeployJava1.dll 
+[2026/11/26 14:11:16.866]   checking mozilla plugin[@java.com/JavaPlugin,version=11.513.2] 
+[2026/11/26 14:11:16.868] DT FF: add plugin key [SOFTWARE\MozillaPlugins\@java.com/DTPlugin,version=11.513.2] => [C:\Program Files\Java\jre1.8.0_513\bin\dtplugin\npDeployJava1.dll] OK 
+[2026/11/26 14:11:16.870]    IE DT deploy path: C:\Program Files\Java\jre1.8.0_513\bin\dtplugin\deployJava1.dll 
+[2026/11/26 14:11:16.870] DT IE: create CLSID [CLSID\{CAFEEFAC-DEC7-0000-0001-ABCDEFFEDCBA}] OK 
+[2026/11/26 14:11:16.870] DT IE: create InProcServer32 [C:\Program Files\Java\jre1.8.0_513\bin\dtplugin\deployJava1.dll] OK 
+[2026/11/26 14:11:16.870] DT IE: set apartment threading model OK 
+[2026/11/26 14:11:16.870] DT IE: create 'Implemented Categories' OK 
+[2026/11/26 14:11:16.870] DT IE: create 'Implemented Categories\{59fb2056-d625-48d0-a944-1a85b5ab2640}' OK 
+[2026/11/26 14:11:16.872] DT IE: add DT MIME type OK 
+[2026/11/26 14:11:16.872] DT IE: add OLD DT compatibility key alt clisd OK 
+[2026/11/26 14:11:16.872] DT IE: add OLD DT compatibility key compat flags OK 
+[2026/11/26 14:11:16.872] set up Deployment Toolkit OK 
+[2026/11/26 14:11:16.872] DeployHome: C:\Program Files\Java\jre1.8.0_513 
+[2026/11/26 14:11:16.872] SOFTWARE\JavaSoft\Java Plug-in\11.513.2 
+[2026/11/26 14:11:16.872]   get system dir [C:\WINDOWS\system32] FAIL, error code[-1] 
+[2026/11/26 14:11:16.873]   isFileExist for [C:\WINDOWS\system32\javacpl.cpl] return FALSE 
+[2026/11/26 14:11:16.873]   isFileExist for [C:\WINDOWS\system32\jpicpl32.cpl] return FALSE 
+[2026/11/26 14:11:16.877] Register Java Control Panel - OK 
+[2026/11/26 14:11:16.877]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.877]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.878]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.878]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.878]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.878]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.879]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.879]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.879]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.879]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.879]  check JRE registry to see if it's an corrupted webstart key 
+[2026/11/26 14:11:16.879]   failed to recover webstart key when attempt to open jre key FAIL, error code[2] 
+[2026/11/26 14:11:16.880] Cleanup bogus RegKeys in Java Plugin-in and Web Start OK 
+[2026/11/26 14:11:16.880] Cleanup bogus JavaFX disabled entry OK 
+[2026/11/26 14:11:16.880] Cleanup SSV disabled entry OK 
+[2026/11/26 14:11:16.881] Cleanup new SSV disabled entry OK 
+[2026/11/26 14:11:16.881] Cleanup HKCU dynamic clsid OK 
+[2026/11/26 14:11:16.881] Cleanup HKCU new dynamic clsid OK 
+[2026/11/26 14:11:16.881]   get system dir [C:\WINDOWS\system32] FAIL, error code[-1] 
+[2026/11/26 14:11:16.882]   isFileExist for [C:\WINDOWS\system32\npDeployJava1.dll] return FALSE 
+[2026/11/26 14:11:16.882]   isFileExist for [C:\WINDOWS\system32\npdeploytk.dll] return FALSE 
+[2026/11/26 14:11:16.882]   isFileExist for [C:\WINDOWS\system32\deployJava1.dll] return FALSE 
+[2026/11/26 14:11:21.322] RegisterDeployEx return: TRUE 

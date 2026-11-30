@@ -1,0 +1,1143 @@
+{
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "debian-live-build-explained.md",
+      "path": "docs/debian-live-build-explained.md",
+      "repository": "callmidavid/kafyOS",
+      "sha": "93419b0788cedbf0301079ec17dcc60fcbe4b38f",
+      "text_matches": [
+        {
+          "fragment": "\nSome older live-build versions also generate the obsolete security suite `bookworm/updates`, which fails for Debian Bookworm. Kafy disables that generated security entry and adds the correct Bookworm security repository through `config/archives/debian-security.list.chroot` and `config/archives/debian-security.list.binary`.\n\nThe same older live-build line also tries to auto-discover firmware by downloading `dists/bookworm/Contents-amd64.gz`, but Debian Bookworm exposes Contents files per archive component. Kafy disables live-build's firmware auto-discovery and installs the firmware packages explicitly through `config/package-lists/00-base.list.chroot`.\n\n`sudo lb build` then:\n",
+          "matches": [
+            {
+              "indices": [
+                12,
+                22
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                342,
+                352
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                426,
+                443
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                526,
+                536
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1296275797/contents/docs/debian-live-build-explained.md?ref=6e0e441b3b268c23b170e3840f0bcd80e722ca32",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "debian-live-build-github-actions-guide.md",
+      "path": "docs/debian-live-build-github-actions-guide.md",
+      "repository": "turer73/KlipperAI-OS",
+      "sha": "37007a30e1b3bffeefc9c1fd320f9fe9f9ea7e91",
+      "text_matches": [
+        {
+          "fragment": "```\nE: Failed to fetch .../Contents-amd64.gz  404 Not Found\n```",
+          "matches": [
+            {
+              "indices": [
+                27,
+                44
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1170008039/contents/docs/debian-live-build-github-actions-guide.md?ref=8661e12219b9f778fc0fb4e4d1a18cd4e6bd31d4",
+          "property": "content"
+        },
+        {
+          "fragment": "\n**Root Cause:** When `--linux-packages` is not specified, live-build tries\nto look up kernel package names via Contents files.",
+          "matches": [
+            {
+              "indices": [
+                59,
+                69
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1170008039/contents/docs/debian-live-build-github-actions-guide.md?ref=8661e12219b9f778fc0fb4e4d1a18cd4e6bd31d4",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "setup-live-build.sh",
+      "path": "scripts/setup-live-build.sh",
+      "repository": "NightmareDesigns/Nightmare-linux",
+      "sha": "cbfdf95935c397a80992ee8f992b233b316bda43",
+      "text_matches": [
+        {
+          "fragment": "  --apt-indices false\n  --firmware-binary true\n  --firmware-chroot true\n  # Disable live-build automatic kernel resolver because some host versions\n  # fetch deprecated Contents-amd64.gz metadata and fail on bookworm.\n  # Kernel install (linux-image-amd64) is handled via\n  # config/live/package-lists/nightmare-base.list.chroot.",
+          "matches": [
+            {
+              "indices": [
+                84,
+                94
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                169,
+                186
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1215796624/contents/scripts/setup-live-build.sh?ref=af2d5e692a5bdbe686e92160a5714f70bd7650d3",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "build-local-wsl.sh",
+      "path": "eng/iso/build-local-wsl.sh",
+      "repository": "GeneralLibrary/fortOS",
+      "sha": "69a4e3a6e64356d9c195a970db03c9f498dc5730",
+      "text_matches": [
+        {
+          "fragment": "# --apt-secure false: skip live-build's in-chroot gpg signing of the local\n# packages.chroot repository (docker .debs); package authenticity is not\n# verified during the build.\n# --firmware-chroot/--firmware-binary false: live-build resolves firmware\n# packages from dists/bookworm/Contents-amd64.gz, which the official mirrors\n# removed after bookworm's end-of-life (404). Disable that auto-resolution;\n# firmware packages can still be added explicitly via package-lists.",
+          "matches": [
+            {
+              "indices": [
+                27,
+                37
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                222,
+                232
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                282,
+                299
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1304238224/contents/eng/iso/build-local-wsl.sh?ref=07222f1b02662d9d4ae592966f731f4ca3c8b94f",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "build-in-container.sh",
+      "path": "eng/iso/build-in-container.sh",
+      "repository": "GeneralLibrary/fortOS",
+      "sha": "6c50c69a40d193e5f57bb4396497da34527426ef",
+      "text_matches": [
+        {
+          "fragment": "    # --apt-secure false: skip live-build's in-chroot gpg signing of the local\n    # packages.chroot repository (docker .debs); package authenticity is not\n    # verified during the build.\n    # --firmware-chroot/--firmware-binary false: live-build resolves firmware\n    # packages from dists/bookworm/Contents-amd64.gz, which the official\n    # mirrors removed after bookworm's end-of-life (404).\n    lb config \\",
+          "matches": [
+            {
+              "indices": [
+                31,
+                41
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                238,
+                248
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                302,
+                319
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1304238224/contents/eng/iso/build-in-container.sh?ref=07222f1b02662d9d4ae592966f731f4ca3c8b94f",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "config",
+      "path": "installer/live-build/auto/config",
+      "repository": "starsmash29/FR_OS-Community",
+      "sha": "857515b904cfc83113883bb8bd5b373d23b46e61",
+      "text_matches": [
+        {
+          "fragment": "# - `--firmware-chroot/--firmware-binary false`: with firmware on, this\n#   snapshot downloads dists/<dist>/Contents-amd64.gz, which Debian no\n#   longer publishes there (now under main/) -- a 404 that fails the",
+          "matches": [
+            {
+              "indices": [
+                108,
+                125
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1450147255/contents/installer/live-build/auto/config?ref=90743e8f31b5d306457b66c4aed3dc048637eb77",
+          "property": "content"
+        },
+        {
+          "fragment": "# - `--iso-preparer` as a plain string: the default is a literal\n#   \"live-build $VERSION; ...\", which make-hybrid-uefi-iso.sh (sourcing\n#   config/binary under `set -u`) failed on as an unbound variable.",
+          "matches": [
+            {
+              "indices": [
+                70,
+                80
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1450147255/contents/installer/live-build/auto/config?ref=90743e8f31b5d306457b66c4aed3dc048637eb77",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "cnf-build-common",
+      "path": "tools/cnf-build-common",
+      "repository": "finnix/finnix-live-build",
+      "sha": "69614c71b9e6121ffc3041d163bb9f5690432883",
+      "text_matches": [
+        {
+          "fragment": "# SPDX-PackageSupplier: Ryan Finnie <ryan@finnie.org>\n# SPDX-PackageDownloadLocation: https://forge.colobox.com/finnix/finnix-live-build\n# SPDX-FileComment: cnf-build-common",
+          "matches": [
+            {
+              "indices": [
+                126,
+                136
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/264735791/contents/tools/cnf-build-common?ref=6addf3505e4033e59bf926721af58353faca6e0f",
+          "property": "content"
+        },
+        {
+          "fragment": "#\n# Usage: zcat Contents-all.gz Contents-amd64.gz | ./cnf-build-common >common.json\n#",
+          "matches": [
+            {
+              "indices": [
+                32,
+                49
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/264735791/contents/tools/cnf-build-common?ref=6addf3505e4033e59bf926721af58353faca6e0f",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "config",
+      "path": "live-build/auto/config",
+      "repository": "elvinagaev/Nexus-Linux",
+      "sha": "cd5c79afbbd814abdfcd54561fb85138384af42d",
+      "text_matches": [
+        {
+          "fragment": "# config/hooks/live/0100-add-security-repo.hook.chroot.\n#\n# NOTE: mirror URLs below deliberately have NO trailing slash. With a\n# trailing slash (which matches live-build's own documented default,\n# \"http://deb.debian.org/debian/\"), lb_chroot_linux-image builds a\n# double-slash URL (\"debian//dists/trixie/Contents-amd64.gz\") when looking\n# up the kernel package name -- Debian's Fastly-backed mirror does not",
+          "matches": [
+            {
+              "indices": [
+                160,
+                170
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                306,
+                323
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1291045659/contents/live-build/auto/config?ref=f62dc8944628588b3b412d53d3585321b80ab5ed",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "IMAGE-BUILD.md",
+      "path": "docs/IMAGE-BUILD.md",
+      "repository": "Snipernode/iiSU-OS",
+      "sha": "88e63a393a1f6b2a5712120e822c3e7292c825d2",
+      "text_matches": [
+        {
+          "fragment": "\nThe current WSL build disables live-build's generated security mirror because the Ubuntu-packaged live-build version still emits the old Debian security suite format for `trixie`.\n\nAutomatic firmware discovery is also disabled because this live-build version tries to fetch a legacy `Contents-amd64.gz` path. Hardware firmware needed for the Acer target should be listed explicitly in `os/debian/live-build/config/package-lists/iisu-os.list.chroot`.\n\nThe live image pins `--initsystem systemd` so live-build installs `live-config-systemd` instead of the sysvinit backend.\n",
+          "matches": [
+            {
+              "indices": [
+                32,
+                42
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                99,
+                109
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                241,
+                251
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                285,
+                302
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                397,
+                407
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                498,
+                508
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1272522351/contents/docs/IMAGE-BUILD.md?ref=f28aafc977eb3f90809e04af219cfa99656e8a66",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "repository": "jadhavdurvesh/DMJ-OS",
+      "sha": "fc70a531c44e775f9ef61e1437fa496717c81d4f",
+      "text_matches": [
+        {
+          "fragment": "sudo apt install debootstrap live-build\n```\n\nIf this version of `live-build` throws `unrecognized option` errors or\n404s on `Contents-amd64.gz`, build it from source instead — see the\n\"Install current Debian Live build tools\" step in\n`.github/workflows/build-iso.yml`.",
+          "matches": [
+            {
+              "indices": [
+                29,
+                39
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                65,
+                75
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                125,
+                142
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1352584534/contents/README.md?ref=4836a9658f9483c81d33ea4a269aaa01a8b8f061",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "KERNEL_FIX_GUIDE.md",
+      "path": "KERNEL_FIX_GUIDE.md",
+      "repository": "mugunthanarjunan-glitch/NovaOs",
+      "sha": "21de5fa737aa46d7a937bcb3708db6a3a4ffffaa",
+      "text_matches": [
+        {
+          "fragment": "- Fully compatible with Debian Bullseye\n\n### Why `--linux-packages` Failed\n- Deprecated parameter in live-build 4.x\n- Attempted to fetch `Contents-amd64.gz` from mirror\n- File doesn't exist or is in different location in Debian repos\n- Caused build to fail with 404 error",
+          "matches": [
+            {
+              "indices": [
+                101,
+                111
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                138,
+                155
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/KERNEL_FIX_GUIDE.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "build-iso.sh",
+      "path": "build/build-iso.sh",
+      "repository": "0xnullsect0r/CobaltOS",
+      "sha": "1f48589a7365be3d35a592bc15d979504dfa8fd8",
+      "text_matches": [
+        {
+          "fragment": "cp \"$REPO_ROOT/build/scripts/\"* \"$SCRIPTS_DST/\" 2>/dev/null || true\nchmod +x \"$SCRIPTS_DST\"/cobalt-* 2>/dev/null || true\n\n# --- Patch live-build scripts for bookworm compatibility ---\n# 1. lb_chroot_linux-image: Contents-amd64.gz no longer exists at mirror root;\n#    linux-image-amd64 is in the package list instead.\nLB_LINUX_IMAGE_SCRIPT=\"/usr/lib/live/build/lb_chroot_linux-image\"",
+          "matches": [
+            {
+              "indices": [
+                134,
+                144
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                212,
+                229
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1230372237/contents/build/build-iso.sh?ref=96b84a59f2257ceb0576874b0b24a917fade4746",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "makelive.txt",
+      "path": "makelive.txt",
+      "repository": "rob54321/confignotes",
+      "sha": "86b7af1a5b496b9b345436a5f9123e40d6d4b7b0",
+      "text_matches": [
+        {
+          "fragment": "copy isolinux.bin chroot/usr/lib/systelinux/isolinux.bin\n\nThe Contents files in the debian repository must be copied to one directory up from where they are.\nCould be a bug in live-build.\nthey should be in /mnt/hdext/debian/dists/sid/Contents-amd64.gz\n\nThey are normally in /mnt/hdext/debian/dists/sid/main/Contents-amd64.gz",
+          "matches": [
+            {
+              "indices": [
+                176,
+                186
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                234,
+                251
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                307,
+                324
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/777196830/contents/makelive.txt?ref=0777b1fe2a1e16120500a010acd4217f24d3eca3",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "KERNEL_FIX_SUMMARY.md",
+      "path": "KERNEL_FIX_SUMMARY.md",
+      "repository": "mugunthanarjunan-glitch/NovaOs",
+      "sha": "24b804ab1a6ae9620bef18b60e03c3deb6d0a0fa",
+      "text_matches": [
+        {
+          "fragment": "## 🔧 What Was Changed\n\n### Issue\nThe live-build parameter `--linux-packages \"linux-image-amd64\"` attempts to fetch outdated package metadata (`Contents-amd64.gz`) that:\n- Doesn't exist in modern Debian mirrors\n- Is deprecated in live-build 4.x\n- Causes build failure with 404 error",
+          "matches": [
+            {
+              "indices": [
+                40,
+                50
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                146,
+                163
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                232,
+                242
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/KERNEL_FIX_SUMMARY.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "BUILD-TROUBLESHOOTING.md",
+      "path": "docs/BUILD-TROUBLESHOOTING.md",
+      "repository": "MohammedHassaancanbecool/Linux-OS",
+      "sha": "c5cb074690fa9f4b6b2b10245ecc8a60f0cbea90",
+      "text_matches": [
+        {
+          "fragment": "# Build troubleshooting\n\nThe repository was checked in the Manus Ubuntu build environment. `live-build` successfully bootstrapped the Debian Stable base and resolved the package indexes. The image assembly stopped in the Ubuntu-packaged `live-build 3.0~a57` helper while fetching `dists/stable/Contents-amd64.gz`; the current Debian mirror does not publish that legacy path. This is an incompatibility between the host's live-build version and the current Debian mirror layout, not a package-list or source-tree error.\n\nFor a production build, use a clean Debian Stable host and install the live-build version documented by the Debian Live team, or run the build in a Debian Stable container/VM. Then execute:\n\n```bash",
+          "matches": [
+            {
+              "indices": [
+                92,
+                102
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                238,
+                248
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                294,
+                311
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                421,
+                431
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                591,
+                601
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1364270116/contents/docs/BUILD-TROUBLESHOOTING.md?ref=f7f71718fb677c205586ed24098c7832c138de3d",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "AI_STUDIO_PROMPT.md",
+      "path": "AI_STUDIO_PROMPT.md",
+      "repository": "GeniusVideoGamer2/Gamexosssss",
+      "sha": "e5020f757b9f2b34a337c7246a0a23f348d706d6",
+      "text_matches": [
+        {
+          "fragment": "1. Produce a real, bootable ISO from Debian Live Build; never substitute a zero-filled file, placeholder, mock, or text file with an `.iso` extension.\n2. If the build fails, return a non-zero status and preserve the useful logs. Do not use `continue-on-error` to disguise a failed build.\n3. Upload an artifact only after the ISO exists, is a plausible real image, and its El Torito boot catalog is verified. The artifact name should be `GameXOSTR-ISO` and the file should be `GameXOSTR.iso`.\n4. Account for the Ubuntu 24.04 archive's old `live-build` package. Its firmware discovery helper may request the obsolete URL `https://deb.debian.org/debian/dists/bookworm/Contents-amd64.gz`, which returns 404. The old Syslinux template also expects `/usr/lib/syslinux/isolinux.bin` and `/usr/lib/syslinux/vesamenu.c32`, which do not match the paths in Debian Bookworm. Prefer robust GRUB2 ISO boot, disable obsolete firmware auto-discovery, and explicitly install required firmware packages from Debian's `non-free-firmware` component.\n5. Keep the image architecture `amd64` and the base distribution Debian Bookworm unless you explain a concrete incompatibility and propose a migration.\n6. Keep local checks runnable without root. Keep the actual ISO build explicit about root and `chroot` requirements.\n7. Never claim an ISO was generated unless the build log and artifact prove it.",
+          "matches": [
+            {
+              "indices": [
+                539,
+                549
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                665,
+                682
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1440113263/contents/AI_STUDIO_PROMPT.md?ref=663c90af054fd203f78ed608657c928efa374495",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "BUILD_READY.md",
+      "path": "BUILD_READY.md",
+      "repository": "mugunthanarjunan-glitch/NovaOs",
+      "sha": "c68fe49aafce92f42c5287fe921b14e111389b20",
+      "text_matches": [
+        {
+          "fragment": "### 2. Kernel Detection Issue (Major Fix)\n**Problem**: `404 Not Found` for `Contents-amd64.gz`\n",
+          "matches": [
+            {
+              "indices": [
+                76,
+                93
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/BUILD_READY.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        },
+        {
+          "fragment": "```bash\n--linux-flavours amd64  # ✅ Correct, modern live-build best practice\n```",
+          "matches": [
+            {
+              "indices": [
+                54,
+                64
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/BUILD_READY.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "os-build-checklist.md",
+      "path": "docs/todo/os-build-checklist.md",
+      "repository": "meinzeug/thin-over-net",
+      "sha": "c19fda49751543301493479b1a70f609bc49deff",
+      "text_matches": [
+        {
+          "fragment": "- [x] Hooks in `config/hooks/normal`\n- [x] Includes tree for binaries, systemd units, and host config\n- [x] Local `config/bootloaders/isolinux` prepared with host-compatible binaries\n- [x] Kernel package config normalized for legacy live-build (`linux-image` family)\n- [x] Firmware auto-discovery disabled for legacy `Contents-amd64.gz` behavior\n\n## Image Content",
+          "matches": [
+            {
+              "indices": [
+                233,
+                243
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                318,
+                335
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1207712328/contents/docs/todo/os-build-checklist.md?ref=86ee922717885c7083ddbe13d2e25816c8489e7a",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "lb_chroot_linux-image",
+      "path": "bin/lb_chroot_linux-image",
+      "repository": "hunter32378/carlinux-live-build",
+      "sha": "a285ff3e60ab3b371bd5c756d71c61105f0a8139",
+      "text_matches": [
+        {
+          "fragment": "#!/bin/sh\n# Stub wrapper to skip live-build's lb_chroot_linux-image step which\n# tries to download Contents-amd64.gz from mirrors that may not provide it.\n# Returning success forces live-build to skip that check.\nexit 0",
+          "matches": [
+            {
+              "indices": [
+                33,
+                43
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                99,
+                116
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                182,
+                192
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1244097033/contents/bin/lb_chroot_linux-image?ref=7a18f90bfe284790ed36c9f36409376f41da4a5c",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "nefi-pkgs-gen.sh",
+      "path": "packages/nefi-pkgs-gen.sh",
+      "repository": "nefios/NEFI-OS",
+      "sha": "9961e20df7ffb9b4fb58ef2fb38bb01245d1cb6e",
+      "text_matches": [
+        {
+          "fragment": "#!/bin/bash\n# NEFI OS - crea i sorgenti dei pacchetti NEFI dalla configurazione di live-build\n# (config/includes.chroot + hook), con gli stessi file e gli stessi percorsi della ISO live:",
+          "matches": [
+            {
+              "indices": [
+                83,
+                93
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1410010666/contents/packages/nefi-pkgs-gen.sh?ref=ec6e50c91e6f3c23e1f9cd8c0cbb38e736fa8995",
+          "property": "content"
+        },
+        {
+          "fragment": "  mkdir -p \"$CONTENTS_DIR\"\n  for idx in Contents-all.gz Contents-amd64.gz; do\n    if ! wget -q -N -P \"$CONTENTS_DIR\" \"$MIRROR_URL/dists/$DIST/main/$idx\"; then",
+          "matches": [
+            {
+              "indices": [
+                56,
+                73
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1410010666/contents/packages/nefi-pkgs-gen.sh?ref=ec6e50c91e6f3c23e1f9cd8c0cbb38e736fa8995",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "INSTANCE2_HANDOFF.md",
+      "path": "claudeinstance2/INSTANCE2_HANDOFF.md",
+      "repository": "ashcqriss/edemix",
+      "sha": "67c21b3b9d55c02e1ae2fcd6e2d6518adc42ea37",
+      "text_matches": [
+        {
+          "fragment": "```\nwget .../dists/trixie/Contents-amd64.gz  ->  404 Not Found  ->  build aborts\n```",
+          "matches": [
+            {
+              "indices": [
+                26,
+                43
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1261490088/contents/claudeinstance2/INSTANCE2_HANDOFF.md?ref=d284753b2af65962f74da5218c1c09ebf719024e",
+          "property": "content"
+        },
+        {
+          "fragment": "\n**Root cause:** with `LB_FIRMWARE_CHROOT=true`, live-build auto-discovers firmware\npackages by downloading the **monolithic `dists/<suite>/Contents-<arch>.gz`** — a",
+          "matches": [
+            {
+              "indices": [
+                49,
+                59
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1261490088/contents/claudeinstance2/INSTANCE2_HANDOFF.md?ref=d284753b2af65962f74da5218c1c09ebf719024e",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "build.sh",
+      "path": "build.sh",
+      "repository": "ashcqriss/edemix",
+      "sha": "5d3ab261471fa9f17d34bcb04b4622405e385428",
+      "text_matches": [
+        {
+          "fragment": "            echo \">> forced LB_DEBIAN_INSTALLER=false (Calamares is the installer)\"\n            # Disable live-build's firmware auto-detection. With\n            # LB_FIRMWARE_CHROOT=true, lb_chroot_linux-image fetches the",
+          "matches": [
+            {
+              "indices": [
+                106,
+                116
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1261490088/contents/build.sh?ref=d284753b2af65962f74da5218c1c09ebf719024e",
+          "property": "content"
+        },
+        {
+          "fragment": "            # (Contents files moved under each component, e.g.\n            # dists/trixie/main/Contents-amd64.gz), and the failed wget\n            # aborts the whole build. We install firmware EXPLICITLY via",
+          "matches": [
+            {
+              "indices": [
+                95,
+                112
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1261490088/contents/build.sh?ref=d284753b2af65962f74da5218c1c09ebf719024e",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "build-iso.sh",
+      "path": "infra/build-iso.sh",
+      "repository": "trifledmatter/react-debian-desktop",
+      "sha": "492bd1612e268402688e5e69f9f913734b53bd9b",
+      "text_matches": [
+        {
+          "fragment": "mkdir -p /var/lib/apt/lists/deb.debian.org_debian_dists_bookworm/\ntouch /var/lib/apt/lists/deb.debian.org_debian_dists_bookworm_Contents-amd64.gz\nEOF",
+          "matches": [
+            {
+              "indices": [
+                128,
+                145
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/981261848/contents/infra/build-iso.sh?ref=da0943688cb19428f23155aeed9a640b49be1acf",
+          "property": "content"
+        },
+        {
+          "fragment": "\n## live-build(7) - System Build Scripts\n## Copyright (C) 2016-2020 The Debian Live team",
+          "matches": [
+            {
+              "indices": [
+                4,
+                14
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/981261848/contents/infra/build-iso.sh?ref=da0943688cb19428f23155aeed9a640b49be1acf",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "6-REVIEW.md",
+      "path": "advice/GRAIN-2026-10-06-rescan/sdlc/garden/6-REVIEW.md",
+      "repository": "inputloop/garden",
+      "sha": "9c9a408edd44da52cedf9a42c2fa360f4fa75abc",
+      "text_matches": [
+        {
+          "fragment": "\nFiles from Debian's archive (deb.debian.org), each checked: `InRelease` for trixie, checked with `gpgv` against\n`debian-archive-keyring` (and the key fingerprints against ftp-master.debian.org); `Packages.xz` for main and\nnon-free-firmware, checked against the hashes in that `InRelease`; `Contents-amd64.gz` and `Contents-all.gz`, checked\nthe same way; and three `.deb` files (live-build, tor, gpm), each matched to the hash in the signed index and\nunpacked into a scratch folder, not installed. Commands and hashes are in `5-TEST/evidence/PROVENANCE.txt`.\n",
+          "matches": [
+            {
+              "indices": [
+                291,
+                308
+              ],
+              "text": "Contents-amd64.gz"
+            },
+            {
+              "indices": [
+                379,
+                389
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1418731540/contents/advice/GRAIN-2026-10-06-rescan/sdlc/garden/6-REVIEW.md?ref=0b0a0f665f67605c3bc1d43500eea26ef3079a97",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "create-airgap-iso.sh",
+      "path": "scripts/iso/create-airgap-iso.sh",
+      "repository": "NexusQuantum/NQRust-MicroVM",
+      "sha": "cff0619da5a2156b7dc36fa7763b89d6719e7aa9",
+      "text_matches": [
+        {
+          "fragment": "\n    # Initialize live-build with Debian bookworm\n    # Note: Use --mode debian to avoid Ubuntu-specific packages like ubuntu-keyring",
+          "matches": [
+            {
+              "indices": [
+                18,
+                28
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1056456618/contents/scripts/iso/create-airgap-iso.sh?ref=c5ee792e188c62f7e3c15620a6d2a65d444b393d",
+          "property": "content"
+        },
+        {
+          "fragment": "    # Specify linux-flavours and linux-packages to avoid Contents file lookup\n    # Disable firmware-chroot to prevent downloading Contents-amd64.gz (404)\n    lb config \\",
+          "matches": [
+            {
+              "indices": [
+                131,
+                148
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1056456618/contents/scripts/iso/create-airgap-iso.sh?ref=c5ee792e188c62f7e3c15620a6d2a65d444b393d",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "phase-2-first-iso-build.md",
+      "path": "docs/archive/os-image-era/verification/phase-2-first-iso-build.md",
+      "repository": "ChimdumebiNebolisa/LotusOS",
+      "sha": "e9d6f7ca5bf64b2b37642e4484cf3dba03fc39ca",
+      "text_matches": [
+        {
+          "fragment": "- Added generated live-build config files to `.gitignore` and cleanup.\n- Moved live-build execution to `/tmp/lotusos-live-build` to avoid case-insensitive `/mnt/c` filesystem extraction failures.\n- Disabled the obsolete trixie security pocket generated by this older live-build version.\n- Disabled automatic firmware scanning because this live-build version expects old `Contents-amd64.gz` paths.\n- Renamed `spectacle` to Debian's `kde-spectacle` package.\n- Set live init packages to systemd.\n- Switched from Syslinux to GRUB2 after Debian trixie Syslinux paths failed.",
+          "matches": [
+            {
+              "indices": [
+                18,
+                28
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                79,
+                89
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                117,
+                127
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                267,
+                277
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                339,
+                349
+              ],
+              "text": "live-build"
+            },
+            {
+              "indices": [
+                371,
+                388
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1233275777/contents/docs/archive/os-image-era/verification/phase-2-first-iso-build.md?ref=81fb889beb92e3616cc04bb87fc3406b877cea46",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "master-plan.md",
+      "path": "docs/todo/master-plan.md",
+      "repository": "meinzeug/thin-over-net",
+      "sha": "29b01b397dea55035ba76cf30495d6e7bd0bf1ab",
+      "text_matches": [
+        {
+          "fragment": "- [x] Fix `build/Makefile` pathing and stage logic\n- [x] Add live-build configuration tree and package list\n- [x] Add first-boot init service and script",
+          "matches": [
+            {
+              "indices": [
+                61,
+                71
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1207712328/contents/docs/todo/master-plan.md?ref=86ee922717885c7083ddbe13d2e25816c8489e7a",
+          "property": "content"
+        },
+        {
+          "fragment": "- [x] Fix legacy kernel package generation (`linux-image` + flavour)\n- [x] Disable firmware auto-discovery to avoid `Contents-amd64.gz` 404\n- [x] Complete first successful local `make build` — `dist/thin-over-net-0.1.0-20260411-173245.iso` (570 MB)",
+          "matches": [
+            {
+              "indices": [
+                117,
+                134
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1207712328/contents/docs/todo/master-plan.md?ref=86ee922717885c7083ddbe13d2e25816c8489e7a",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "config",
+      "path": "tarno-devuan-live/auto/config",
+      "repository": "coding-jona/Tarno-OS",
+      "sha": "beec6b2c980b96a76ddfee9aef35334792b46fcb",
+      "text_matches": [
+        {
+          "fragment": "\n# live-build has no devuan mode; without --mode it guesses one from the\n# build host's lsb_release, which drags in a pile of wrong Ubuntu/Debian",
+          "matches": [
+            {
+              "indices": [
+                3,
+                13
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1335249410/contents/tarno-devuan-live/auto/config?ref=d123fcfe0f2e6bf859743b5db91191adf880f3eb",
+          "property": "content"
+        },
+        {
+          "fragment": "# the real deb.devuan.org security line ourselves, --firmware-*-false\n# skips a Contents-amd64.gz fetch that 404s on deb.devuan.org.\n#",
+          "matches": [
+            {
+              "indices": [
+                80,
+                97
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1335249410/contents/tarno-devuan-live/auto/config?ref=d123fcfe0f2e6bf859743b5db91191adf880f3eb",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "BUILD_HISTORY.md",
+      "path": "docs/build-troubleshooting/BUILD_HISTORY.md",
+      "repository": "jadhavdurvesh/DMJ-OS",
+      "sha": "ee2ffd20fd46cc77a6ed5ddba723dd9595edb9a1",
+      "text_matches": [
+        {
+          "fragment": "\nThe unsupported options were removed from the build configuration so that the script could continue with the supported `live-build` interface.\n",
+          "matches": [
+            {
+              "indices": [
+                121,
+                131
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1352584534/contents/docs/build-troubleshooting/BUILD_HISTORY.md?ref=4836a9658f9483c81d33ea4a269aaa01a8b8f061",
+          "property": "content"
+        },
+        {
+          "fragment": "\n## Issue 2: Debian repository 404 while fetching `Contents-amd64.gz`\n",
+          "matches": [
+            {
+              "indices": [
+                51,
+                68
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1352584534/contents/docs/build-troubleshooting/BUILD_HISTORY.md?ref=4836a9658f9483c81d33ea4a269aaa01a8b8f061",
+          "property": "content"
+        }
+      ]
+    },
+    {
+      "name": "BUILD_QUICK_REFERENCE.md",
+      "path": "BUILD_QUICK_REFERENCE.md",
+      "repository": "mugunthanarjunan-glitch/NovaOs",
+      "sha": "1342a8ee5144f21696d9a99dfc0b7537e95e9ab0",
+      "text_matches": [
+        {
+          "fragment": "\n### Build fails with \"404 Not Found Contents-amd64.gz\"\n**Status**: ✅ FIXED in wsl-build-debian.sh",
+          "matches": [
+            {
+              "indices": [
+                37,
+                54
+              ],
+              "text": "Contents-amd64.gz"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/BUILD_QUICK_REFERENCE.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        },
+        {
+          "fragment": "├── build-dir/                       # BUILD OUTPUT\n│   ├── .build/                      # live-build config\n│   ├── chroot/                      # Build environment",
+          "matches": [
+            {
+              "indices": [
+                105,
+                115
+              ],
+              "text": "live-build"
+            }
+          ],
+          "object_type": "FileContent",
+          "object_url": "https://api.github.com/repositories/1240703316/contents/BUILD_QUICK_REFERENCE.md?ref=7a480972e55f3b0b38394ea5624842c83b4d7619",
+          "property": "content"
+        }
+      ]
+    }
+  ],
+  "total_count": 38
+}

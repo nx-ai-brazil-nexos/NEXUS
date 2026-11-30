@@ -1,0 +1,44 @@
+﻿11/27/2026 14:31:56 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/27/2026 14:31:58 Hora oficial do Brasil : Information : Service Hub .NET service module host started. Host id: dotnet$C94B8CFE-E3FD-4BAF-A941-2866DBB566FE. Controller pipe: net.pipe://24428D8ABA6A34DCA4D11571FECFD9AFD9874. PID: 16276
+11/27/2026 14:31:59 Hora oficial do Brasil : Information : hubHostClr read: Content-Length: 116
+
+{"jsonrpc":"2.0","id":2,"method":"InitializeHostAsync","params":[{"HostsRootDirectory":".","AppConfigFallback":""}]}
+11/27/2026 14:31:59 Hora oficial do Brasil : Information : hubHostClr write: Content-Length: 79
+
+{"jsonrpc":"2.0","id":2,"result":"dotnet$C94B8CFE-E3FD-4BAF-A941-2866DBB566FE"}
+11/27/2026 14:31:59 Hora oficial do Brasil : Information : hubHostClr read: Content-Length: 1046
+
+{"jsonrpc":"2.0","id":3,"method":"StartServiceAsync","params":[{"name":"Microsoft.VisualStudio.CsDKTestWindow.Service","host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory"}},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"b49fd39f1c2b4dd0aeab9d29c5e32021","__servicehub__RequestedServiceVersion":"0.1"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/27/2026 14:32:00 Hora oficial do Brasil : Information : CLR host received start request for service 'Microsoft.VisualStudio.CsDKTestWindow.Service'
+11/27/2026 14:32:00 Hora oficial do Brasil : Information : Loading service module assembly 'c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-testwindow-vscode-service.win32-x64\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll' from 'c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-testwindow-vscode-service.win32-x64'
+11/27/2026 14:32:00 Hora oficial do Brasil : Information : Starting service module 'Microsoft.VisualStudio.CsDKTestWindow.Service'. Class: Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory, Supported Version: 
+11/27/2026 14:32:00 Hora oficial do Brasil : Information : Started service 'Microsoft.VisualStudio.CsDKTestWindow.Service'. Pipe name: net.pipe://ec8e206c407240c799e474996b971f9b, Supported Version: 
+11/27/2026 14:32:00 Hora oficial do Brasil : Information : hubHostClr write: Content-Length: 79
+
+{"jsonrpc":"2.0","id":3,"result":"net.pipe://ec8e206c407240c799e474996b971f9b"}
+11/27/2026 14:32:01 Hora oficial do Brasil : Information : A new client connected to CLR service module 'Microsoft.VisualStudio.CsDKTestWindow.Service'
+11/27/2026 14:32:01 Hora oficial do Brasil : Information : Found FactoryVersion=Version2 for service : Microsoft.VisualStudio.CsDKTestWindow.Service.
+11/27/2026 14:32:01 Hora oficial do Brasil : Information : Service 'Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory' implements IServiceHubServiceFactory. Creating factory instance and caching it.
+11/27/2026 14:32:01 Hora oficial do Brasil : Information : hubHostClr write: Content-Length: 110
+
+{"jsonrpc":"2.0","method":"HostServicesStartedAsync","params":["dotnet$C94B8CFE-E3FD-4BAF-A941-2866DBB566FE"]}
+11/27/2026 14:32:01 Hora oficial do Brasil : Information : Creating service Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory from factory with FactoryVersion=Version2 and ClientRequestedVersion=0.1.
+11/27/2026 14:32:03 Hora oficial do Brasil : Warning : NamedPipeServer.serverTask timed out to finish in 2000 ms waiting on the ClientConnected callback.
+11/27/2026 14:32:08 Hora oficial do Brasil : Information : Setting up RPC connection for service 'Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory' from factory
+11/27/2026 14:32:09 Hora oficial do Brasil : Information : Completed RPC connection setup for service 'Microsoft.VisualStudio.TestWindow.VSCode.Service.CsDKTestWindowServiceFactory' from factory
+11/27/2026 14:46:59 Hora oficial do Brasil : Information : hubHostClr read: Content-Length: 1100
+
+{"jsonrpc":"2.0","id":4,"method":"StartServiceAsync","params":[{"name":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service","host":"dotnet","hostId":"C94B8CFE-E3FD-4BAF-A941-2866DBB566FE","serviceBaseDirectory":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64","entryPoint":{"assemblyPath":"c:\\Users\\Salles\\.vscode\\extensions\\ms-dotnettools.csdevkit-3.40.215-win32-x64\\components\\vs-green-server\\platforms\\win32-x64\\node_modules\\@microsoft\\visualstudio-testwindow-vscode-service.win32-x64\\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll","fullClassName":"Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory"}},{"ActivationArguments":{"__servicehub__ServiceHubRemoteServiceBrokerPipeName":"4d43ee115f924b01adc6e76ad3cf95d8","__servicehub__RequestedServiceVersion":"0.1"},"ClientCredentials":{},"ClientCulture":"pt-BR","ClientUICulture":"pt-BR"}]}
+11/27/2026 14:47:00 Hora oficial do Brasil : Information : CLR host received start request for service 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service'
+11/27/2026 14:47:00 Hora oficial do Brasil : Information : Loading service module assembly 'c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-testwindow-vscode-service.win32-x64\Microsoft.VisualStudio.TestWindow.VSCode.Service.dll' from 'c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-testwindow-vscode-service.win32-x64'
+11/27/2026 14:47:00 Hora oficial do Brasil : Information : Starting service module 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service'. Class: Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory, Supported Version: 
+11/27/2026 14:47:00 Hora oficial do Brasil : Information : Started service 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service'. Pipe name: net.pipe://158199573aa849858b2d56358489e531, Supported Version: 
+11/27/2026 14:47:01 Hora oficial do Brasil : Information : hubHostClr write: Content-Length: 79
+
+{"jsonrpc":"2.0","id":4,"result":"net.pipe://158199573aa849858b2d56358489e531"}
+11/27/2026 14:47:01 Hora oficial do Brasil : Information : A new client connected to CLR service module 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service'
+11/27/2026 14:47:01 Hora oficial do Brasil : Information : Found FactoryVersion=Version2 for service : Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.
+11/27/2026 14:47:01 Hora oficial do Brasil : Information : Service 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory' implements IServiceHubServiceFactory. Creating factory instance and caching it.
+11/27/2026 14:47:02 Hora oficial do Brasil : Information : Creating service Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory from factory with FactoryVersion=Version2 and ClientRequestedVersion=0.1.
+11/27/2026 14:47:02 Hora oficial do Brasil : Information : Setting up RPC connection for service 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory' from factory
+11/27/2026 14:47:02 Hora oficial do Brasil : Information : Completed RPC connection setup for service 'Microsoft.VisualStudio.TestWindow.VSCode.ProjectSystemProvider.Service.ProjectSystemProviderServiceFactory' from factory

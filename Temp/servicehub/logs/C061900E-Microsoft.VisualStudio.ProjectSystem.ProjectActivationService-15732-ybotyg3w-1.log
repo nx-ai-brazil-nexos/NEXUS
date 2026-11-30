@@ -1,0 +1,7 @@
+﻿11/25/2026 16:27:45 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/25/2026 16:27:59 Hora oficial do Brasil: Information : 3 :Listening started.
+11/25/2026 17:29:17 Hora oficial do Brasil : Information : Waiting for 'Microsoft.VisualStudio.ProjectSystem.ProjectActivationService' instance to complete its completionTask.
+11/25/2026 17:29:18 Hora oficial do Brasil : Information : Microsoft.VisualStudio.ProjectSystem.ProjectActivationService read: end of stream
+11/25/2026 17:29:18 Hora oficial do Brasil: Information : 13 :Connection closing (RemotePartyTerminated: Final do fluxo atingido.). 
+11/25/2026 17:29:18 Hora oficial do Brasil : Information : Disposed 'Microsoft.VisualStudio.ProjectSystem.ProjectActivationService' via 'completionTask' method.
+11/25/2026 17:29:18 Hora oficial do Brasil : Information : Finishing shutting down service: Microsoft.VisualStudio.ProjectSystem.ProjectActivationService.

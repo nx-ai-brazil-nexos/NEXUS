@@ -14,7 +14,7 @@ fi
 
 nexus_require_root 'This build needs root privileges: sudo sh ./build.sh' || exit 1
 
-if ! nexus_require_commands lb debootstrap sha256sum find install chmod dpkg git node npm cp perl; then
+if ! nexus_require_commands lb grep-aptavail debootstrap sha256sum find install chmod dpkg git node npm cp perl; then
     echo "See README.md for Debian live-build dependencies." >&2
     exit 1
 fi
@@ -39,6 +39,10 @@ chmod +x "$SCRIPT_DIR/auto/config"
 chmod +x "$SCRIPT_DIR"/config/hooks/live/*.hook.chroot
 install -D -m 0644 "$PROJECT_ROOT/nexus-os/security-center.html" \
     "$SCRIPT_DIR/config/includes.chroot/usr/share/nexus-os/index.html"
+if [ -f "$PROJECT_ROOT/nexus-os/index.html" ]; then
+    install -D -m 0644 "$PROJECT_ROOT/nexus-os/index.html" \
+        "$SCRIPT_DIR/config/includes.chroot/usr/share/nexus-os/workspace.html"
+fi
 install -D -m 0644 "$PROJECT_ROOT/nexus-os/nexus-desktopos-wallpaper.svg" \
     "$SCRIPT_DIR/config/includes.chroot/usr/share/backgrounds/nexus-desktopos.svg"
 install -D -m 0644 "$PROJECT_ROOT/sat_bench.py" \
@@ -87,11 +91,8 @@ echo "Configuring Debian live-build..."
 lb config
 
 if [ "${NEXU_BUILD_WRAPPED:-0}" = "1" ]; then
-    echo "Preparing the build chroot to create zstd SquashFS images..."
-    lb bootstrap
-    lb chroot
-    install -D -m 0755 "$PROJECT_ROOT/nexu-builder/bin/mksquashfs" \
-        "$SCRIPT_DIR/chroot/usr/local/bin/mksquashfs"
+    PATH="$PROJECT_ROOT/nexu-builder/bin:$PATH"
+    export PATH
 fi
 
 echo "Building ISO; network access and at least 20 GB free space are recommended..."

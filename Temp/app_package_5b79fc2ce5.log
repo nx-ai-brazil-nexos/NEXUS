@@ -1,0 +1,95 @@
+20261127-01:37:44:423 [9104:21416] - succeed to initialize dpi helper
+20261127-01:37:44:423 [9104:21416] - succeed to set dpi aware
+20261127-01:37:45:026 [9104:21416] - ShellVarContext: all
+20261127-01:37:45:026 [9104:21416] - lastAppVersion: 1.39.6, lastInstallPath: C:\Program Files\TikTok LIVE Studio
+20261127-01:37:45:026 [9104:21416] - lastRegView: 64, isOverWriteInstall: 1
+20261127-01:37:45:028 [9104:21416] - 64-bit app, defaultRegView: 64
+20261127-01:37:45:029 [9104:21416] - command line options: /S --updated --install_type=multi_version --front-update
+20261127-01:37:45:057 [9104:21416] - is_silent = 1
+20261127-01:37:45:058 [9104:21416] - is_updated = 1
+20261127-01:37:45:058 [9104:21416] - is_force_run = 0
+20261127-01:37:45:058 [9104:21416] - is_no_desktop_shortcut = 0
+20261127-01:37:45:058 [9104:21416] - is_start_menu_dir = 0
+20261127-01:37:45:059 [9104:21416] - is_multi_version = 1
+20261127-01:37:45:059 [9104:21416] - is_back_update = 0
+20261127-01:37:45:059 [9104:21416] - is_front_update = 1
+20261127-01:37:45:060 [9104:21416] - read channel_id=webapp from registry
+20261127-01:37:45:060 [9104:21416] - read wid from registry
+20261127-01:37:45:060 [9104:21416] - wid = 7705905411786114580
+20261127-01:37:45:061 [9104:21416] - exe file path: C:\Users\Salles\AppData\Local\app_shell_cache_8311\app_package_5b79fc2ce5.exe
+20261127-01:37:45:061 [9104:21416] - exe file name: app_package_5b79fc2ce5
+20261127-01:37:45:061 [9104:21416] - InitReporter.
+20261127-01:37:45:061 [9104:21416] - init install reporter appid:1988,event:install_progress.
+20261127-01:37:45:061 [9104:21416] - init app entry reporter appid:1988,event:pc_app_entry.
+20261127-01:37:45:063 [9104:10168] - Reporter::ReportThread start.
+20261127-01:37:45:063 [9104:17308] - Reporter::ReportThread start.
+20261127-01:37:45:064 [9104:21416] - customInit
+20261127-01:37:45:064 [9104:21416] - ReportInstallProgress params:install_progress,2,100,0
+20261127-01:37:45:073 [9104:21416] - current installed directory name: TikTok LIVE Studio
+20261127-01:37:45:074 [9104:21416] - RegexMatch str=TikTok LIVE Studio regex=^\d+\.\d+\.\d+.*$ ret=0
+20261127-01:37:45:075 [9104:21416] - overwrite install path: C:\Program Files\TikTok LIVE Studio
+20261127-01:37:45:076 [9104:21416] - Set editDir: C:\Program Files\TikTok LIVE Studio
+20261127-01:37:45:077 [9104:21416] - ReportInstallProgress params:install_progress,2,102,0
+20261127-01:37:45:077 [9104:21416] - ReportInstallProgress params:install_progress,2,103,0
+20261127-01:37:45:079 [9104:21416] - Checking IsSpaceEnough...
+20261127-01:37:45:081 [9104:21416] - check path writeable: C:\Program Files\TikTok LIVE Studio
+20261127-01:37:45:085 [9104:21416] - install progress: 0%
+20261127-01:37:45:098 [9104:21416] - check install dir begin
+20261127-01:37:45:110 [9104:21416] - check install dir end
+20261127-01:37:45:116 [9104:17412] - no need clean old file when multi version install.
+20261127-01:37:45:138 [9104:3952] - install progress: 2%
+20261127-01:37:45:146 [9104:17308] - requestData (part): {"events":[{"event":"install_progress","params":"{\"pc_install_step\":100,\"pc_install_type\":2}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:45:150 [9104:3952] - install progress: 4%
+20261127-01:37:45:159 [9104:3952] - install progress: 6%
+20261127-01:37:45:168 [9104:3952] - install progress: 8%
+20261127-01:37:45:177 [9104:3952] - install progress: 10%
+20261127-01:37:45:188 [9104:3952] - install progress: 12%
+20261127-01:37:45:196 [9104:3952] - install progress: 14%
+20261127-01:37:45:204 [9104:3952] - install progress: 16%
+20261127-01:37:45:562 [9104:3952] - install progress: 19%
+20261127-01:37:45:851 [9104:3952] - install progress: 21%
+20261127-01:37:45:921 [9104:17308] - requestData (part): {"events":[{"event":"install_progress","params":"{\"pc_install_step\":102,\"pc_install_type\":2}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:46:482 [9104:17308] - requestData (part): {"events":[{"event":"livesdk_ls_installer_page_show","params":"{\"from\":\"installer\",\"is_download\":\"1\",\"web_id\":\"7705905411786114580\"}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:46:825 [9104:17308] - requestData (part): {"events":[{"event":"install_progress","params":"{\"pc_install_step\":103,\"pc_install_type\":2}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:46:976 [9104:3952] - install progress: 23%
+20261127-01:37:47:014 [9104:3952] - install progress: 25%
+20261127-01:37:47:088 [9104:3952] - install progress: 27%
+20261127-01:37:47:091 [9104:3952] - install progress: 29%
+20261127-01:37:47:097 [9104:3952] - install progress: 31%
+20261127-01:37:47:406 [9104:17308] - requestData (part): {"events":[{"event":"livesdk_ls_installer_button_click","params":"{\"from\":\"installer\",\"is_customized_install\":\"0\",\"version\":\"1.40.2\",\"web_id\":\"7705905411786114580\"}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:47:458 [9104:3952] - install progress: 33%
+20261127-01:37:47:701 [9104:3952] - install progress: 35%
+20261127-01:37:47:722 [9104:3952] - install progress: 37%
+20261127-01:37:47:801 [9104:17308] - requestData (part): {"events":[{"event":"installer_user_options","params":"{\"cli_force_run\":0,\"cli_no_desktop_shortcut\":0,\"cli_silent\":1,\"cli_updated\":1,\"ui_auto_start\":-1,\"ui_custom_install\":0,\"ui_desktop_shortcut\":1}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:37:47:825 [9104:3952] - install progress: 39%
+20261127-01:37:47:860 [9104:3952] - install progress: 41%
+20261127-01:37:58:239 [9104:3952] - install progress: 44%
+20261127-01:38:01:094 [9104:3952] - install progress: 47%
+20261127-01:38:01:229 [9104:3952] - install progress: 49%
+20261127-01:38:01:245 [9104:3952] - install progress: 51%
+20261127-01:38:06:089 [9104:3952] - install progress: 53%
+20261127-01:38:06:093 [9104:3952] - install progress: 55%
+20261127-01:38:07:469 [9104:3952] - install progress: 57%
+20261127-01:38:09:798 [9104:3952] - install progress: 59%
+20261127-01:38:10:020 [9104:3952] - install progress: 61%
+20261127-01:38:15:328 [9104:3952] - install progress: 63%
+20261127-01:38:17:956 [9104:3952] - install progress: 65%
+20261127-01:38:19:499 [9104:3952] - install progress: 67%
+20261127-01:38:19:579 [9104:3952] - install progress: 69%
+20261127-01:38:28:528 [9104:3952] - install progress: 71%
+20261127-01:38:28:546 [9104:3952] - install progress: 74%
+20261127-01:38:30:414 [9104:3952] - install progress: 77%
+20261127-01:38:42:511 [9104:3952] - install progress: 80%
+20261127-01:38:42:511 [9104:3952] - succeed to extract files
+20261127-01:38:42:512 [9104:21416] - install progress: 80%
+20261127-01:38:46:520 [9104:8204] - C:\Program Files\TikTok LIVE Studio\launcher_config.json
+20261127-01:38:46:523 [9104:8204] - {"app_name":"TikTok LIVE Studio","cur_path":"1.39.6","installer_path":"","mid_path":"","need_update":false,"new_mid_path":"","new_path":""}
+20261127-01:38:46:542 [9104:8204] - create temp config file complete.
+20261127-01:38:46:567 [9104:8204] - update config file complete.
+20261127-01:38:46:568 [9104:21416] - ReportInstallFinish end
+20261127-01:38:46:569 [9104:17308] - requestData (part): {"events":[{"event":"livesdk_ls_install_status","params":"{\"fail_code\":\"0\",\"from\":\"installer\",\"install_type\":\"front_update\",\"is_silent\":\"1\",\"status\":\"success\",\"version\":\"1.40.2\",\"web_id\":\"7705905411786114580\"}"}],"header":{"app_channel":"webapp","app_id":1988,"app_version":"1.40.2","custom":{"business_app_id":"8311","filename":"app_package_5b79fc2ce5.exe","guid":"e04dd6e0bf40c8546e8a45d4298f292b","install_path":"C:\\Program Files\\TikTok LIVE Studio\\1.40.2\\TikTok LIVE Studio.exe","last_app_version":"1.39.6","last_install_path":"C:\\Program Files\\TikTok LIVE Studio","manufacturer":"To Be Filled By O.E.M.","wid":"7705905411786114580"},"device_model":"To Be Filled By O.E.M.","os_name":"windows","os_version":"windows 10.0.26300.10075"},"user":{"device_id":743330433,"user_unique_id":"e04dd6e0bf40c8546e8a45d4298f292b"}}
+20261127-01:38:46:569 [9104:21416] - check install dir md5 begin
+20261127-01:38:46:569 [9104:21416] - check install dir md5 end
+20261127-01:38:46:570 [9104:21416] - install progress: 100%
+20261127-01:38:46:572 [9104:21416] - ReportInstallProgress params:install_progress,2,105,0
+20261127-01:38:46:572 [9104:21416] - not launch the app after installation is completed

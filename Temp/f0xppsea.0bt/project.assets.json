@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "targets": {
+    "net11.0/win-x64": {
+      "nuget.mcp.server/1.4.16": {
+        "type": "package",
+        "tools": {
+          "tools/net11.0/any/DotnetToolSettings.xml": {}
+        }
+      }
+    }
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {}
+}

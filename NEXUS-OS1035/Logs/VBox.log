@@ -1,0 +1,992 @@
+00:00:06.885310 VirtualBox VM 7.2.22 r175245 win.amd64 (Oct 19 2026 20:31:00) release log
+00:00:06.885312 Log opened 2026-11-28T21:45:44.790324600Z
+00:00:06.885313 Build Type: release
+00:00:06.885329 OS Product: Windows 11
+00:00:06.885770 OS Release: 10.0.26300.10075
+00:00:06.885771 OS Service Pack: 
+00:00:07.029754 DMI Product Name: To Be Filled By O.E.M.
+00:00:07.038411 DMI Product Version: To Be Filled By O.E.M.
+00:00:07.038421 Firmware type: UEFI
+00:00:07.039126 Secure Boot: Enabled
+00:00:07.039156 Host RAM: 6072MB (5.9GB) total, 1401MB available
+00:00:07.039157 Executable: C:\Program Files\Oracle\VirtualBoxVM.exe
+00:00:07.039158 Process ID: 18876
+00:00:07.039158 Package type: WINDOWS_64BITS_GENERIC
+00:00:07.039159 Windows Features:
+00:00:07.039159   Core Isolation (Memory Integrity): ENABLED
+00:00:07.040550 Installed Extension Packs:
+00:00:07.040578   Oracle VirtualBox Extension Pack (Version: 7.2.22 r175245; VRDE Module: ; Crypto Module: )
+00:00:07.041514 Console: Machine state changed to 'Starting'
+00:00:07.041818 GUI: Qt version: 6.8.0
+00:00:07.041845 GUI: HID LEDs sync is enabled
+00:00:07.048700 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:07.102897 GUI: Cannot notify guest about VM window out-of-focus event
+00:00:07.153006 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:07.255132 SUP: seg #0: R   0x00000000 LB 0x00001000
+00:00:07.255166 SUP: seg #1: R X 0x00001000 LB 0x0022c000
+00:00:07.255175 SUP: seg #2: R   0x0022d000 LB 0x00054000
+00:00:07.255183 SUP: seg #3: RW  0x00281000 LB 0x00013000
+00:00:07.255191 SUP: seg #4: R   0x00294000 LB 0x00015000
+00:00:07.255199 SUP: seg #5: RW  0x002a9000 LB 0x00004000
+00:00:07.255207 SUP: seg #6: R   0x002ad000 LB 0x00007000
+00:00:07.255214 SUP: seg #7: R X 0x002b4000 LB 0x00002000
+00:00:07.255222 SUP: seg #8: R   0x002b6000 LB 0x00007000
+00:00:07.259673 SUP: Loaded VMMR0.r0 (C:\Program Files\Oracle/VMMR0.r0) at 0xXXXXXXXXXXXXXXXX - ModuleInit at XXXXXXXXXXXXXXXX and ModuleTerm at XXXXXXXXXXXXXXXX using the native ring-0 loader
+00:00:07.259740 SUP: VMMR0EntryEx located at XXXXXXXXXXXXXXXX and VMMR0EntryFast at XXXXXXXXXXXXXXXX
+00:00:07.259748 SUP: windbg> .reload /f C:\Program Files\Oracle/VMMR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:07.270116 Guest architecture: x86
+00:00:07.270226 Guest OS type: 'Debian_64'
+00:00:07.271398 fHMForced=true - No raw-mode support in this build!
+00:00:07.271438 Using execution engine 1
+00:00:07.276833 File system of 'D:\submission.zip\NEXUS\iso\NexusDesktopOS-Security-2026.11-amd64.hybrid.with-xserver.iso' (DVD) is ntfs
+00:00:07.279738 File system of 'D:\submission.zip\NEXUS\NEXUS-OS1035' (snapshots) is ntfs
+00:00:07.279760 File system of 'C:\Users\Salles\VirtualBox VMs\NEXUS\NEXUS-root.vdi' is ntfs
+00:00:07.310437 Shared Clipboard: Initialized OLE
+00:00:07.310518 Shared Clipboard: Service loaded
+00:00:07.310539 Shared Clipboard: Mode: Off
+00:00:07.310648 Shared Clipboard: Service running in normal mode
+00:00:07.334784 Drag and drop service loaded
+00:00:07.334803 Drag and drop mode: Off
+00:00:07.336653 Audio: Detected default audio driver type is 'HostAudioWas'
+00:00:07.343927 ************************* CFGM dump *************************
+00:00:07.343936 [/] (level 0)
+00:00:07.343938   CpuExecutionCap   <integer> = 0x0000000000000064 (100)
+00:00:07.343939   EnablePAE         <integer> = 0x0000000000000001 (1)
+00:00:07.343940   HMEnabled         <integer> = 0x0000000000000001 (1)
+00:00:07.343941   MemBalloonSize    <integer> = 0x0000000000000000 (0, 0 B)
+00:00:07.343952   Name              <string>  = "NEXUS-OS1035" (cb=13)
+00:00:07.343952   NumCPUs           <integer> = 0x0000000000000002 (2)
+00:00:07.343953   PageFusionAllowed <integer> = 0x0000000000000000 (0)
+00:00:07.343954   RamHoleSize       <integer> = 0x0000000020000000 (536 870 912, 512.0 MiB)
+00:00:07.343955   RamSize           <integer> = 0x00000000af700000 (2 943 352 832, 2.7 GiB)
+00:00:07.343956   TimerMillies      <integer> = 0x000000000000000a (10)
+00:00:07.343957   UUID              <bytes>   = "5c f1 2b e4 43 c9 39 41 8e 1f 0e c6 05 cd ce d1" (cb=16)
+00:00:07.343959 
+00:00:07.343959 [/CPUM/] (level 1)
+00:00:07.343960   Enable64bit        <integer> = 0x0000000000000001 (1)
+00:00:07.343960   GuestCpuName       <string>  = "host" (cb=5)
+00:00:07.343961   NestedHWVirt       <integer> = 0x0000000000000000 (0)
+00:00:07.343962   PortableCpuIdLevel <integer> = 0x0000000000000000 (0)
+00:00:07.343962   SpecCtrl           <integer> = 0x0000000000000000 (0)
+00:00:07.343963 
+00:00:07.343963 [/CPUM/IsaExts/] (level 2)
+00:00:07.343964 
+00:00:07.343964 [/DBGC/] (level 1)
+00:00:07.343965   GlobalInitScript <string>  = "C:\Users\Salles\.VirtualBox/dbgc-init" (cb=38)
+00:00:07.343965   HistoryFile      <string>  = "C:\Users\Salles\.VirtualBox/dbgc-history" (cb=41)
+00:00:07.343966   LocalInitScript  <string>  = "D:\submission.zip\NEXUS\NEXUS-OS1035/dbgc-init" (cb=47)
+00:00:07.343966 
+00:00:07.343966 [/DBGF/] (level 1)
+00:00:07.343967   Path <string>  = "D:\submission.zip\NEXUS\NEXUS-OS1035/debug/;D:\submission.zip\NEXUS\NEXUS-OS1035/;cache*D:\submission.zip\NEXUS\NEXUS-OS1035/dbgcache/;C:\Users\Salles\" (cb=152)
+00:00:07.343968 
+00:00:07.343968 [/Devices/] (level 1)
+00:00:07.343969 
+00:00:07.343969 [/Devices/3c501/] (level 2)
+00:00:07.343969 
+00:00:07.343970 [/Devices/8237A/] (level 2)
+00:00:07.343970 
+00:00:07.343970 [/Devices/8237A/0/] (level 3)
+00:00:07.343971   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.343972 
+00:00:07.343972 [/Devices/GIMDev/] (level 2)
+00:00:07.343973 
+00:00:07.343973 [/Devices/GIMDev/0/] (level 3)
+00:00:07.343973   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.343974 
+00:00:07.343974 [/Devices/VMMDev/] (level 2)
+00:00:07.343975 
+00:00:07.343975 [/Devices/VMMDev/0/] (level 3)
+00:00:07.343976   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.343976   PCIDeviceNo   <integer> = 0x0000000000000004 (4)
+00:00:07.343977   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.343977   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.343978 
+00:00:07.343978 [/Devices/VMMDev/0/Config/] (level 4)
+00:00:07.343979   GuestCoreDumpDir <string>  = "D:\submission.zip\NEXUS\NEXUS-OS1035" (cb=37)
+00:00:07.343979 
+00:00:07.343979 [/Devices/VMMDev/0/LUN#0/] (level 4)
+00:00:07.343980   Driver <string>  = "HGCM" (cb=5)
+00:00:07.343981 
+00:00:07.343981 [/Devices/VMMDev/0/LUN#0/Config/] (level 5)
+00:00:07.343982 
+00:00:07.343982 [/Devices/VMMDev/0/LUN#999/] (level 4)
+00:00:07.343983   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.343983 
+00:00:07.343984 [/Devices/VMMDev/0/LUN#999/Config/] (level 5)
+00:00:07.343985   First                <integer> = 0x0000000000000000 (0)
+00:00:07.343985   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:07.343986   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.343986   iLedSet              <integer> = 0x0000000000000006 (6)
+00:00:07.343987 
+00:00:07.343987 [/Devices/acpi/] (level 2)
+00:00:07.343988 
+00:00:07.343988 [/Devices/acpi/0/] (level 3)
+00:00:07.343989   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.343989   PCIDeviceNo   <integer> = 0x0000000000000007 (7)
+00:00:07.343990   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.343990   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.343991 
+00:00:07.343991 [/Devices/acpi/0/Config/] (level 4)
+00:00:07.343992   CpuHotPlug          <integer> = 0x0000000000000000 (0)
+00:00:07.343993   FdcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:07.343993   HostBusPciAddress   <integer> = 0x0000000000000000 (0)
+00:00:07.343994   HpetEnabled         <integer> = 0x0000000000000000 (0)
+00:00:07.343994   IOAPIC              <integer> = 0x0000000000000001 (1)
+00:00:07.343995   IocPciAddress       <integer> = 0x0000000000010000 (65 536)
+00:00:07.343996   NumCPUs             <integer> = 0x0000000000000002 (2)
+00:00:07.343996   Parallel0IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:07.343997   Parallel0Irq        <integer> = 0x0000000000000000 (0)
+00:00:07.343997   Parallel1IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:07.343998   Parallel1Irq        <integer> = 0x0000000000000000 (0)
+00:00:07.343998   Serial0IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:07.343999   Serial0Irq          <integer> = 0x0000000000000000 (0)
+00:00:07.343999   Serial1IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:07.344000   Serial1Irq          <integer> = 0x0000000000000000 (0)
+00:00:07.344000   ShowCpu             <integer> = 0x0000000000000001 (1)
+00:00:07.344001   ShowRtc             <integer> = 0x0000000000000000 (0)
+00:00:07.344001   SmcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:07.344002 
+00:00:07.344002 [/Devices/acpi/0/LUN#0/] (level 4)
+00:00:07.344003   Driver <string>  = "ACPIHost" (cb=9)
+00:00:07.344003 
+00:00:07.344003 [/Devices/acpi/0/LUN#0/Config/] (level 5)
+00:00:07.344004 
+00:00:07.344004 [/Devices/acpi/0/LUN#1/] (level 4)
+00:00:07.344005   Driver <string>  = "ACPICpu" (cb=8)
+00:00:07.344006 
+00:00:07.344006 [/Devices/acpi/0/LUN#1/Config/] (level 5)
+00:00:07.344007 
+00:00:07.344007 [/Devices/ahci/] (level 2)
+00:00:07.344007 
+00:00:07.344007 [/Devices/ahci/0/] (level 3)
+00:00:07.344008   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344009   PCIDeviceNo   <integer> = 0x000000000000000d (13)
+00:00:07.344009   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344010   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344010 
+00:00:07.344010 [/Devices/ahci/0/Config/] (level 4)
+00:00:07.344011   Bootable  <integer> = 0x0000000000000001 (1)
+00:00:07.344012   PortCount <integer> = 0x0000000000000001 (1)
+00:00:07.344012 
+00:00:07.344013 [/Devices/ahci/0/Config/Port0/] (level 5)
+00:00:07.344014   Hotpluggable <integer> = 0x0000000000000000 (0)
+00:00:07.344014 
+00:00:07.344014 [/Devices/ahci/0/LUN#0/] (level 4)
+00:00:07.344015   Driver <string>  = "VD" (cb=3)
+00:00:07.344016 
+00:00:07.344016 [/Devices/ahci/0/LUN#0/Config/] (level 5)
+00:00:07.344017   BlockCache <integer> = 0x0000000000000001 (1)
+00:00:07.344017   Format     <string>  = "VDI" (cb=4)
+00:00:07.344018   Mountable  <integer> = 0x0000000000000000 (0)
+00:00:07.344018   Path       <string>  = "C:\Users\Salles\VirtualBox VMs\NEXUS\NEXUS-root.vdi" (cb=52)
+00:00:07.344019   Type       <string>  = "HardDisk" (cb=9)
+00:00:07.344020   UseNewIo   <integer> = 0x0000000000000001 (1)
+00:00:07.344020 
+00:00:07.344020 [/Devices/ahci/0/LUN#0/Config/VDConfig/] (level 6)
+00:00:07.344021   AllocationBlockSize <string>  = "1048576" (cb=8)
+00:00:07.344022 
+00:00:07.344022 [/Devices/ahci/0/LUN#999/] (level 4)
+00:00:07.344023   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344023 
+00:00:07.344024 [/Devices/ahci/0/LUN#999/Config/] (level 5)
+00:00:07.344025   DeviceInstance       <string>  = "ahci/0" (cb=7)
+00:00:07.344025   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344026   HasMediumAttachments <integer> = 0x0000000000000001 (1)
+00:00:07.344026   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.344027   iLedSet              <integer> = 0x0000000000000004 (4)
+00:00:07.344027 
+00:00:07.344027 [/Devices/apic/] (level 2)
+00:00:07.344028 
+00:00:07.344028 [/Devices/apic/0/] (level 3)
+00:00:07.344029   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344029 
+00:00:07.344030 [/Devices/apic/0/Config/] (level 4)
+00:00:07.344031   IOAPIC  <integer> = 0x0000000000000001 (1)
+00:00:07.344031   Mode    <integer> = 0x0000000000000003 (3)
+00:00:07.344032   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:07.344032 
+00:00:07.344032 [/Devices/dp8390/] (level 2)
+00:00:07.344033 
+00:00:07.344033 [/Devices/e1000/] (level 2)
+00:00:07.344034 
+00:00:07.344034 [/Devices/e1000/0/] (level 3)
+00:00:07.344035   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344035   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:07.344036   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344036   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344036 
+00:00:07.344037 [/Devices/e1000/0/Config/] (level 4)
+00:00:07.344037   AdapterType    <integer> = 0x0000000000000000 (0)
+00:00:07.344038   CableConnected <integer> = 0x0000000000000001 (1)
+00:00:07.344038   LineSpeed      <integer> = 0x0000000000000000 (0)
+00:00:07.344039   MAC            <bytes>   = "08 00 27 80 f0 3b" (cb=6)
+00:00:07.344040 
+00:00:07.344040 [/Devices/e1000/0/LUN#0/] (level 4)
+00:00:07.344041   Driver <string>  = "NAT" (cb=4)
+00:00:07.344041 
+00:00:07.344041 [/Devices/e1000/0/LUN#0/Config/] (level 5)
+00:00:07.344043   AliasMode          <integer> = 0x0000000000000000 (0)
+00:00:07.344043   DNSProxy           <integer> = 0x0000000000000000 (0)
+00:00:07.344044   EnableTFTP         <integer> = 0x0000000000000000 (0)
+00:00:07.344044   ForwardBroadcast   <integer> = 0x0000000000000000 (0)
+00:00:07.344045   LocalhostReachable <integer> = 0x0000000000000000 (0)
+00:00:07.344045   Network            <string>  = "10.0.2.0/24" (cb=12)
+00:00:07.344046   PassDomain         <integer> = 0x0000000000000001 (1)
+00:00:07.344046   UseHostResolver    <integer> = 0x0000000000000000 (0)
+00:00:07.344047 
+00:00:07.344047 [/Devices/e1000/0/LUN#999/] (level 4)
+00:00:07.344048   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344048 
+00:00:07.344048 [/Devices/e1000/0/LUN#999/Config/] (level 5)
+00:00:07.344049   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344050   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:07.344050   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.344051   iLedSet              <integer> = 0x0000000000000005 (5)
+00:00:07.344051 
+00:00:07.344051 [/Devices/i8254/] (level 2)
+00:00:07.344052 
+00:00:07.344052 [/Devices/i8254/0/] (level 3)
+00:00:07.344053 
+00:00:07.344053 [/Devices/i8254/0/Config/] (level 4)
+00:00:07.344054 
+00:00:07.344054 [/Devices/i8259/] (level 2)
+00:00:07.344054 
+00:00:07.344055 [/Devices/i8259/0/] (level 3)
+00:00:07.344055   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344056 
+00:00:07.344056 [/Devices/i8259/0/Config/] (level 4)
+00:00:07.344057 
+00:00:07.344057 [/Devices/ichac97/] (level 2)
+00:00:07.344057 
+00:00:07.344057 [/Devices/ichac97/0/] (level 3)
+00:00:07.344058   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344059   PCIDeviceNo   <integer> = 0x0000000000000005 (5)
+00:00:07.344059   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344060   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344060 
+00:00:07.344060 [/Devices/ichac97/0/AudioConfig/] (level 4)
+00:00:07.344061 
+00:00:07.344061 [/Devices/ichac97/0/Config/] (level 4)
+00:00:07.344062   Codec        <string>  = "AD1980" (cb=7)
+00:00:07.344062   DebugEnabled <integer> = 0x0000000000000000 (0)
+00:00:07.344063 
+00:00:07.344063 [/Devices/ichac97/0/LUN#0/] (level 4)
+00:00:07.344064   Driver <string>  = "AUDIO" (cb=6)
+00:00:07.344064 
+00:00:07.344064 [/Devices/ichac97/0/LUN#0/AttachedDriver/] (level 5)
+00:00:07.344065   Driver <string>  = "HostAudioWas" (cb=13)
+00:00:07.344066 
+00:00:07.344066 [/Devices/ichac97/0/LUN#0/AttachedDriver/Config/] (level 6)
+00:00:07.344067   VmName <string>  = "NEXUS-OS1035" (cb=13)
+00:00:07.344067   VmUuid <string>  = "e42bf15c-c943-4139-8e1f-0ec605cdced1" (cb=37)
+00:00:07.344068 
+00:00:07.344068 [/Devices/ichac97/0/LUN#0/Config/] (level 5)
+00:00:07.344069   DriverName    <string>  = "HostAudioWas" (cb=13)
+00:00:07.344069   InputEnabled  <integer> = 0x0000000000000000 (0)
+00:00:07.344070   OutputEnabled <integer> = 0x0000000000000001 (1)
+00:00:07.344070 
+00:00:07.344070 [/Devices/ichac97/0/LUN#1/] (level 4)
+00:00:07.344071   Driver <string>  = "AUDIO" (cb=6)
+00:00:07.344071 
+00:00:07.344072 [/Devices/ichac97/0/LUN#2/] (level 4)
+00:00:07.344072   Driver <string>  = "AUDIO" (cb=6)
+00:00:07.344073 
+00:00:07.344073 [/Devices/ioapic/] (level 2)
+00:00:07.344073 
+00:00:07.344074 [/Devices/ioapic/0/] (level 3)
+00:00:07.344074   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344075 
+00:00:07.344075 [/Devices/ioapic/0/Config/] (level 4)
+00:00:07.344076   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:07.344076 
+00:00:07.344076 [/Devices/mc146818/] (level 2)
+00:00:07.344077 
+00:00:07.344077 [/Devices/mc146818/0/] (level 3)
+00:00:07.344078 
+00:00:07.344078 [/Devices/mc146818/0/Config/] (level 4)
+00:00:07.344079   UseUTC <integer> = 0x0000000000000001 (1)
+00:00:07.344079 
+00:00:07.344079 [/Devices/parallel/] (level 2)
+00:00:07.344080 
+00:00:07.344080 [/Devices/pcarch/] (level 2)
+00:00:07.344081 
+00:00:07.344081 [/Devices/pcarch/0/] (level 3)
+00:00:07.344082   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344082 
+00:00:07.344082 [/Devices/pcarch/0/Config/] (level 4)
+00:00:07.344083 
+00:00:07.344083 [/Devices/pcbios/] (level 2)
+00:00:07.344084 
+00:00:07.344084 [/Devices/pcbios/0/] (level 3)
+00:00:07.344084   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344085 
+00:00:07.344085 [/Devices/pcbios/0/Config/] (level 4)
+00:00:07.344086   APIC               <integer> = 0x0000000000000001 (1)
+00:00:07.344087   BootDevice0        <string>  = "FLOPPY" (cb=7)
+00:00:07.344087   BootDevice1        <string>  = "DVD" (cb=4)
+00:00:07.344088   BootDevice2        <string>  = "IDE" (cb=4)
+00:00:07.344088   BootDevice3        <string>  = "NONE" (cb=5)
+00:00:07.344089   DmiSystemSerial    <string>  = "VirtualBox-<DmiSystemUuid>" (cb=27)
+00:00:07.344089   FloppyDevice       <string>  = "i82078" (cb=7)
+00:00:07.344090   HardDiskDevice     <string>  = "piix3ide" (cb=9)
+00:00:07.344090   IOAPIC             <integer> = 0x0000000000000001 (1)
+00:00:07.344091   LanBootRom         <string>  = "C:\Program Files\Oracle\ExtensionPacks\Oracle_VirtualBox_Extension_Pack\PXE-Intel.rom" (cb=86)
+00:00:07.344091   McfgBase           <integer> = 0x0000000000000000 (0)
+00:00:07.344092   McfgLength         <integer> = 0x0000000000000000 (0)
+00:00:07.344093   NumCPUs            <integer> = 0x0000000000000002 (2)
+00:00:07.344093   PXEDebug           <integer> = 0x0000000000000000 (0)
+00:00:07.344094   SataHardDiskDevice <string>  = "ahci" (cb=5)
+00:00:07.344094   SataLUN1           <integer> = 0x0000000000000000 (0)
+00:00:07.344095   UUID               <bytes>   = "5c f1 2b e4 43 c9 39 41 8e 1f 0e c6 05 cd ce d1" (cb=16)
+00:00:07.344096   UuidLe             <integer> = 0x0000000000000001 (1)
+00:00:07.344097 
+00:00:07.344097 [/Devices/pcbios/0/Config/NetBoot/] (level 5)
+00:00:07.344098 
+00:00:07.344098 [/Devices/pcbios/0/Config/NetBoot/0/] (level 6)
+00:00:07.344099   NIC           <integer> = 0x0000000000000000 (0)
+00:00:07.344099   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344100   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:07.344100   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344101 
+00:00:07.344101 [/Devices/pci/] (level 2)
+00:00:07.344101 
+00:00:07.344102 [/Devices/pci/0/] (level 3)
+00:00:07.344102   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344103 
+00:00:07.344103 [/Devices/pci/0/Config/] (level 4)
+00:00:07.344104   IOAPIC <integer> = 0x0000000000000001 (1)
+00:00:07.344104 
+00:00:07.344104 [/Devices/pcibridge/] (level 2)
+00:00:07.344105 
+00:00:07.344105 [/Devices/pckbd/] (level 2)
+00:00:07.344106 
+00:00:07.344106 [/Devices/pckbd/0/] (level 3)
+00:00:07.344107   Trusted <integer> = 0x0000000000000001 (1)
+00:00:07.344107 
+00:00:07.344107 [/Devices/pckbd/0/Config/] (level 4)
+00:00:07.344108 
+00:00:07.344108 [/Devices/pckbd/0/LUN#0/] (level 4)
+00:00:07.344109   Driver <string>  = "KeyboardQueue" (cb=14)
+00:00:07.344109 
+00:00:07.344109 [/Devices/pckbd/0/LUN#0/AttachedDriver/] (level 5)
+00:00:07.344110   Driver <string>  = "MainKeyboard" (cb=13)
+00:00:07.344111 
+00:00:07.344111 [/Devices/pckbd/0/LUN#0/Config/] (level 5)
+00:00:07.344112   QueueSize <integer> = 0x0000000000000040 (64, 64 B)
+00:00:07.344112 
+00:00:07.344113 [/Devices/pckbd/0/LUN#1/] (level 4)
+00:00:07.344113   Driver <string>  = "MouseQueue" (cb=11)
+00:00:07.344114 
+00:00:07.344114 [/Devices/pckbd/0/LUN#1/AttachedDriver/] (level 5)
+00:00:07.344115   Driver <string>  = "MainMouse" (cb=10)
+00:00:07.344115 
+00:00:07.344115 [/Devices/pckbd/0/LUN#1/Config/] (level 5)
+00:00:07.344116   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:07.344117 
+00:00:07.344117 [/Devices/pcnet/] (level 2)
+00:00:07.344118 
+00:00:07.344118 [/Devices/piix3ide/] (level 2)
+00:00:07.344119 
+00:00:07.344119 [/Devices/piix3ide/0/] (level 3)
+00:00:07.344120   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344120   PCIDeviceNo   <integer> = 0x0000000000000001 (1)
+00:00:07.344121   PCIFunctionNo <integer> = 0x0000000000000001 (1)
+00:00:07.344121   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344122 
+00:00:07.344122 [/Devices/piix3ide/0/Config/] (level 4)
+00:00:07.344123   Type <string>  = "PIIX4" (cb=6)
+00:00:07.344123 
+00:00:07.344123 [/Devices/piix3ide/0/LUN#0/] (level 4)
+00:00:07.344124   Driver <string>  = "VD" (cb=3)
+00:00:07.344125 
+00:00:07.344125 [/Devices/piix3ide/0/LUN#0/Config/] (level 5)
+00:00:07.344126   Format    <string>  = "RAW" (cb=4)
+00:00:07.344126   Mountable <integer> = 0x0000000000000001 (1)
+00:00:07.344127   Path      <string>  = "D:\submission.zip\NEXUS\iso\NexusDesktopOS-Security-2026.11-amd64.hybrid.with-xserver.iso" (cb=90)
+00:00:07.344128   ReadOnly  <integer> = 0x0000000000000001 (1)
+00:00:07.344128   Type      <string>  = "DVD" (cb=4)
+00:00:07.344128 
+00:00:07.344129 [/Devices/piix3ide/0/LUN#999/] (level 4)
+00:00:07.344129   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344130 
+00:00:07.344130 [/Devices/piix3ide/0/LUN#999/Config/] (level 5)
+00:00:07.344131   DeviceInstance       <string>  = "piix3ide/0" (cb=11)
+00:00:07.344132   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344132   HasMediumAttachments <integer> = 0x0000000000000001 (1)
+00:00:07.344133   Last                 <integer> = 0x0000000000000003 (3)
+00:00:07.344133   iLedSet              <integer> = 0x0000000000000003 (3)
+00:00:07.344134 
+00:00:07.344134 [/Devices/serial/] (level 2)
+00:00:07.344135 
+00:00:07.344135 [/Devices/usb-ehci/] (level 2)
+00:00:07.344136 
+00:00:07.344136 [/Devices/usb-ehci/0/] (level 3)
+00:00:07.344137   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344137   PCIDeviceNo   <integer> = 0x000000000000000b (11)
+00:00:07.344138   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344138   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344139 
+00:00:07.344139 [/Devices/usb-ehci/0/Config/] (level 4)
+00:00:07.344139 
+00:00:07.344140 [/Devices/usb-ehci/0/LUN#0/] (level 4)
+00:00:07.344140   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:07.344141 
+00:00:07.344141 [/Devices/usb-ehci/0/LUN#0/Config/] (level 5)
+00:00:07.344142 
+00:00:07.344142 [/Devices/usb-ehci/0/LUN#999/] (level 4)
+00:00:07.344143   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344143 
+00:00:07.344143 [/Devices/usb-ehci/0/LUN#999/Config/] (level 5)
+00:00:07.344144   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344145   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:07.344145   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.344146   iLedSet              <integer> = 0x0000000000000002 (2)
+00:00:07.344147 
+00:00:07.344147 [/Devices/usb-ohci/] (level 2)
+00:00:07.344147 
+00:00:07.344147 [/Devices/usb-ohci/0/] (level 3)
+00:00:07.344148   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344149   PCIDeviceNo   <integer> = 0x0000000000000006 (6)
+00:00:07.344149   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344150   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344150 
+00:00:07.344150 [/Devices/usb-ohci/0/Config/] (level 4)
+00:00:07.344151 
+00:00:07.344151 [/Devices/usb-ohci/0/LUN#0/] (level 4)
+00:00:07.344152   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:07.344153 
+00:00:07.344153 [/Devices/usb-ohci/0/LUN#0/Config/] (level 5)
+00:00:07.344153 
+00:00:07.344154 [/Devices/usb-ohci/0/LUN#999/] (level 4)
+00:00:07.344154   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344155 
+00:00:07.344155 [/Devices/usb-ohci/0/LUN#999/Config/] (level 5)
+00:00:07.344156   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344157   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:07.344157   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.344158   iLedSet              <integer> = 0x0000000000000001 (1)
+00:00:07.344158 
+00:00:07.344159 [/Devices/vga/] (level 2)
+00:00:07.344159 
+00:00:07.344159 [/Devices/vga/0/] (level 3)
+00:00:07.344160   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:07.344161   PCIDeviceNo   <integer> = 0x0000000000000002 (2)
+00:00:07.344161   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:07.344161   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:07.344162 
+00:00:07.344162 [/Devices/vga/0/Config/] (level 4)
+00:00:07.344163   3DEnabled             <integer> = 0x0000000000000000 (0)
+00:00:07.344164   CustomVideoModes      <integer> = 0x0000000000000000 (0)
+00:00:07.344164   FadeIn                <integer> = 0x0000000000000001 (1)
+00:00:07.344165   FadeOut               <integer> = 0x0000000000000001 (1)
+00:00:07.344165   HeightReduction       <integer> = 0x0000000000000000 (0)
+00:00:07.344166   LogoFile              <string>  = "" (cb=1)
+00:00:07.344166   LogoTime              <integer> = 0x0000000000000000 (0)
+00:00:07.344167   MonitorCount          <integer> = 0x0000000000000001 (1)
+00:00:07.344167   ShowBootMenu          <integer> = 0x0000000000000002 (2)
+00:00:07.344168   VMSVGA3dEnabled       <integer> = 0x0000000000000000 (0)
+00:00:07.344168   VMSVGAEnabled         <integer> = 0x0000000000000001 (1)
+00:00:07.344169   VMSVGAPciBarLayout    <integer> = 0x0000000000000001 (1)
+00:00:07.344169   VMSVGAPciId           <integer> = 0x0000000000000001 (1)
+00:00:07.344170   VRamSize              <integer> = 0x0000000008000000 (134 217 728, 128.0 MiB)
+00:00:07.344171   VmSvga3               <integer> = 0x0000000000000000 (0)
+00:00:07.344172   VmSvgaExposeLegacyVga <integer> = 0x0000000000000001 (1)
+00:00:07.344172 
+00:00:07.344172 [/Devices/vga/0/LUN#0/] (level 4)
+00:00:07.344173   Driver <string>  = "MainDisplay" (cb=12)
+00:00:07.344174 
+00:00:07.344174 [/Devices/vga/0/LUN#0/Config/] (level 5)
+00:00:07.344175 
+00:00:07.344175 [/Devices/vga/0/LUN#999/] (level 4)
+00:00:07.344175   Driver <string>  = "MainStatus" (cb=11)
+00:00:07.344176 
+00:00:07.344176 [/Devices/vga/0/LUN#999/Config/] (level 5)
+00:00:07.344177   First                <integer> = 0x0000000000000000 (0)
+00:00:07.344177   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:07.344178   Last                 <integer> = 0x0000000000000000 (0)
+00:00:07.344179   iLedSet              <integer> = 0x0000000000000000 (0)
+00:00:07.344179 
+00:00:07.344179 [/Devices/virtio-net/] (level 2)
+00:00:07.344180 
+00:00:07.344180 [/EM/] (level 1)
+00:00:07.344181   TripleFaultReset <integer> = 0x0000000000000000 (0)
+00:00:07.344181 
+00:00:07.344181 [/GCM/] (level 1)
+00:00:07.344182   MesaVmsvgaDrv <integer> = 0x0000000000000001 (1)
+00:00:07.344182 
+00:00:07.344182 [/GIM/] (level 1)
+00:00:07.344183   Provider <string>  = "KVM" (cb=4)
+00:00:07.344183 
+00:00:07.344183 [/HM/] (level 1)
+00:00:07.344185   64bitEnabled            <integer> = 0x0000000000000001 (1)
+00:00:07.344185   EnableLargePages        <integer> = 0x0000000000000001 (1)
+00:00:07.344186   EnableNestedPaging      <integer> = 0x0000000000000001 (1)
+00:00:07.344186   EnableUX                <integer> = 0x0000000000000001 (1)
+00:00:07.344187   EnableVPID              <integer> = 0x0000000000000001 (1)
+00:00:07.344187   Exclusive               <integer> = 0x0000000000000000 (0)
+00:00:07.344188   HMForced                <integer> = 0x0000000000000001 (1)
+00:00:07.344189   IBPBOnVMEntry           <integer> = 0x0000000000000000 (0)
+00:00:07.344189   IBPBOnVMExit            <integer> = 0x0000000000000000 (0)
+00:00:07.344190   L1DFlushOnSched         <integer> = 0x0000000000000001 (1)
+00:00:07.344190   L1DFlushOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:07.344191   LovelyMesaDrvWorkaround <integer> = 0x0000000000000001 (1)
+00:00:07.344191   MDSClearOnSched         <integer> = 0x0000000000000001 (1)
+00:00:07.344192   MDSClearOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:07.344192   SpecCtrlByHost          <integer> = 0x0000000000000000 (0)
+00:00:07.344193   SvmVirtVmsaveVmload     <integer> = 0x0000000000000000 (0)
+00:00:07.344193   UseNEMInstead           <integer> = 0x0000000000000000 (0)
+00:00:07.344194 
+00:00:07.344194 [/MM/] (level 1)
+00:00:07.344194   CanUseLargerHeap <integer> = 0x0000000000000000 (0)
+00:00:07.344195 
+00:00:07.344195 [/NEM/] (level 1)
+00:00:07.344196   Allow64BitGuests        <integer> = 0x0000000000000001 (1)
+00:00:07.344196   IBPBOnVMEntry           <integer> = 0x0000000000000000 (0)
+00:00:07.344197   IBPBOnVMExit            <integer> = 0x0000000000000000 (0)
+00:00:07.344197   L1DFlushOnSched         <integer> = 0x0000000000000001 (1)
+00:00:07.344198   L1DFlushOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:07.344198   LovelyMesaDrvWorkaround <integer> = 0x0000000000000001 (1)
+00:00:07.344199   MDSClearOnSched         <integer> = 0x0000000000000001 (1)
+00:00:07.344199   MDSClearOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:07.344200 
+00:00:07.344200 [/PDM/] (level 1)
+00:00:07.344200 
+00:00:07.344201 [/PDM/AsyncCompletion/] (level 2)
+00:00:07.344201 
+00:00:07.344201 [/PDM/AsyncCompletion/File/] (level 3)
+00:00:07.344202 
+00:00:07.344202 [/PDM/AsyncCompletion/File/BwGroups/] (level 4)
+00:00:07.344203 
+00:00:07.344203 [/PDM/BlkCache/] (level 2)
+00:00:07.344204   CacheSize <integer> = 0x0000000000500000 (5 242 880, 5.0 MiB)
+00:00:07.344205 
+00:00:07.344205 [/PDM/Devices/] (level 2)
+00:00:07.344205 
+00:00:07.344206 [/PDM/Drivers/] (level 2)
+00:00:07.344206 
+00:00:07.344206 [/PDM/Drivers/VBoxC/] (level 3)
+00:00:07.344207   Path <string>  = "VBoxC" (cb=6)
+00:00:07.344208 
+00:00:07.344208 [/PDM/NetworkShaper/] (level 2)
+00:00:07.344208 
+00:00:07.344208 [/PDM/NetworkShaper/BwGroups/] (level 3)
+00:00:07.344209 
+00:00:07.344209 [/TM/] (level 1)
+00:00:07.344210   UTCOffset <integer> = 0x0000000000000000 (0)
+00:00:07.344210 
+00:00:07.344210 [/USB/] (level 1)
+00:00:07.344211 
+00:00:07.344211 [/USB/HidMouse/] (level 2)
+00:00:07.344212 
+00:00:07.344212 [/USB/HidMouse/0/] (level 3)
+00:00:07.344213 
+00:00:07.344213 [/USB/HidMouse/0/Config/] (level 4)
+00:00:07.344213   Mode <string>  = "absolute" (cb=9)
+00:00:07.344214 
+00:00:07.344214 [/USB/HidMouse/0/LUN#0/] (level 4)
+00:00:07.344215   Driver <string>  = "MouseQueue" (cb=11)
+00:00:07.344215 
+00:00:07.344215 [/USB/HidMouse/0/LUN#0/AttachedDriver/] (level 5)
+00:00:07.344216   Driver <string>  = "MainMouse" (cb=10)
+00:00:07.344217 
+00:00:07.344217 [/USB/HidMouse/0/LUN#0/Config/] (level 5)
+00:00:07.344218   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:07.344218 
+00:00:07.344218 [/USB/USBProxy/] (level 2)
+00:00:07.344219 
+00:00:07.344219 [/USB/USBProxy/GlobalConfig/] (level 3)
+00:00:07.344220 
+00:00:07.344220 ********************* End of CFGM dump **********************
+00:00:07.344584 HM: HMR3Init: Attempting fall back to NEM: AMD-V is not available
+00:00:07.430901 NEM:  info: Found optional import WinHvPlatform.dll!WHvQueryGpaRangeDirtyBitmap.
+00:00:07.430920 NEM:  info: Found optional import WinHvPlatform.dll!WHvResumePartitionTime.
+00:00:07.430929 NEM:  info: Found optional import WinHvPlatform.dll!WHvSuspendPartitionTime.
+00:00:07.430937 NEM:  info: Found optional import WinHvPlatform.dll!WHvRequestInterrupt.
+00:00:07.430945 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorXsaveState.
+00:00:07.430953 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorXsaveState.
+00:00:07.430961 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorState.
+00:00:07.430969 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorState.
+00:00:07.430977 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorInterruptControllerState.
+00:00:07.430985 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorInterruptControllerState.
+00:00:07.430995 NEM:  info: Found optional import WinHvPlatform.dll!WHvGetVirtualProcessorInterruptControllerState2.
+00:00:07.431004 NEM:  info: Found optional import WinHvPlatform.dll!WHvSetVirtualProcessorInterruptControllerState2.
+00:00:07.431028 NEM:  info: Found optional import vid.dll!VidGetHvPartitionId.
+00:00:07.431039 NEM:  info: Found optional import vid.dll!VidGetPartitionProperty.
+00:00:07.431367 NEM: WHvCapabilityCodeHypervisorPresent is TRUE, so this might work...
+00:00:07.431381 NEM: WHvCapabilityCodeExtendedVmExits      = 0x0000000000007fff
+00:00:07.431390 NEM:                           X64CpuidExit: 1
+00:00:07.431398 NEM:                             X64MsrExit: 1
+00:00:07.431406 NEM:                          ExceptionExit: 1
+00:00:07.431414 NEM:                           X64RdtscExit: 1
+00:00:07.431422 NEM:                     X64ApicSmiExitTrap: 1
+00:00:07.431430 NEM:                          HypercallExit: 1
+00:00:07.431437 NEM:                X64ApicInitSipiExitTrap: 1
+00:00:07.431445 NEM:              X64ApicWriteLint0ExitTrap: 1
+00:00:07.431452 NEM:              X64ApicWriteLint1ExitTrap: 1
+00:00:07.431459 NEM:                X64ApicWriteSvrExitTrap: 1
+00:00:07.431467 NEM:                 UnknownSynicConnection: 1
+00:00:07.431474 NEM:              RetargetUnknownVpciDevice: 1
+00:00:07.431482 NEM:                X64ApicWriteLdrExitTrap: 1
+00:00:07.431489 NEM:                X64ApicWriteDfrExitTrap: 1
+00:00:07.431497 NEM:                     GpaAccessFaultExit: 1
+00:00:07.431512 NEM: WHvCapabilityCodeFeatures             = 0x00000000000002ff
+00:00:07.431521 NEM:                           PartialUnmap: 1
+00:00:07.431528 NEM:                     LocalApicEmulation: 1
+00:00:07.431536 NEM:                                  Xsave: 1
+00:00:07.431544 NEM:                      DirtyPageTracking: 1
+00:00:07.431551 NEM:                     SpeculationControl: 1
+00:00:07.431559 NEM:                         ApicRemoteRead: 1
+00:00:07.431566 NEM:                            IdleSuspend: 1
+00:00:07.431574 NEM:                VirtualPciDeviceSupport: 1
+00:00:07.431581 NEM:                           IommuSupport: 0
+00:00:07.431589 NEM:                         VpHotAddRemove: 1
+00:00:07.431597 NEM: WHvCapabilityCodeExceptionExitBitmap  = 0x00000000000f7dfb
+00:00:07.431605 NEM: WHvCapabilityCodeX64MsrExitBitmap     = 0x000000000000003f
+00:00:07.431613 NEM:                          UnhandledMsrs: 1
+00:00:07.431620 NEM:                            TscMsrWrite: 1
+00:00:07.431628 NEM:                             TscMsrRead: 1
+00:00:07.431636 NEM:                       ApicBaseMsrWrite: 1
+00:00:07.431643 NEM:                      MiscEnableMsrRead: 1
+00:00:07.431651 NEM:              McUpdatePatchLevelMsrRead: 1
+00:00:07.431658 NEM: WHvCapabilityCodeGpaRangePopulateFlags= 0x00000003
+00:00:07.431666 NEM:                               Prefetch: 1
+00:00:07.431674 NEM:                        AvoidHardFaults: 1
+00:00:07.431700 NEM: WHvCapabilityCodeSchedulerFeatures    = 0x0000000000000000
+00:00:07.431710 NEM:                             CpuReserve: 0
+00:00:07.431718 NEM:                                 CpuCap: 0
+00:00:07.431725 NEM:                              CpuWeight: 0
+00:00:07.431733 NEM:                             CpuGroupId: 0
+00:00:07.431740 NEM:                             DisableSmt: 0
+00:00:07.431768 NEM: WHvCapabilityCodeProcessorVendor      = 0 - AMD
+00:00:07.431806 NEM: WHvCapabilityCodeProcessorFeatures    = 0x000046cb66f39fbf
+00:00:07.431817 NEM:                            Sse3Support: 1
+00:00:07.431824 NEM:                        LahfSahfSupport: 1
+00:00:07.431831 NEM:                           Ssse3Support: 1
+00:00:07.431839 NEM:                          Sse4_1Support: 1
+00:00:07.431846 NEM:                          Sse4_2Support: 1
+00:00:07.431856 NEM:                           Sse4aSupport: 1
+00:00:07.431866 NEM:                             XopSupport: 0
+00:00:07.431874 NEM:                          PopCntSupport: 1
+00:00:07.431884 NEM:                      Cmpxchg16bSupport: 1
+00:00:07.431893 NEM:                       Altmovcr8Support: 1
+00:00:07.431901 NEM:                           LzcntSupport: 1
+00:00:07.431908 NEM:                     MisAlignSseSupport: 1
+00:00:07.431915 NEM:                          MmxExtSupport: 1
+00:00:07.431923 NEM:                        Amd3DNowSupport: 0
+00:00:07.431930 NEM:                ExtendedAmd3DNowSupport: 0
+00:00:07.431938 NEM:                         Page1GbSupport: 1
+00:00:07.431945 NEM:                             AesSupport: 1
+00:00:07.431952 NEM:                       PclmulqdqSupport: 1
+00:00:07.431960 NEM:                            PcidSupport: 0
+00:00:07.431967 NEM:                            Fma4Support: 0
+00:00:07.431975 NEM:                            F16CSupport: 1
+00:00:07.431982 NEM:                          RdRandSupport: 1
+00:00:07.432008 NEM:                        RdWrFsGsSupport: 1
+00:00:07.432017 NEM:                            SmepSupport: 1
+00:00:07.432024 NEM:              EnhancedFastStringSupport: 0
+00:00:07.432032 NEM:                            Bmi1Support: 1
+00:00:07.432039 NEM:                            Bmi2Support: 1
+00:00:07.432046 NEM:                              Reserved1: 0
+00:00:07.432054 NEM:                           MovbeSupport: 1
+00:00:07.432061 NEM:                          Npiep1Support: 1
+00:00:07.432069 NEM:                   DepX87FPUSaveSupport: 0
+00:00:07.432076 NEM:                          RdSeedSupport: 1
+00:00:07.432083 NEM:                             AdxSupport: 1
+00:00:07.432091 NEM:                   IntelPrefetchSupport: 0
+00:00:07.432098 NEM:                            SmapSupport: 1
+00:00:07.432106 NEM:                             HleSupport: 0
+00:00:07.432113 NEM:                             RtmSupport: 0
+00:00:07.432121 NEM:                          RdtscpSupport: 1
+00:00:07.432128 NEM:                      ClflushoptSupport: 1
+00:00:07.432136 NEM:                            ClwbSupport: 0
+00:00:07.432143 NEM:                             ShaSupport: 1
+00:00:07.432150 NEM:                X87PointersSavedSupport: 1
+00:00:07.432158 NEM:                         InvpcidSupport: 0
+00:00:07.432165 NEM:                            IbrsSupport: 0
+00:00:07.432172 NEM:                           StibpSupport: 0
+00:00:07.432180 NEM:                            IbpbSupport: 1
+00:00:07.432187 NEM:                              Reserved2: 0
+00:00:07.432195 NEM:                            SsbdSupport: 0
+00:00:07.432202 NEM:                 FastShortRepMovSupport: 0
+00:00:07.432209 NEM:                              Reserved3: 0
+00:00:07.432217 NEM:                                 RdclNo: 0
+00:00:07.432224 NEM:                         IbrsAllSupport: 0
+00:00:07.432232 NEM:                              Reserved4: 0
+00:00:07.432239 NEM:                                  SsbNo: 0
+00:00:07.432247 NEM:                                 RsbANo: 0
+00:00:07.432262 NEM:                              Reserved5: 0
+00:00:07.432271 NEM:                           RdPidSupport: 0
+00:00:07.432278 NEM:                            UmipSupport: 0
+00:00:07.432286 NEM:                           MdsNoSupport: 0
+00:00:07.432293 NEM:                         MdClearSupport: 0
+00:00:07.432301 NEM:                           TaaNoSupport: 0
+00:00:07.432308 NEM:                         TsxCtrlSupport: 0
+00:00:07.432315 NEM:                              Reserved6: 0
+00:00:07.432338 NEM: WHvCapabilityCodeProcessorClFlushSize = 2^8
+00:00:07.432359 NEM: WHvCapabilityCodeProcessorXsaveFeatures= 0x000000000000381f
+00:00:07.432368 NEM:                           XsaveSupport: 1
+00:00:07.432375 NEM:                        XsaveoptSupport: 1
+00:00:07.432383 NEM:                             AvxSupport: 1
+00:00:07.432390 NEM:                            Avx2Support: 1
+00:00:07.432398 NEM:                             FmaSupport: 1
+00:00:07.432405 NEM:                             MpxSupport: 0
+00:00:07.432413 NEM:                          Avx512Support: 0
+00:00:07.432423 NEM:                        Avx512DQSupport: 0
+00:00:07.432431 NEM:                        Avx512BWSupport: 0
+00:00:07.432439 NEM:                        Avx512VLSupport: 0
+00:00:07.432447 NEM:                       XsaveCompSupport: 1
+00:00:07.432454 NEM:                 XsaveSupervisorSupport: 1
+00:00:07.432461 NEM:                            Xcr1Support: 1
+00:00:07.432469 NEM:                    Avx512BitalgSupport: 0
+00:00:07.432476 NEM:                      Avx512IfmaSupport: 0
+00:00:07.432483 NEM:                      Avx512VBmiSupport: 0
+00:00:07.432491 NEM:                     Avx512VBmi2Support: 0
+00:00:07.432498 NEM:                      Avx512VnniSupport: 0
+00:00:07.432505 NEM:                            GfniSupport: 0
+00:00:07.432513 NEM:                            VaesSupport: 0
+00:00:07.432520 NEM:                 Avx512VPopcntdqSupport: 0
+00:00:07.432527 NEM:                      VpclmulqdqSupport: 0
+00:00:07.432535 NEM:                      Avx512Bf16Support: 0
+00:00:07.432542 NEM:              Avx512Vp2IntersectSupport: 0
+00:00:07.432550 NEM:                      Avx512Fp16Support: 0
+00:00:07.432557 NEM:                             XfdSupport: 0
+00:00:07.432564 NEM:                         AmxTileSupport: 0
+00:00:07.432572 NEM:                         AmxBf16Support: 0
+00:00:07.432579 NEM:                         AmxInt8Support: 0
+00:00:07.432587 NEM:                         AvxVnniSupport: 0
+00:00:07.432607 NEM: WHvCapabilityCodeProcessorClockFrequency= 3 699 882 301
+00:00:07.432616 NEM: WHvCapabilityCodeInterruptClockFrequency= 200 000 000
+00:00:07.432625 NEM: WHvCapabilityCodeProcessorFeaturesBanks= 2 bank(s)
+00:00:07.432640 NEM: WHvCapabilityCodeProcessorFeaturesBanks[0]= 0x000046cb66f39fbf
+00:00:07.432648 NEM:                            Sse3Support: 1
+00:00:07.432657 NEM:                        LahfSahfSupport: 1
+00:00:07.432666 NEM:                           Ssse3Support: 1
+00:00:07.432673 NEM:                          Sse4_1Support: 1
+00:00:07.432680 NEM:                          Sse4_2Support: 1
+00:00:07.432688 NEM:                           Sse4aSupport: 1
+00:00:07.432695 NEM:                             XopSupport: 0
+00:00:07.432702 NEM:                          PopCntSupport: 1
+00:00:07.432710 NEM:                      Cmpxchg16bSupport: 1
+00:00:07.432717 NEM:                       Altmovcr8Support: 1
+00:00:07.432725 NEM:                           LzcntSupport: 1
+00:00:07.432732 NEM:                     MisAlignSseSupport: 1
+00:00:07.432739 NEM:                          MmxExtSupport: 1
+00:00:07.432747 NEM:                        Amd3DNowSupport: 0
+00:00:07.432754 NEM:                ExtendedAmd3DNowSupport: 0
+00:00:07.432761 NEM:                         Page1GbSupport: 1
+00:00:07.432769 NEM:                             AesSupport: 1
+00:00:07.432776 NEM:                       PclmulqdqSupport: 1
+00:00:07.432784 NEM:                            PcidSupport: 0
+00:00:07.432791 NEM:                            Fma4Support: 0
+00:00:07.432798 NEM:                            F16CSupport: 1
+00:00:07.432806 NEM:                          RdRandSupport: 1
+00:00:07.432813 NEM:                        RdWrFsGsSupport: 1
+00:00:07.432820 NEM:                            SmepSupport: 1
+00:00:07.432828 NEM:              EnhancedFastStringSupport: 0
+00:00:07.432835 NEM:                            Bmi1Support: 1
+00:00:07.432843 NEM:                            Bmi2Support: 1
+00:00:07.432850 NEM:                              Reserved1: 0
+00:00:07.432857 NEM:                           MovbeSupport: 1
+00:00:07.432865 NEM:                          Npiep1Support: 1
+00:00:07.432872 NEM:                   DepX87FPUSaveSupport: 0
+00:00:07.432879 NEM:                          RdSeedSupport: 1
+00:00:07.432887 NEM:                             AdxSupport: 1
+00:00:07.432894 NEM:                   IntelPrefetchSupport: 0
+00:00:07.432902 NEM:                            SmapSupport: 1
+00:00:07.432909 NEM:                             HleSupport: 0
+00:00:07.432918 NEM:                             RtmSupport: 0
+00:00:07.432927 NEM:                          RdtscpSupport: 1
+00:00:07.432935 NEM:                      ClflushoptSupport: 1
+00:00:07.432942 NEM:                            ClwbSupport: 0
+00:00:07.432950 NEM:                             ShaSupport: 1
+00:00:07.432957 NEM:                X87PointersSavedSupport: 1
+00:00:07.432965 NEM:                         InvpcidSupport: 0
+00:00:07.432972 NEM:                            IbrsSupport: 0
+00:00:07.432979 NEM:                           StibpSupport: 0
+00:00:07.432987 NEM:                            IbpbSupport: 1
+00:00:07.432994 NEM:                              Reserved2: 0
+00:00:07.433002 NEM:                            SsbdSupport: 0
+00:00:07.433009 NEM:                 FastShortRepMovSupport: 0
+00:00:07.433016 NEM:                              Reserved3: 0
+00:00:07.433024 NEM:                                 RdclNo: 0
+00:00:07.433026 NEM:                         IbrsAllSupport: 0
+00:00:07.433026 NEM:                              Reserved4: 0
+00:00:07.433026 NEM:                                  SsbNo: 0
+00:00:07.433026 NEM:                                 RsbANo: 0
+00:00:07.433026 NEM:                              Reserved5: 0
+00:00:07.433026 NEM:                           RdPidSupport: 0
+00:00:07.433026 NEM:                            UmipSupport: 0
+00:00:07.433026 NEM:                           MdsNoSupport: 0
+00:00:07.433026 NEM:                         MdClearSupport: 0
+00:00:07.433026 NEM:                           TaaNoSupport: 0
+00:00:07.433026 NEM:                         TsxCtrlSupport: 0
+00:00:07.433026 NEM:                              Reserved6: 0
+00:00:07.433026 NEM: WHvCapabilityCodeProcessorFeaturesBanks[1]= 0x1800000000000047
+00:00:07.433026 NEM:                    ACountMCountSupport: 1
+00:00:07.433026 NEM:                    TscInvariantSupport: 1
+00:00:07.433026 NEM:                          ClZeroSupport: 1
+00:00:07.433026 NEM:                           RdpruSupport: 0
+00:00:07.433026 NEM:                              Reserved2: 0
+00:00:07.433026 NEM:                      NestedVirtSupport: 1
+00:00:07.433026 NEM:                            PsfdSupport: 0
+00:00:07.433026 NEM:                           CetSsSupport: 0
+00:00:07.433026 NEM:                          CetIbtSupport: 0
+00:00:07.433026 NEM:              VmxExceptionInjectSupport: 0
+00:00:07.433026 NEM:                              Reserved4: 0
+00:00:07.433026 NEM:                    UmwaitTpauseSupport: 0
+00:00:07.433026 NEM:                         MovdiriSupport: 0
+00:00:07.433026 NEM:                       Movdir64bSupport: 0
+00:00:07.433026 NEM:                        CldemoteSupport: 0
+00:00:07.433026 NEM:                       SerializeSupport: 0
+00:00:07.433026 NEM:                  TscDeadlineTmrSupport: 0
+00:00:07.433026 NEM:                       TscAdjustSupport: 0
+00:00:07.433026 NEM:                            FZLRepMovsb: 0
+00:00:07.433026 NEM:                             FSRepStosb: 0
+00:00:07.433026 NEM:                             FSRepCmpsb: 0
+00:00:07.433026 NEM:                Unknown bank 1 features: 0x1800000000000000
+00:00:07.433026 NEM: WHvCapabilityCodeProcessorFrequencyCap= 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00:00:07.433026 NEM:                            IsSupported: 0
+00:00:07.433026 NEM:                               Reserved: 0
+00:00:07.433026 NEM:                    HighestFrequencyMhz: 0
+00:00:07.433026 NEM:                    NominalFrequencyMhz: 0
+00:00:07.433026 NEM:                     LowestFrequencyMhz: 0
+00:00:07.433026 NEM:                       FrequencyStepMhz: 0
+00:00:07.433026 NEM: WHvCapabilityCodeSyntheticProcessorFeaturesBanks= 1 bank(s)
+00:00:07.433026 NEM: WHvCapabilityCodeSyntheticProcessorFeaturesBanks[0]= 0x0000006fff448fff
+00:00:07.433026 NEM:                      HypervisorPresent: 1
+00:00:07.433026 NEM:                                    Hv1: 1
+00:00:07.433026 NEM:                     AccessVpRunTimeReg: 1
+00:00:07.433026 NEM:        AccessPartitionReferenceCounter: 1
+00:00:07.433026 NEM:                        AccessSynicRegs: 1
+00:00:07.433026 NEM:               AccessSyntheticTimerRegs: 1
+00:00:07.433026 NEM:                     AccessIntrCtrlRegs: 1
+00:00:07.433026 NEM:                    AccessHypercallRegs: 1
+00:00:07.433026 NEM:                          AccessVpIndex: 1
+00:00:07.433026 NEM:            AccessPartitionReferenceTsc: 1
+00:00:07.433026 NEM:                     AccessGuestIdleReg: 1
+00:00:07.433026 NEM:                    AccessFrequencyRegs: 1
+00:00:07.433026 NEM:                            ReservedZ12: 0
+00:00:07.433526 NEM:                            ReservedZ13: 0
+00:00:07.433536 NEM:                            ReservedZ14: 0
+00:00:07.433544 NEM:   EnableExtendedGvaRangesForFlushVirtualAddressList: 1
+00:00:07.433551 NEM:                            ReservedZ16: 0
+00:00:07.433558 NEM:                            ReservedZ17: 0
+00:00:07.433566 NEM:                    FastHypercallOutput: 1
+00:00:07.433573 NEM:                            ReservedZ19: 0
+00:00:07.433580 NEM:                            ReservedZ20: 0
+00:00:07.433588 NEM:                            ReservedZ21: 0
+00:00:07.433595 NEM:                  DirectSyntheticTimers: 1
+00:00:07.433602 NEM:                            ReservedZ23: 0
+00:00:07.433610 NEM:                 ExtendedProcessorMasks: 1
+00:00:07.433617 NEM:                      TbFlushHypercalls: 1
+00:00:07.433624 NEM:                    SyntheticClusterIpi: 1
+00:00:07.433632 NEM:                     NotifyLongSpinWait: 1
+00:00:07.433639 NEM:                      QueryNumaDistance: 1
+00:00:07.433646 NEM:                           SignalEvents: 1
+00:00:07.433654 NEM:                RetargetDeviceInterrupt: 1
+00:00:07.433665 NEM: WHvCapabilityCodeProcessorPerfmonFeatures= 0x0000000000000001
+00:00:07.433672 NEM:                             PmuSupport: 1
+00:00:07.433680 NEM:                             LbrSupport: 0
+00:00:07.433703 NEM: WHvCapabilityCodePhysicalAddressWidth = 48
+00:00:07.438944 NEM: Created partition 000001fd40ac8d10. APIC emulation mode: VirtualBox
+00:00:07.439000 NEM: Adjusting APIC configuration from X2APIC to APIC max mode.  X2APIC is not supported by the WinHvPlatform API!
+00:00:07.439009 NEM: Disable Hyper-V if you need X2APIC for your guests!
+00:00:07.439043 PGM: Enabling NEM mode
+00:00:07.439528 NEM:
+00:00:07.439529 NEM: NEMR3Init: Snail execution mode is active!
+00:00:07.439529 NEM: Note! VirtualBox is not able to run at its full potential in this execution mode.
+00:00:07.439529 NEM:       To see VirtualBox run at max speed you need to disable all Windows features
+00:00:07.439529 NEM:       making use of Hyper-V.  That is a moving target, so google how and carefully
+00:00:07.439529 NEM:       consider the consequences of disabling these features.
+00:00:07.439530 NEM:
+00:00:07.439577 CPUM: No hardware-virtualization capability detected
+00:00:07.439586 CPUM: fXStateHostMask=0x7; host XCR0=0x7
+00:00:07.442005 CPUM: Matched host CPU AMD 0x17/0x18/0x1 AMD_Zen_Ryzen with CPU DB entry 'AMD Ryzen 7 1800X Eight-Core' (AMD 0x17/0x1/0x1 AMD_Zen_Ryzen)
+00:00:07.447783 CPUM: MXCSR_MASK=0x2ffff (host: 0x2ffff)
+00:00:07.447856 CPUM: Microcode revision 0x08108102
+00:00:07.447915 CPUM: MSR fudge: 0x00000017 IA32_PLATFORM_ID
+00:00:07.447970 CPUM: MSR fudge: 0x000001a0 IA32_MISC_ENABLE
+00:00:07.447997 CPUM: MSR fudge: 0x000002ff IA32_MTRR_DEF_TYPE
+00:00:07.448021 CPUM: MSR fudge: 0x0000002c P4_EBC_FREQUENCY_ID
+00:00:07.448097 CPUM: SetGuestCpuIdFeature: Enabled SYSENTER/EXIT
+00:00:07.448106 CPUM: SetGuestCpuIdFeature: Enabled SYSCALL/RET
+00:00:07.448114 CPUM: SetGuestCpuIdFeature: Enabled PAE
+00:00:07.448127 CPUM: SetGuestCpuIdFeature: Enabled LAHF/SAHF
+00:00:07.448135 CPUM: SetGuestCpuIdFeature: Enabled NX
+00:00:07.448142 CPUM: SetGuestCpuIdFeature: Enabled LONG MODE
+00:00:07.448155 CPUM: Set SSBD not required flag for AMD to work around some buggy Linux kernels!
+00:00:07.448163 CPUM: Enabled MTRR read-write support
+00:00:07.448181 CPUM: Enabled fixed-range MTRRs and 16 (virtualized) variable-range MTRRs
+00:00:07.456977 NEM: HvPartitionPropertyProcessorVendor=0x0 (0)
+00:00:07.457283 NEM: cbXSaveArea=832
+00:00:07.457332 NEM: Default XSAVE area returned by Hyper-V
+00:00:07.457334 000000f5ba1fd660/0000: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457336 000000f5ba1fd670/0010: 00 00 00 00 00 00 00 00-80 1f 00 00 ff ff 02 00 ................
+00:00:07.457338 000000f5ba1fd680/0020: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457340 000000f5ba1fd690/0030: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457341 000000f5ba1fd6a0/0040: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457343 000000f5ba1fd6b0/0050: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457344 000000f5ba1fd6c0/0060: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457345 000000f5ba1fd6d0/0070: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457347 000000f5ba1fd6e0/0080: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457348 000000f5ba1fd6f0/0090: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457350 000000f5ba1fd700/00a0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457351 000000f5ba1fd710/00b0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457353 000000f5ba1fd720/00c0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457354 000000f5ba1fd730/00d0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457355 000000f5ba1fd740/00e0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457357 000000f5ba1fd750/00f0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457358 000000f5ba1fd760/0100: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457360 000000f5ba1fd770/0110: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457361 000000f5ba1fd780/0120: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457363 000000f5ba1fd790/0130: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457364 000000f5ba1fd7a0/0140: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457366 000000f5ba1fd7b0/0150: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457367 000000f5ba1fd7c0/0160: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457369 000000f5ba1fd7d0/0170: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457370 000000f5ba1fd7e0/0180: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457371 000000f5ba1fd7f0/0190: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457373 000000f5ba1fd800/01a0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457374 000000f5ba1fd810/01b0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457376 000000f5ba1fd820/01c0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457377 000000f5ba1fd830/01d0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457379 000000f5ba1fd840/01e0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457380 000000f5ba1fd850/01f0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457382 000000f5ba1fd860/0200: 02 00 00 00 00 00 00 00-07 00 00 00 00 00 00 80 ................
+00:00:07.457383 000000f5ba1fd870/0210: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457384 000000f5ba1fd880/0220: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457386 000000f5ba1fd890/0230: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457387 000000f5ba1fd8a0/0240: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457389 000000f5ba1fd8b0/0250: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457390 000000f5ba1fd8c0/0260: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457392 000000f5ba1fd8d0/0270: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457393 000000f5ba1fd8e0/0280: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457395 000000f5ba1fd8f0/0290: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457396 000000f5ba1fd900/02a0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457397 000000f5ba1fd910/02b0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457399 000000f5ba1fd920/02c0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457400 000000f5ba1fd930/02d0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457402 000000f5ba1fd940/02e0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457403 000000f5ba1fd950/02f0: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457405 000000f5ba1fd960/0300: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457406 000000f5ba1fd970/0310: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457407 000000f5ba1fd980/0320: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457409 000000f5ba1fd990/0330: 00 00 00 00 00 00 00 00-00 00 00 00 00 00 00 00 ................
+00:00:07.457426 NEM: Successfully set up partition (device handle 0000000000001365, partition ID 0x0)
+00:00:07.457763 PGM: Host paging mode: AMD64+PGE+NX
+00:00:07.457800 PGM: PGMPool: cMaxPages=1536 (u64MaxPages=1438)
+00:00:07.457810 PGM: pgmR3PoolInit: cMaxPages=0x600 cMaxUsers=0xc00 cMaxPhysExts=0xc00 fCacheEnable=true
+00:00:07.483142 AssertLogRel D:\tinderboxa\win-7.2\src\VBox\Runtime\win\RTErrConvertFromWin32.cpp(467) int __cdecl RTErrConvertFromWin32(unsigned int): <NULL>
+00:00:07.483174 Unhandled error 1455
+00:00:07.483184 AssertLogRel D:\tinderboxa\win-7.2\src\VBox\VMM\VMMR3\PGMR3Phys.cpp(2049) int __cdecl pgmR3PhysRegisterRamWorker(struct VM *,struct VMCPU *,unsigned __int64,unsigned __int64,const char *,const unsigned int,const unsigned __int64): RT_SUCCESS(rc)
+00:00:07.483214 pgmR3PhysInitAndLinkRamRange failed: GCPhysChunk=0000000000200000 cPagesInChunk=0xaf500 (Extended RAM, >2MB): VERR_UNRESOLVED_ERROR
+00:00:07.484395 NEM: Destroying partition 000001fd40ac8d10 with its 2 VCpus...
+00:00:07.611000 VMSetError: D:\tinderboxa\win-7.2\src\VBox\VMM\VMMR3\VMR3.cpp(341) int __cdecl VMR3Create(unsigned int,const struct VMM2USERMETHODS *,unsigned __int64,void (__cdecl *)(struct UVM *,void *,int,const char *,unsigned int,const char *,const char *,char *) noexcept,void *,int (__cdecl *)(struct UVM *,struct VM *,const struct VMMR3VTABLE *,void *) noexcept,void *,struct VM **,struct UVM **); rc=VERR_UNRESOLVED_ERROR
+00:00:07.611016 VMSetError: Unresolved (unknown) host platform error.
+00:00:07.617501 ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={6ac83d89-6ee7-4e33-8ae6-b257b2e81be8} aComponent={ConsoleWrap} aText={Unresolved (unknown) host platform error. (VERR_UNRESOLVED_ERROR)}, preserve=false aResultDetail=-35
+00:00:07.617992 Console: Machine state changed to 'PoweredOff'
+00:00:07.641220 Power up failed (vrc=VERR_UNRESOLVED_ERROR, hrc=E_FAIL (0X80004005))
+00:00:07.679799 GUI: Cannot notify guest about VM window in-focus event
+00:00:07.680465 GUI: Aborting startup due to power up progress issue detected...
+00:00:07.693258 GUI: UICommon: Handling aboutToQuit request..
+00:00:08.718359 GUI: UICommon: aboutToQuit request handled!

@@ -11,6 +11,29 @@ for argument in "$@"; do
     esac
 done
 
+remaining=$#
+while [ "$remaining" -gt 0 ]; do
+    case "$1" in
+        -comp|-Xcompression-level|-b)
+            if [ "$remaining" -lt 2 ]; then
+                echo "Missing value for mksquashfs option: $1" >&2
+                exit 2
+            fi
+            shift 2
+            remaining=$((remaining - 2))
+            ;;
+        -comp=*|-Xcompression-level=*|-b=*)
+            shift
+            remaining=$((remaining - 1))
+            ;;
+        *)
+            set -- "$@" "$1"
+            shift
+            remaining=$((remaining - 1))
+            ;;
+    esac
+done
+
 exec "$REAL_MKSQUASHFS" "$@" \
     -comp zstd \
     -Xcompression-level 19 \

@@ -161,15 +161,30 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         args = args_file.read_text(encoding="utf-8").splitlines()
         self.assertIn("--ignore-system-defaults", args)
+        self.assertIn("--build-with-chroot", args)
+        self.assertEqual(args[args.index("--build-with-chroot") + 1], "false")
         self.assertEqual(args[args.index("--mode") + 1], "debian")
         for option, mirror in (
             ("--mirror-bootstrap", "https://deb.debian.org/debian/"),
             ("--mirror-chroot", "https://deb.debian.org/debian/"),
-            ("--mirror-chroot-security", "https://security.debian.org/"),
             ("--mirror-binary", "https://deb.debian.org/debian/"),
-            ("--mirror-binary-security", "https://security.debian.org/"),
         ):
             self.assertEqual(args[args.index(option) + 1], mirror)
+        self.assertEqual(args[args.index("--security") + 1], "false")
+        self.assertEqual(args[args.index("--firmware-chroot") + 1], "false")
+        self.assertEqual(args[args.index("--firmware-binary") + 1], "false")
+        security_source = (
+            "deb https://security.debian.org/debian-security bookworm-security "
+            "main contrib non-free non-free-firmware"
+        )
+        for stage in ("chroot", "binary"):
+            source_file = REPO / "iso" / "config" / "archives" / f"debian-security.list.{stage}"
+            self.assertEqual(source_file.read_text(encoding="utf-8").strip(), security_source)
+            backports_file = REPO / "iso" / "config" / "archives" / f"debian-backports.list.{stage}"
+            self.assertEqual(
+                backports_file.read_text(encoding="utf-8").strip(),
+                "deb http://deb.debian.org/debian bookworm-backports main",
+            )
 
 
 class MksquashfsWrapperTests(ScriptTestCase):
@@ -197,6 +212,29 @@ class MksquashfsWrapperTests(ScriptTestCase):
 
     def test_enforces_zstd_level_and_block_size(self):
         result = self.run_wrapper(["-noappend", "rootfs.squashfs", "rootfs"])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(
+            self.args_file.read_text(encoding="utf-8").splitlines(),
+            [
+                "-noappend",
+                "rootfs.squashfs",
+                "rootfs",
+                "-comp",
+                "zstd",
+                "-Xcompression-level",
+                "19",
+                "-b",
+                "1M",
+            ],
+        )
+
+    def test_replaces_conflicting_live_build_compression_options(self):
+        result = self.run_wrapper([
+            "-comp", "xz",
+            "-Xcompression-level", "7",
+            "-b", "128K",
+            "-noappend", "rootfs.squashfs", "rootfs",
+        ])
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(
             self.args_file.read_text(encoding="utf-8").splitlines(),
@@ -241,6 +279,16 @@ class IsoBuildScriptTests(ScriptTestCase):
 
     script = REPO / "iso" / "build.sh"
 
+    def test_wrapped_build_uses_wrapper_without_preparing_chroot(self):
+        source = self.script.read_text(encoding="utf-8")
+        wrapped_setup = source.split(
+            'if [ "${NEXU_BUILD_WRAPPED:-0}" = "1" ]; then', 1
+        )[1].split("\nfi", 1)[0]
+
+        self.assertIn('PATH="$PROJECT_ROOT/nexu-builder/bin:$PATH"', wrapped_setup)
+        self.assertNotIn("lb bootstrap", wrapped_setup)
+        self.assertNotIn("lb chroot", wrapped_setup)
+
     def test_requires_root(self):
         self.write_stub("dirname", DIRNAME_STUB)
         self.write_stub("id", "printf '1000\\n'")
@@ -260,7 +308,7 @@ class IsoBuildScriptTests(ScriptTestCase):
         self.write_stub("dirname", DIRNAME_STUB)
         self.write_stub("id", "printf '0\\n'")
         self.write_placeholder_stubs(
-            "lb", "debootstrap", "sha256sum", "find", "install", "chmod",
+            "lb", "grep-aptavail", "debootstrap", "sha256sum", "find", "install", "chmod",
             "git", "node", "npm", "cp", "perl",
         )
         self.write_stub("dpkg", "printf 'arm64\\n'")

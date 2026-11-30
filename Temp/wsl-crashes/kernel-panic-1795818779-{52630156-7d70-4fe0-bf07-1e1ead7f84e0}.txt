@@ -1,0 +1,44 @@
+[   88.550034] /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info
+[  101.240969] systemd-journald[114]: Received SIGTERM from PID 1 (systemd-shutdow).
+[  102.492859] EXT4-fs (sdd): unmounting filesystem af50f750-d025-40ea-a48d-9b33b2dd7863.
+[  143.404219] EXT4-fs (sde): mounted filesystem 79afb16c-b108-4582-be38-8fbdd086a4ee r/w with ordered data mode. Quota mode: none.
+[  146.682819] misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+[  146.723447] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  146.724754] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  146.725867] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  146.729065] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+[  162.595445] WSL (1 - init()): Distribution NexusBuild init process 2 exited
+[  163.182572] EXT4-fs (sde): unmounting filesystem 79afb16c-b108-4582-be38-8fbdd086a4ee.
+[  174.899914] EXT4-fs (sdd): mounted filesystem af50f750-d025-40ea-a48d-9b33b2dd7863 r/w with ordered data mode. Quota mode: none.
+[  185.324076] misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+[  186.127855] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  186.129812] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  186.131440] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  186.191367] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+[  188.218491] systemd-journald[79]: Collecting audit messages is disabled.
+[  188.486471] systemd-journald[79]: Received client request to flush runtime journal.
+[  188.578118] systemd-journald[79]: File /var/log/journal/cd88db015b804954aab07932ff0dd9ab/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[  194.833293] WSL (2 - init-systemd(UbuntuBuild)) ERROR: WaitForBootProcess:3711: /sbin/init failed to start within 10000ms
+[  205.385568] WSL (2 - Interop) ERROR: CreateLoginSession:3017: Timed out waiting for user session for uid=0
+[  227.760322] systemd-journald[79]: Received SIGTERM from PID 1 (systemd-shutdow).
+[  228.062270] WSL (1 - init()): Distribution UbuntuBuild init process 2 exited
+[  228.776787] EXT4-fs (sdd): unmounting filesystem af50f750-d025-40ea-a48d-9b33b2dd7863.
+[  267.614228] EXT4-fs (sdd): mounted filesystem af50f750-d025-40ea-a48d-9b33b2dd7863 r/w with ordered data mode. Quota mode: none.
+[  281.140737] misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+[  281.182538] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  281.191161] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  281.192983] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+[  281.195996] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+[  283.773608] systemd-journald[100]: Collecting audit messages is disabled.
+[  285.522547] WSL (2 - init-systemd(UbuntuBuild)) ERROR: WaitForBootProcess:3711: /sbin/init failed to start within 10000ms
+[  285.929259] systemd-journald[100]: Received client request to flush runtime journal.
+[  286.860381] systemd-journald[100]: /var/log/journal/cd88db015b804954aab07932ff0dd9ab/system.journal: Journal file uses a different sequence number ID, rotating.
+[  286.860486] systemd-journald[100]: Rotating system journal.
+[  296.929545] WSL (2 - Interop) ERROR: CreateLoginSession:3017: Timed out waiting for user session for uid=0
+[  300.089069] TCP: eth0: Driver has suspect GRO implementation, TCP performance may be compromised.
+[  331.704645] mce: [Hardware Error]: CPU 4: Machine Check Exception: 4 Bank 0: b200000080060001
+[  331.793317] mce: [Hardware Error]: TSC 11e3559ba16 
+[  331.793320] mce: [Hardware Error]: PROCESSOR 2:810f81 TIME 1795818763 SOCKET 0 APIC 4 microcode ffffffff
+[  332.037939] mce: [Hardware Error]: Machine check: Processor Context Corrupt
+[  332.038002] Kernel panic - not syncing: Fatal local machine check
+[  332.197580] Kernel Offset: 0x17000000 from 0xffffffff81000000 (relocation range: 0xffffffff80000000-0xffffffffbfffffff)

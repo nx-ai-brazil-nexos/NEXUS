@@ -1,0 +1,9 @@
+﻿11/25/2026 17:30:52 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/25/2026 17:30:52 Hora oficial do Brasil : Information : Acquiring semaphore to try to start the Controller.
+11/25/2026 17:30:52 Hora oficial do Brasil : Information : Beginning to try to start the Controller.
+11/25/2026 17:30:52 Hora oficial do Brasil : Information : Starting hub controller
+11/25/2026 17:30:52 Hora oficial do Brasil : Information : Setting environment variable 'ServiceHubCurrentOsLocale' to 'pt-BR' in the "c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-controller.win32-x64/Microsoft.VisualStudio.Code.ServiceController" process.
+11/25/2026 17:30:52 Hora oficial do Brasil : Information : Setting environment variable 'ServiceHubClientProcessVersion' to '3.40.215.39353' in the "c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-controller.win32-x64/Microsoft.VisualStudio.Code.ServiceController" process.
+11/25/2026 17:30:53 Hora oficial do Brasil : Information : Setting environment variable 'ServiceHubLocationServicePipeName' to 'f5bda4c6b28bff5abf7134fdcfabf4b51b9bdcaeafe1e2e0e0386d711eda4f7e' in the "c:\Users\Salles\.vscode\extensions\ms-dotnettools.csdevkit-3.40.215-win32-x64\components\vs-green-server\platforms\win32-x64\node_modules\@microsoft\visualstudio-controller.win32-x64/Microsoft.VisualStudio.Code.ServiceController" process.
+11/25/2026 17:30:53 Hora oficial do Brasil : Information : Attempting to connect to location service pipe at 'f5bda4c6b28bff5abf7134fdcfabf4b51b9bdcaeafe1e2e0e0386d711eda4f7e'.
+11/25/2026 17:30:54 Hora oficial do Brasil : Information : Hub controller started. PID 21028

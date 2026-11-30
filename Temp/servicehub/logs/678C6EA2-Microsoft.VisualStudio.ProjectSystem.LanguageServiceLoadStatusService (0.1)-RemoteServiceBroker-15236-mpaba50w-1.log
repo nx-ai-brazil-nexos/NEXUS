@@ -1,0 +1,14 @@
+﻿11/27/2026 14:32:51 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/27/2026 14:32:51 Hora oficial do Brasil: Information : 3 :Listening started.
+11/27/2026 14:32:51 Hora oficial do Brasil: Information : 7 :{"id":2,"method":"handshake"}
+11/27/2026 14:32:51 Hora oficial do Brasil: Information : 6 :Received request "2" for method "handshake".
+11/27/2026 14:32:51 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.HandshakeAsync(ServiceBrokerClientMetadata, CancellationToken)
+11/27/2026 14:32:51 Hora oficial do Brasil : Start : handshake
+11/27/2026 14:32:51 Hora oficial do Brasil : Stop : handshake
+11/27/2026 14:32:51 Hora oficial do Brasil: Information : 8 :{"id":2}
+11/27/2026 14:32:53 Hora oficial do Brasil: Information : 7 :{"id":3,"method":"requestServiceChannel"}
+11/27/2026 14:32:53 Hora oficial do Brasil: Information : 6 :Received request "3" for method "requestServiceChannel".
+11/27/2026 14:32:53 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/27/2026 14:32:53 Hora oficial do Brasil : Start : requestServiceChannel
+11/27/2026 14:32:54 Hora oficial do Brasil : Stop : requestServiceChannel
+11/27/2026 14:32:54 Hora oficial do Brasil: Information : 8 :{"id":3}

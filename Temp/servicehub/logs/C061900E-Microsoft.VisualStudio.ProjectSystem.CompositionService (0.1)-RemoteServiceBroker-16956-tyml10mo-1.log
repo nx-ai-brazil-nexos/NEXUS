@@ -1,0 +1,96 @@
+﻿11/25/2026 16:27:57 Hora oficial do Brasil : Information : Local timezone is (UTC-03:00) Brasília
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 3 :Listening started.
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 7 :{"id":2,"method":"handshake"}
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 6 :Received request "2" for method "handshake".
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.HandshakeAsync(ServiceBrokerClientMetadata, CancellationToken)
+11/25/2026 16:27:57 Hora oficial do Brasil : Start : handshake
+11/25/2026 16:27:57 Hora oficial do Brasil : Stop : handshake
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 8 :{"id":2}
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 7 :{"id":3,"method":"requestServiceChannel"}
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 6 :Received request "3" for method "requestServiceChannel".
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:27:57 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 7 :{"id":4,"method":"requestServiceChannel"}
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 6 :Received request "4" for method "requestServiceChannel".
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:27:57 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:27:57 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 8 :{"id":3}
+11/25/2026 16:27:57 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:27:57 Hora oficial do Brasil: Information : 8 :{"id":4}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 7 :{"id":5,"method":"requestServiceChannel"}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 6 :Received request "5" for method "requestServiceChannel".
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:00 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 8 :{"id":5}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 7 :{"id":6,"method":"requestServiceChannel"}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 6 :Received request "6" for method "requestServiceChannel".
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:00 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 7 :{"id":7,"method":"requestServiceChannel"}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 6 :Received request "7" for method "requestServiceChannel".
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:00 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 8 :{"id":6}
+11/25/2026 16:28:00 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 8 :{"id":7}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 7 :{"id":8,"method":"requestServiceChannel"}
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 6 :Received request "8" for method "requestServiceChannel".
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:00 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:00 Hora oficial do Brasil: Information : 8 :{"id":8}
+11/25/2026 16:28:01 Hora oficial do Brasil: Information : 7 :{"id":9,"method":"requestServiceChannel"}
+11/25/2026 16:28:01 Hora oficial do Brasil: Information : 6 :Received request "9" for method "requestServiceChannel".
+11/25/2026 16:28:01 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:01 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:01 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:01 Hora oficial do Brasil: Information : 8 :{"id":9}
+11/25/2026 16:28:02 Hora oficial do Brasil: Information : 7 :{"id":10,"method":"requestServiceChannel"}
+11/25/2026 16:28:02 Hora oficial do Brasil: Information : 6 :Received request "10" for method "requestServiceChannel".
+11/25/2026 16:28:02 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:02 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:02 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:02 Hora oficial do Brasil: Information : 8 :{"id":10}
+11/25/2026 16:28:03 Hora oficial do Brasil: Information : 7 :{"id":11,"method":"requestServiceChannel"}
+11/25/2026 16:28:03 Hora oficial do Brasil: Information : 6 :Received request "11" for method "requestServiceChannel".
+11/25/2026 16:28:03 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:03 Hora oficial do Brasil : Transfer : Transfer, relatedActivityId=2d4a4117-66ae-474c-8cbe-94715efbeee2
+11/25/2026 16:28:03 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:03 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:03 Hora oficial do Brasil : Transfer : Transfer, relatedActivityId=3d5fefb6-4b0d-4a79-8fa4-00383a7517e5
+11/25/2026 16:28:03 Hora oficial do Brasil: Information : 8 :{"id":11}
+11/25/2026 16:28:05 Hora oficial do Brasil: Information : 7 :{"id":12,"method":"requestServiceChannel"}
+11/25/2026 16:28:05 Hora oficial do Brasil: Information : 6 :Received request "12" for method "requestServiceChannel".
+11/25/2026 16:28:05 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:05 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:05 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:05 Hora oficial do Brasil: Information : 8 :{"id":12}
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 7 :{"id":13,"method":"requestServiceChannel"}
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 6 :Received request "13" for method "requestServiceChannel".
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:07 Hora oficial do Brasil : Transfer : Transfer, relatedActivityId=c0faf84d-7da9-4064-ade5-a667087bd417
+11/25/2026 16:28:07 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:07 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:07 Hora oficial do Brasil : Transfer : Transfer, relatedActivityId=47388a37-9620-4e6a-8248-234772a7280f
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 8 :{"id":13}
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 7 :{"id":14,"method":"requestServiceChannel"}
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 6 :Received request "14" for method "requestServiceChannel".
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:07 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:07 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:07 Hora oficial do Brasil: Information : 8 :{"id":14}
+11/25/2026 16:28:12 Hora oficial do Brasil: Information : 7 :{"id":15,"method":"requestServiceChannel"}
+11/25/2026 16:28:12 Hora oficial do Brasil: Information : 6 :Received request "15" for method "requestServiceChannel".
+11/25/2026 16:28:12 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:12 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:12 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:12 Hora oficial do Brasil: Information : 8 :{"id":15}
+11/25/2026 16:28:13 Hora oficial do Brasil: Information : 7 :{"id":16,"method":"requestServiceChannel"}
+11/25/2026 16:28:13 Hora oficial do Brasil: Information : 6 :Received request "16" for method "requestServiceChannel".
+11/25/2026 16:28:13 Hora oficial do Brasil: Information : 9 :Invoking Microsoft.ServiceHub.Framework.IRemoteServiceBroker.RequestServiceChannelAsync(ServiceMoniker, ServiceActivationOptions, CancellationToken)
+11/25/2026 16:28:13 Hora oficial do Brasil : Start : requestServiceChannel
+11/25/2026 16:28:13 Hora oficial do Brasil : Stop : requestServiceChannel
+11/25/2026 16:28:13 Hora oficial do Brasil: Information : 8 :{"id":16}

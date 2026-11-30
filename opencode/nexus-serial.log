@@ -1,0 +1,17 @@
+[00:56:41] Waiting for serial port...
+[00:56:41] Connected to serial console
+[01:02:43] Matched: None
+[01:02:43] --- TAIL ---
+[01:02:43] 
+[01:02:43] --- END TAIL ---
+[01:02:43] >>> 
+[01:02:45] >>> 
+[01:02:47] >>> 
+[01:02:49] >>> 
+[01:02:51] >>> 
+[01:03:53] Matched2: None
+[01:03:53] 
+[01:03:53] === Running installer ===
+[01:03:53] >>> sudo bash /run/live/medium/nexus-bootstrap/nexus-autoinstall.sh /dev/sda
+[01:04:26] installer start: None
+[01:04:26] 

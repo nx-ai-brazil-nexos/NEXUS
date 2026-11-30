@@ -1,0 +1,18 @@
+Nov 28 14:42:58.566 INFO Removing files from base directory of "D:\\Microsoft VS Code\\Code.exe", preserving commit folder: 661626d0e7, main_exe: Some("Code.exe"), proxy_exe: None
+Nov 28 14:42:58.647 INFO remove_files: "D:\\Microsoft VS Code\\Code.exe", commit: 661626d0e7, main_exe: Some("Code.exe"), proxy_exe: None
+Nov 28 14:42:58.647 INFO Reading top-level directory: "D:\\Microsoft VS Code"
+Nov 28 14:42:58.647 INFO Skipping commit folder: "D:\\Microsoft VS Code\\661626d0e7"
+Nov 28 14:42:58.648 INFO Processing bin directory: "D:\\Microsoft VS Code\\bin"
+Nov 28 14:42:58.656 INFO Skipping non-old file in bin: "D:\\Microsoft VS Code\\bin\\code"
+Nov 28 14:42:58.656 INFO Skipping non-old file in bin: "D:\\Microsoft VS Code\\bin\\code-tunnel.exe"
+Nov 28 14:42:58.695 INFO Skipping non-old file in bin: "D:\\Microsoft VS Code\\bin\\code.cmd"
+Nov 28 14:42:58.695 INFO Skipping code_path executable: "D:\\Microsoft VS Code\\Code.exe"
+Nov 28 14:42:58.695 INFO Skipping VisualElementsManifest.xml: "D:\\Microsoft VS Code\\Code.VisualElementsManifest.xml"
+Nov 28 14:42:58.695 INFO Skipping unins file: "D:\\Microsoft VS Code\\unins000.dat"
+Nov 28 14:42:58.695 INFO Skipping unins file: "D:\\Microsoft VS Code\\unins000.exe"
+Nov 28 14:42:58.695 INFO Skipping unins file: "D:\\Microsoft VS Code\\unins000.msg"
+Nov 28 14:42:58.695 INFO Collected all directories and file handles for removal
+Nov 28 14:42:58.695 INFO All file handles marked for deletion
+Nov 28 14:42:58.695 INFO All files deleted
+Nov 28 14:42:58.695 INFO File removal operation completed
+Nov 28 14:42:58.695 INFO Successfully completed file removal operation

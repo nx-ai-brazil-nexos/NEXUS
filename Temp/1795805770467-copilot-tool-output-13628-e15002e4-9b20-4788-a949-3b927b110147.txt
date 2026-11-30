@@ -1,0 +1,288 @@
+1: 2026-11-27T07:36:58.7443415Z     self._check_timeout(endtime, orig_timeout, stdout, stderr)
+2: 2026-11-27T07:36:58.7444133Z   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+3: 2026-11-27T07:36:58.7444746Z     raise TimeoutExpired(
+4: 2026-11-27T07:36:58.7445448Z subprocess.TimeoutExpired: Command '['/usr/bin/bash', 'install-openjarvis.sh']' timed out after 60 seconds
+5: 2026-11-27T07:36:58.7446118Z 
+6: 2026-11-27T07:36:58.7446468Z ======================================================================
+7: 2026-11-27T07:36:58.7447617Z ERROR: test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) (answer='YES')
+---
+2: 2026-11-27T07:36:58.7444133Z   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+3: 2026-11-27T07:36:58.7444746Z     raise TimeoutExpired(
+4: 2026-11-27T07:36:58.7445448Z subprocess.TimeoutExpired: Command '['/usr/bin/bash', 'install-openjarvis.sh']' timed out after 60 seconds
+5: 2026-11-27T07:36:58.7446118Z 
+6: 2026-11-27T07:36:58.7446468Z ======================================================================
+7: 2026-11-27T07:36:58.7447617Z ERROR: test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) (answer='YES')
+8: 2026-11-27T07:36:58.7448801Z ----------------------------------------------------------------------
+---
+5: 2026-11-27T07:36:58.7446118Z 
+6: 2026-11-27T07:36:58.7446468Z ======================================================================
+7: 2026-11-27T07:36:58.7447617Z ERROR: test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) (answer='YES')
+8: 2026-11-27T07:36:58.7448801Z ----------------------------------------------------------------------
+9: 2026-11-27T07:36:58.7449437Z Traceback (most recent call last):
+10: 2026-11-27T07:36:58.7450436Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 119, in test_accepts_yes_and_uppercase_variants
+11: 2026-11-27T07:36:58.7451463Z     result = self.run_script(answer)
+---
+23: 2026-11-27T07:36:58.7459900Z     self._check_timeout(endtime, orig_timeout, stdout, stderr)
+24: 2026-11-27T07:36:58.7461112Z   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+25: 2026-11-27T07:36:58.7461962Z     raise TimeoutExpired(
+26: 2026-11-27T07:36:58.7463060Z subprocess.TimeoutExpired: Command '['/usr/bin/bash', 'install-openjarvis.sh']' timed out after 60 seconds
+27: 2026-11-27T07:36:58.7464083Z 
+28: 2026-11-27T07:36:58.7464423Z ======================================================================
+29: 2026-11-27T07:36:58.7465775Z FAIL: test_require_amd64_fails_for_other_architectures (test_build_common_sh.BuildCommonLibTests.test_require_amd64_fails_for_other_architectures)
+---
+24: 2026-11-27T07:36:58.7461112Z   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+25: 2026-11-27T07:36:58.7461962Z     raise TimeoutExpired(
+26: 2026-11-27T07:36:58.7463060Z subprocess.TimeoutExpired: Command '['/usr/bin/bash', 'install-openjarvis.sh']' timed out after 60 seconds
+27: 2026-11-27T07:36:58.7464083Z 
+28: 2026-11-27T07:36:58.7464423Z ======================================================================
+29: 2026-11-27T07:36:58.7465775Z FAIL: test_require_amd64_fails_for_other_architectures (test_build_common_sh.BuildCommonLibTests.test_require_amd64_fails_for_other_architectures)
+30: 2026-11-27T07:36:58.7467208Z ----------------------------------------------------------------------
+---
+27: 2026-11-27T07:36:58.7464083Z 
+28: 2026-11-27T07:36:58.7464423Z ======================================================================
+29: 2026-11-27T07:36:58.7465775Z FAIL: test_require_amd64_fails_for_other_architectures (test_build_common_sh.BuildCommonLibTests.test_require_amd64_fails_for_other_architectures)
+30: 2026-11-27T07:36:58.7467208Z ----------------------------------------------------------------------
+31: 2026-11-27T07:36:58.7467982Z Traceback (most recent call last):
+32: 2026-11-27T07:36:58.7469087Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_common_sh.py", line 120, in test_require_amd64_fails_for_other_architectures
+33: 2026-11-27T07:36:58.7470107Z     self.assertEqual(result.stdout.strip(), "rc=1")
+---
+32: 2026-11-27T07:36:58.7469087Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_common_sh.py", line 120, in test_require_amd64_fails_for_other_architectures
+33: 2026-11-27T07:36:58.7470107Z     self.assertEqual(result.stdout.strip(), "rc=1")
+34: 2026-11-27T07:36:58.7470677Z AssertionError: '' != 'rc=1'
+35: 2026-11-27T07:36:58.7471158Z + rc=1
+36: 2026-11-27T07:36:58.7471441Z 
+37: 2026-11-27T07:36:58.7471553Z 
+38: 2026-11-27T07:36:58.7471841Z ======================================================================
+---
+37: 2026-11-27T07:36:58.7471553Z 
+38: 2026-11-27T07:36:58.7471841Z ======================================================================
+39: 2026-11-27T07:36:58.7472994Z FAIL: test_require_root_passes_for_root (test_build_common_sh.BuildCommonLibTests.test_require_root_passes_for_root)
+40: 2026-11-27T07:36:58.7473960Z ----------------------------------------------------------------------
+41: 2026-11-27T07:36:58.7474555Z Traceback (most recent call last):
+42: 2026-11-27T07:36:58.7475432Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_common_sh.py", line 99, in test_require_root_passes_for_root
+43: 2026-11-27T07:36:58.7476400Z     self.assertEqual(result.returncode, 0, result.stderr)
+---
+42: 2026-11-27T07:36:58.7475432Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_common_sh.py", line 99, in test_require_root_passes_for_root
+43: 2026-11-27T07:36:58.7476400Z     self.assertEqual(result.returncode, 0, result.stderr)
+44: 2026-11-27T07:36:58.7476940Z AssertionError: 1 != 0 : no root message
+45: 2026-11-27T07:36:58.7477315Z 
+46: 2026-11-27T07:36:58.7477438Z 
+47: 2026-11-27T07:36:58.7477729Z ======================================================================
+48: 2026-11-27T07:36:58.7478702Z FAIL: test_rejects_unknown_arguments (test_build_scripts_sh.BuildIsoScriptTests.test_rejects_unknown_arguments)
+---
+46: 2026-11-27T07:36:58.7477438Z 
+47: 2026-11-27T07:36:58.7477729Z ======================================================================
+48: 2026-11-27T07:36:58.7478702Z FAIL: test_rejects_unknown_arguments (test_build_scripts_sh.BuildIsoScriptTests.test_rejects_unknown_arguments)
+49: 2026-11-27T07:36:58.7479785Z ----------------------------------------------------------------------
+50: 2026-11-27T07:36:58.7480535Z Traceback (most recent call last):
+51: 2026-11-27T07:36:58.7481436Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 141, in test_rejects_unknown_arguments
+52: 2026-11-27T07:36:58.7482388Z     self.assertEqual(result.returncode, 2)
+---
+51: 2026-11-27T07:36:58.7481436Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 141, in test_rejects_unknown_arguments
+52: 2026-11-27T07:36:58.7482388Z     self.assertEqual(result.returncode, 2)
+53: 2026-11-27T07:36:58.7483072Z AssertionError: 1 != 2
+54: 2026-11-27T07:36:58.7483389Z 
+55: 2026-11-27T07:36:58.7483672Z ======================================================================
+56: 2026-11-27T07:36:58.7484700Z FAIL: test_reports_the_first_missing_build_command (test_build_scripts_sh.BuildIsoScriptTests.test_reports_the_first_missing_build_command)
+57: 2026-11-27T07:36:58.7485763Z ----------------------------------------------------------------------
+---
+54: 2026-11-27T07:36:58.7483389Z 
+55: 2026-11-27T07:36:58.7483672Z ======================================================================
+56: 2026-11-27T07:36:58.7484700Z FAIL: test_reports_the_first_missing_build_command (test_build_scripts_sh.BuildIsoScriptTests.test_reports_the_first_missing_build_command)
+57: 2026-11-27T07:36:58.7485763Z ----------------------------------------------------------------------
+58: 2026-11-27T07:36:58.7486368Z Traceback (most recent call last):
+59: 2026-11-27T07:36:58.7487359Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 148, in test_reports_the_first_missing_build_command
+60: 2026-11-27T07:36:58.7488475Z     self.assertIn("Missing required command: lb", result.stderr)
+---
+59: 2026-11-27T07:36:58.7487359Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 148, in test_reports_the_first_missing_build_command
+60: 2026-11-27T07:36:58.7488475Z     self.assertIn("Missing required command: lb", result.stderr)
+61: 2026-11-27T07:36:58.7490241Z AssertionError: 'Missing required command: lb' not found in 'build-iso.sh: 4: dirname: Permission denied\nbuild-iso.sh: 8: id: Permission denied\nbuild-iso.sh: 8: [: Illegal number: \nbuild-iso.sh: 17: dpkg: Permission denied\nBuild the x86_64 ISO on a native amd64 Debian host.\n'
+62: 2026-11-27T07:36:58.7496308Z 
+63: 2026-11-27T07:36:58.7496496Z ======================================================================
+64: 2026-11-27T07:36:58.7497162Z FAIL: test_requires_root (test_build_scripts_sh.BuildIsoScriptTests.test_requires_root)
+65: 2026-11-27T07:36:58.7497869Z ----------------------------------------------------------------------
+---
+62: 2026-11-27T07:36:58.7496308Z 
+63: 2026-11-27T07:36:58.7496496Z ======================================================================
+64: 2026-11-27T07:36:58.7497162Z FAIL: test_requires_root (test_build_scripts_sh.BuildIsoScriptTests.test_requires_root)
+65: 2026-11-27T07:36:58.7497869Z ----------------------------------------------------------------------
+66: 2026-11-27T07:36:58.7498385Z Traceback (most recent call last):
+67: 2026-11-27T07:36:58.7499356Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 130, in test_requires_root
+68: 2026-11-27T07:36:58.7500431Z     self.assertIn("ISO build requires root: sudo sh ./nexu-builder/build-iso.sh", result.stderr)
+---
+67: 2026-11-27T07:36:58.7499356Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 130, in test_requires_root
+68: 2026-11-27T07:36:58.7500431Z     self.assertIn("ISO build requires root: sudo sh ./nexu-builder/build-iso.sh", result.stderr)
+69: 2026-11-27T07:36:58.7502968Z AssertionError: 'ISO build requires root: sudo sh ./nexu-builder/build-iso.sh' not found in 'build-iso.sh: 4: dirname: Permission denied\nbuild-iso.sh: 8: id: Permission denied\nbuild-iso.sh: 8: [: Illegal number: \nbuild-iso.sh: 17: dpkg: not found\nBuild the x86_64 ISO on a native amd64 Debian host.\n'
+70: 2026-11-27T07:36:58.7504551Z 
+71: 2026-11-27T07:36:58.7504712Z ======================================================================
+72: 2026-11-27T07:36:58.7505609Z FAIL: test_missing_qemu_and_timeout_are_reported (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_qemu_and_timeout_are_reported)
+73: 2026-11-27T07:36:58.7506526Z ----------------------------------------------------------------------
+---
+70: 2026-11-27T07:36:58.7504551Z 
+71: 2026-11-27T07:36:58.7504712Z ======================================================================
+72: 2026-11-27T07:36:58.7505609Z FAIL: test_missing_qemu_and_timeout_are_reported (test_build_scripts_sh.IsoBootHeadlessTests.test_missing_qemu_and_timeout_are_reported)
+73: 2026-11-27T07:36:58.7506526Z ----------------------------------------------------------------------
+74: 2026-11-27T07:36:58.7507014Z Traceback (most recent call last):
+75: 2026-11-27T07:36:58.7507986Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 254, in test_missing_qemu_and_timeout_are_reported
+76: 2026-11-27T07:36:58.7509025Z     self.assertEqual(result.returncode, 1)
+---
+75: 2026-11-27T07:36:58.7507986Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 254, in test_missing_qemu_and_timeout_are_reported
+76: 2026-11-27T07:36:58.7509025Z     self.assertEqual(result.returncode, 1)
+77: 2026-11-27T07:36:58.7509505Z AssertionError: 127 != 1
+78: 2026-11-27T07:36:58.7509750Z 
+79: 2026-11-27T07:36:58.7509919Z ======================================================================
+80: 2026-11-27T07:36:58.7510674Z FAIL: test_requires_amd64_host (test_build_scripts_sh.IsoBuildScriptTests.test_requires_amd64_host)
+81: 2026-11-27T07:36:58.7511398Z ----------------------------------------------------------------------
+---
+78: 2026-11-27T07:36:58.7509750Z 
+79: 2026-11-27T07:36:58.7509919Z ======================================================================
+80: 2026-11-27T07:36:58.7510674Z FAIL: test_requires_amd64_host (test_build_scripts_sh.IsoBuildScriptTests.test_requires_amd64_host)
+81: 2026-11-27T07:36:58.7511398Z ----------------------------------------------------------------------
+82: 2026-11-27T07:36:58.7511863Z Traceback (most recent call last):
+83: 2026-11-27T07:36:58.7524874Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 181, in test_requires_amd64_host
+84: 2026-11-27T07:36:58.7526033Z     self.assertIn("Build this x86_64 ISO on an amd64 Debian host", result.stderr)
+---
+83: 2026-11-27T07:36:58.7524874Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 181, in test_requires_amd64_host
+84: 2026-11-27T07:36:58.7526033Z     self.assertIn("Build this x86_64 ISO on an amd64 Debian host", result.stderr)
+85: 2026-11-27T07:36:58.7527658Z AssertionError: 'Build this x86_64 ISO on an amd64 Debian host' not found in 'build.sh: 5: dirname: Permission denied\nbuild.sh: 8: id: Permission denied\nbuild.sh: 8: [: Illegal number: \nMissing required command: lb\nSee README.md for Debian live-build dependencies.\n'
+86: 2026-11-27T07:36:58.7528932Z 
+87: 2026-11-27T07:36:58.7529113Z ======================================================================
+88: 2026-11-27T07:36:58.7529753Z FAIL: test_requires_root (test_build_scripts_sh.IsoBuildScriptTests.test_requires_root)
+89: 2026-11-27T07:36:58.7530464Z ----------------------------------------------------------------------
+---
+86: 2026-11-27T07:36:58.7528932Z 
+87: 2026-11-27T07:36:58.7529113Z ======================================================================
+88: 2026-11-27T07:36:58.7529753Z FAIL: test_requires_root (test_build_scripts_sh.IsoBuildScriptTests.test_requires_root)
+89: 2026-11-27T07:36:58.7530464Z ----------------------------------------------------------------------
+90: 2026-11-27T07:36:58.7530965Z Traceback (most recent call last):
+91: 2026-11-27T07:36:58.7531711Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 161, in test_requires_root
+92: 2026-11-27T07:36:58.7532893Z     self.assertIn("This build needs root privileges: sudo sh ./build.sh", result.stderr)
+---
+91: 2026-11-27T07:36:58.7531711Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_build_scripts_sh.py", line 161, in test_requires_root
+92: 2026-11-27T07:36:58.7532893Z     self.assertIn("This build needs root privileges: sudo sh ./build.sh", result.stderr)
+93: 2026-11-27T07:36:58.7534567Z AssertionError: 'This build needs root privileges: sudo sh ./build.sh' not found in 'build.sh: 5: dirname: Permission denied\nbuild.sh: 8: id: Permission denied\nbuild.sh: 8: [: Illegal number: \nMissing required command: lb\nSee README.md for Debian live-build dependencies.\n'
+94: 2026-11-27T07:36:58.7536270Z 
+95: 2026-11-27T07:36:58.7536481Z ======================================================================
+96: 2026-11-27T07:36:58.7537428Z FAIL: test_excludes_intrusion_packages (test_defensive_iso_profile.DefensiveIsoProfileTests.test_excludes_intrusion_packages)
+97: 2026-11-27T07:36:58.7538363Z ----------------------------------------------------------------------
+---
+94: 2026-11-27T07:36:58.7536270Z 
+95: 2026-11-27T07:36:58.7536481Z ======================================================================
+96: 2026-11-27T07:36:58.7537428Z FAIL: test_excludes_intrusion_packages (test_defensive_iso_profile.DefensiveIsoProfileTests.test_excludes_intrusion_packages)
+97: 2026-11-27T07:36:58.7538363Z ----------------------------------------------------------------------
+98: 2026-11-27T07:36:58.7538944Z Traceback (most recent call last):
+99: 2026-11-27T07:36:58.7539766Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 22, in test_excludes_intrusion_packages
+100: 2026-11-27T07:36:58.7540727Z     self.assertTrue(excluded.isdisjoint(packages), excluded & packages)
+---
+97: 2026-11-27T07:36:58.7538363Z ----------------------------------------------------------------------
+98: 2026-11-27T07:36:58.7538944Z Traceback (most recent call last):
+99: 2026-11-27T07:36:58.7539766Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 22, in test_excludes_intrusion_packages
+100: 2026-11-27T07:36:58.7540727Z     self.assertTrue(excluded.isdisjoint(packages), excluded & packages)
+101: 2026-11-27T07:36:58.7541272Z AssertionError: False is not true : {'nmap'}
+102: 2026-11-27T07:36:58.7541566Z 
+103: 2026-11-27T07:36:58.7542017Z ======================================================================
+---
+99: 2026-11-27T07:36:58.7539766Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 22, in test_excludes_intrusion_packages
+100: 2026-11-27T07:36:58.7540727Z     self.assertTrue(excluded.isdisjoint(packages), excluded & packages)
+101: 2026-11-27T07:36:58.7541272Z AssertionError: False is not true : {'nmap'}
+102: 2026-11-27T07:36:58.7541566Z 
+103: 2026-11-27T07:36:58.7542017Z ======================================================================
+104: 2026-11-27T07:36:58.7548662Z FAIL: test_includes_defensive_tools (test_defensive_iso_profile.DefensiveIsoProfileTests.test_includes_defensive_tools)
+105: 2026-11-27T07:36:58.7549909Z ----------------------------------------------------------------------
+---
+102: 2026-11-27T07:36:58.7541566Z 
+103: 2026-11-27T07:36:58.7542017Z ======================================================================
+104: 2026-11-27T07:36:58.7548662Z FAIL: test_includes_defensive_tools (test_defensive_iso_profile.DefensiveIsoProfileTests.test_includes_defensive_tools)
+105: 2026-11-27T07:36:58.7549909Z ----------------------------------------------------------------------
+106: 2026-11-27T07:36:58.7550434Z Traceback (most recent call last):
+107: 2026-11-27T07:36:58.7551268Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 27, in test_includes_defensive_tools
+108: 2026-11-27T07:36:58.7552255Z     self.assertTrue(included.issubset(packages), included - packages)
+---
+105: 2026-11-27T07:36:58.7549909Z ----------------------------------------------------------------------
+106: 2026-11-27T07:36:58.7550434Z Traceback (most recent call last):
+107: 2026-11-27T07:36:58.7551268Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 27, in test_includes_defensive_tools
+108: 2026-11-27T07:36:58.7552255Z     self.assertTrue(included.issubset(packages), included - packages)
+109: 2026-11-27T07:36:58.7553184Z AssertionError: False is not true : {'apparmor', 'yara', 'clamav', 'suricata'}
+110: 2026-11-27T07:36:58.7553634Z 
+111: 2026-11-27T07:36:58.7553808Z ======================================================================
+---
+107: 2026-11-27T07:36:58.7551268Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_defensive_iso_profile.py", line 27, in test_includes_defensive_tools
+108: 2026-11-27T07:36:58.7552255Z     self.assertTrue(included.issubset(packages), included - packages)
+109: 2026-11-27T07:36:58.7553184Z AssertionError: False is not true : {'apparmor', 'yara', 'clamav', 'suricata'}
+110: 2026-11-27T07:36:58.7553634Z 
+111: 2026-11-27T07:36:58.7553808Z ======================================================================
+112: 2026-11-27T07:36:58.7554811Z FAIL: test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) (answer='Y')
+113: 2026-11-27T07:36:58.7555827Z ----------------------------------------------------------------------
+---
+110: 2026-11-27T07:36:58.7553634Z 
+111: 2026-11-27T07:36:58.7553808Z ======================================================================
+112: 2026-11-27T07:36:58.7554811Z FAIL: test_accepts_yes_and_uppercase_variants (test_install_openjarvis.InstallOpenJarvisTests.test_accepts_yes_and_uppercase_variants) (answer='Y')
+113: 2026-11-27T07:36:58.7555827Z ----------------------------------------------------------------------
+114: 2026-11-27T07:36:58.7556313Z Traceback (most recent call last):
+115: 2026-11-27T07:36:58.7557161Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 120, in test_accepts_yes_and_uppercase_variants
+116: 2026-11-27T07:36:58.7558127Z     self.assertEqual(result.returncode, 0, result.stderr)
+---
+115: 2026-11-27T07:36:58.7557161Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 120, in test_accepts_yes_and_uppercase_variants
+116: 2026-11-27T07:36:58.7558127Z     self.assertEqual(result.returncode, 0, result.stderr)
+117: 2026-11-27T07:36:58.7558856Z AssertionError: 126 != 0 : Analytics are off (no interactive terminal). Use --analytics to opt in.
+118: 2026-11-27T07:36:58.7559699Z install-openjarvis.sh: line 28: /tmp/tmp_ttrq0z_/stub/jarvis: Permission denied
+119: 2026-11-27T07:36:58.7560169Z 
+120: 2026-11-27T07:36:58.7560176Z 
+121: 2026-11-27T07:36:58.7560340Z ======================================================================
+---
+120: 2026-11-27T07:36:58.7560176Z 
+121: 2026-11-27T07:36:58.7560340Z ======================================================================
+122: 2026-11-27T07:36:58.7561456Z FAIL: test_confirm_downloads_and_initialises_the_preset (test_install_openjarvis.InstallOpenJarvisTests.test_confirm_downloads_and_initialises_the_preset)
+123: 2026-11-27T07:36:58.7562983Z ----------------------------------------------------------------------
+124: 2026-11-27T07:36:58.7563591Z Traceback (most recent call last):
+125: 2026-11-27T07:36:58.7564523Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 111, in test_confirm_downloads_and_initialises_the_preset
+126: 2026-11-27T07:36:58.7565764Z     self.assertEqual(result.returncode, 0, result.stderr)
+---
+125: 2026-11-27T07:36:58.7564523Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 111, in test_confirm_downloads_and_initialises_the_preset
+126: 2026-11-27T07:36:58.7565764Z     self.assertEqual(result.returncode, 0, result.stderr)
+127: 2026-11-27T07:36:58.7566484Z AssertionError: 126 != 0 : Analytics are off (no interactive terminal). Use --analytics to opt in.
+128: 2026-11-27T07:36:58.7567202Z downloading uv 0.13.10 x86_64-unknown-linux-gnu
+129: 2026-11-27T07:36:58.7567730Z Cloning into '/tmp/tmpqa0fpj1t/home/.openjarvis/src'...
+130: 2026-11-27T07:36:58.7568306Z Updating files:   0% (1/2237)
+131: 2026-11-27T07:36:58.7568699Z Updating files:   1% (23/2237)
+---
+320: 2026-11-27T07:36:58.7627000Z  + yarl==1.25.1
+321: 2026-11-27T07:36:58.7631004Z pulling manifest 
+322: 2026-11-27T07:36:58.7631542Z Error: pull model manifest: open /tmp/tmp_ttrq0z_/home/.ollama/id_ed25519: no such file or directory
+323: 2026-11-27T07:36:58.7632304Z install-openjarvis.sh: line 28: /tmp/tmpqa0fpj1t/stub/jarvis: Permission denied
+324: 2026-11-27T07:36:58.7632880Z 
+325: 2026-11-27T07:36:58.7632885Z 
+326: 2026-11-27T07:36:58.7633007Z ======================================================================
+---
+325: 2026-11-27T07:36:58.7632885Z 
+326: 2026-11-27T07:36:58.7633007Z ======================================================================
+327: 2026-11-27T07:36:58.7633656Z FAIL: test_fails_when_the_jarvis_command_is_unavailable (test_install_openjarvis.InstallOpenJarvisTests.test_fails_when_the_jarvis_command_is_unavailable)
+328: 2026-11-27T07:36:58.7634318Z ----------------------------------------------------------------------
+329: 2026-11-27T07:36:58.7634647Z Traceback (most recent call last):
+330: 2026-11-27T07:36:58.7635203Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 127, in test_fails_when_the_jarvis_command_is_unavailable
+331: 2026-11-27T07:36:58.7635828Z     self.assertIn("jarvis command is unavailable", result.stderr)
+---
+330: 2026-11-27T07:36:58.7635203Z   File "/home/runner/work/NEXUS/NEXUS/nexu-builder/tests/test_install_openjarvis.py", line 127, in test_fails_when_the_jarvis_command_is_unavailable
+331: 2026-11-27T07:36:58.7635828Z     self.assertIn("jarvis command is unavailable", result.stderr)
+332: 2026-11-27T07:36:58.7650458Z AssertionError: 'jarvis command is unavailable' not found in "Analytics are off (no interactive terminal). Use --analytics to opt in.\ndownloading uv 0.13.10 x86_64-unknown-linux-gnu\nCloning into '/tmp/tmpu0dt_2tf/home/.openjarvis/src'...\nUpdating files:   0% (1/2237)\rUpdating files:   1% (23/2237)\rUpdating files:   2% (45/2237)\rUpdating files:   3% (68/2237)\rUpdating files:   4% (90/2237)\rUpdating files:   5% (112/2237)\rUpdating files:   6% (135/2237)\rUpdating files:   7% (157/2237)\rUpdating files:   8% (179/2237)\rUpdating files:   9% (202/2237)\rUpdating files:  10% (224/2237)\rUpdating files:  11% (247/2237)\rUpdating files:  12% (269/2237)\rUpdating files:  13% (291/2237)\rUpdating files:  14% (314/2237)\rUpdating files:  15% (336/2237)\rUpdating files:  16% (358/2237)\rUpdating files:  17% (381/2237)\rUpdating files:  18% (403/2237)\rUpdating files:  19% (426/2237)\rUpdating files:  20% (448/2237)\rUpdating files:  21% (470/2237)\rUpdating files:  22% (493/2237)\rUpdating files:  23% (515/2237)\rUpdating files:  24% (537/2237)\rUpdating files:  25% (560/2237)\rUpdating files:  26% (582/2237)\rUpdating files:  27% (604/2237)\rUpdating files:  28% (627/2237)\rUpdating files:  29% (649/2237)\rUpdating files:  30% (672/2237)\rUpdating files:  31% (694/2237)\rUpdating files:  32% (716/2237)\rUpdating files:  33% (739/2237)\rUpdating files:  34% (761/2237)\rUpdating files:  35% (783/2237)\rUpdating files:  36% (806/2237)\rUpdating files:  37% (828/2237)\rUpdating files:  38% (851/2237)\rUpdating files:  39% (873/2237)\rUpdating files:  40% (895/2237)\rUpdating files:  41% (918/2237)\rUpdating files:  42% (940/2237)\rUpdating files:  43% (962/2237)\rUpdating files:  44% (985/2237)\rUpdating files:  45% (1007/2237)\rUpdating files:  46% (1030/2237)\rUpdating files:  47% (1052/2237)\rUpdating files:  48% (1074/2237)\rUpdating files:  49% (1097/2237)\rUpdating files:  50% (1119/2237)\rUpdating files:  51% (1141/2237)\rUpdating files:  52% (1164/2237)\rUpdating files:  53% (1186/2237)\rUpdating files:  54% (1208/2237)\rUpdating files:  55% (1231/2237)\rUpdating files:  56% (1253/2237)\rUpdating files:  57% (1276/2237)\rUpdating files:  58% (1298/2237)\rUpdating files:  59% (1320/2237)\rUpdating files:  60% (1343/2237)\rUpdating files:  61% (1365/2237)\rUpdating files:  62% (1387/2237)\rUpdating files:  63% (1410/2237)\rUpdating files:  64% (1432/2237)\rUpdating files:  65% (1455/2237)\rUpdating files:  66% (1477/2237)\rUpdating files:  67% (1499/2237)\rUpdating files:  68% (1522/2237)\rUpdating files:  69% (1544/2237)\rUpdating files:  70% (1566/2237)\rUpdating files:  71% (1589/2237)\rUpdating files:  72% (1611/2237)\rUpdating files:  73% (1634/2237)\rUpdating files:  74% (1656/2237)\rUpdating files:  75% (1678/2237)\rUpdating files:  76% (1701/2237)\rUpdating files:  77% (1723/2237)\rUpdating files:  78% (1745/2237)\rUpdating files:  79% (1768/2237)\rUpdating files:  80% (1790/2237)\rUpdating files:  81% (1812/2237)\rUpdating files:  82% (1835/2237)\rUpdating files:  83% (1857/2237)\rUpdating files:  84% (1880/2237)\rUpdating files:  85% (1902/2237)\rUpdating files:  86% (1924/2237)\rUpdating files:  87% (1947/2237)\rUpdating files:  88% (1969/2237)\rUpdating files:  89% (1991/2237)\rUpdating files:  90% (2014/2237)\rUpdating files:  91% (2036/2237)\rUpdating files:  92% (2059/2237)\rUpdating files:  93% (2081/2237)\rUpdating files:  94% (2103/2237)\rUpdating files:  95% (2126/2237)\rUpdating files:  96% (2148/2237)\rUpdating files:  97% (2170/2237)\rUpdating files:  98% (2193/2237)\rUpdating files:  99% (2215/2237)\rUpdating files: 100% (2237/2237)\rUpdating files: 100% (2237/2237), done.\nUsing Python 3.13.18 environment at: /tmp/tmpu0dt_2tf/home/.openjarvis/.venv\nResolved 61 packages in 1.48s\n   Building openjarvis @ file:///tmp/tmpu0dt_2tf/home/.openjarvis/src\nDownloading pydantic-core (2.2MiB)\nDownloading pyarrow (52.5MiB)\nDownloading lxml (5.0MiB)\nDownloading numpy (15.0MiB)\nDownloading primp (6.3MiB)\nDownloading pandas (11.4MiB)\nDownloading posthog (1.2MiB)\nDownloading pygments (1.2MiB)\nDownloading hf-xet (4.1MiB)\nDownloading aiohttp (1.8MiB)\nDownloading openai (2.3MiB)\n Downloaded posthog\n Downloaded pygments\n Downloaded aiohttp\n Downloaded pydantic-core\n Downloaded hf-xet\n Downloaded openai\n Downloaded lxml\n Downloaded primp\n      Built openjarvis @ file:///tmp/tmpu0dt_2tf/home/.openjarvis/src\n Downloaded numpy\n Downloaded pandas\n Downloaded pyarrow\nPrepared 59 packages in 1.21s\nInstalled 61 packages in 65ms\n + aiohappyeyeballs==2.7.1\n + aiohttp==3.14.5\n + aiosignal==1.4.0\n + annotated-types==0.8.0\n + anyio==4.16.0\n + attrs==26.1.0\n + certifi==2026.11.20\n + charset-normalizer==3.5.3\n + click==8.5.1\n + croniter==7.0.0\n + datasets==5.2.0\n + ddgs==9.16.1\n + dill==0.4.1\n + distro==1.9.0\n + filelock==4.3.1\n + frozenlist==1.8.0\n + fsspec==2026.9.0\n + h11==0.16.0\n + hf-xet==1.8.0\n + httpcore==1.0.9\n + httpcore2==2.16.2\n + httpx==0.28.1\n + httpx2==2.16.2\n + huggingface-hub==2.5.0\n + idna==3.20\n + jiter==0.19.0\n + lxml==6.1.3\n + markdown-it-py==4.3.0\n + mdurl==0.1.2\n + multidict==7.2.1\n + multiprocess==0.70.19\n + numpy==2.5.5\n + nvidia-ml-py==13.615.71\n + openai==3.60.0\n + openjarvis==1.0.5.dev258+g0cdafab (from file:///tmp/tmpu0dt_2tf/home/.openjarvis/src)\n + packaging==26.4\n + pandas==3.1.1\n + posthog==8.4.0\n + primp==2.0.1\n + propcache==0.5.4\n + psutil==7.2.2\n + pyarrow==26.0.1\n + pydantic==2.14.4\n + pydantic-core==2.50.5\n + pygments==2.21.0\n + python-dateutil==4.0.0\n + python-telegram-bot==22.8\n + pyyaml==6.0.4\n + requests==2.34.2\n + rich==15.0.0\n + sniffio==1.3.1\n + tomlkit==0.15.3\n + tqdm==4.70.1\n + truststore==0.10.5\n + typing-extensions==4.16.0\n + typing-inspection==0.4.5\n + tzdata==2026.6\n + urllib3==2.8.0\n + websockets==17.4\n + xxhash==4.1.0\n + yarl==1.25.1\n\x1b[?2026h\x1b[?25l\x1b[1Gpulling manifest \x1b[K\x1b[?25h\x1b[?2026l\nError: pull model manifest: open /tmp/tmp_ttrq0z_/home/.ollama/id_ed25519: no such file or directory\n"
+333: 2026-11-27T07:36:58.7665131Z 
+334: 2026-11-27T07:36:58.7665297Z ----------------------------------------------------------------------
+335: 2026-11-27T07:36:58.7665630Z Ran 157 tests in 422.556s
+336: 2026-11-27T07:36:58.7665791Z 
+---
+333: 2026-11-27T07:36:58.7665131Z 
+334: 2026-11-27T07:36:58.7665297Z ----------------------------------------------------------------------
+335: 2026-11-27T07:36:58.7665630Z Ran 157 tests in 422.556s
+336: 2026-11-27T07:36:58.7665791Z 
+337: 2026-11-27T07:36:58.7665930Z FAILED (failures=13, errors=6, skipped=14)
+338: 2026-11-27T07:36:58.7714734Z ##[error]Process completed with exit code 1.
+339: 2026-11-27T07:36:58.7760603Z ##[debug]Finishing: Run focused importer tests
+---
+335: 2026-11-27T07:36:58.7665630Z Ran 157 tests in 422.556s
+336: 2026-11-27T07:36:58.7665791Z 
+337: 2026-11-27T07:36:58.7665930Z FAILED (failures=13, errors=6, skipped=14)
+338: 2026-11-27T07:36:58.7714734Z ##[error]Process completed with exit code 1.
+339: 2026-11-27T07:36:58.7760603Z ##[debug]Finishing: Run focused importer tests
+340: 2026-11-27T07:36:58.7784936Z ##[debug]Evaluating condition for step: 'Build ISO'
+341: 2026-11-27T07:36:58.7794180Z ##[debug]Evaluating: success()
+---
