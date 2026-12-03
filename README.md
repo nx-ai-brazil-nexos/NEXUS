@@ -9,6 +9,7 @@ NexusDesktopOS Security Edition is a defensive-focused Debian amd64 desktop with
 - **Security & Privacy / Home & Dev** — Tor, Torsocks, I2P, DNSCrypt Proxy, GPG, KeePassXC, Firefox ESR, Git, and Python. Network privacy services are not started or routed globally by default.
 - **OpenJarvis** — official upstream source is pinned as a Git submodule. The opt-in installer selects the local `chat-simple` preset (no agent tools); the runtime and model remain separate downloads.
 - **Godseye** — upstream source is pinned as a Git submodule, compiled into the ISO, and served with its API helper on loopback. Live feeds require internet access; certain overlays need user-supplied API keys.
+- **Avatar 3D e God's Eye locais** — núcleo holográfico com chat offline (Ollama `qwen2.5:0.5b`) em `http://127.0.0.1:8766` e o build do Godseye servido em `http://127.0.0.1:3001` por serviços systemd, sem Node em execução. Detalhes em [`nexus-os/AVATAR-E-GODSEYE.md`](./nexus-os/AVATAR-E-GODSEYE.md).
 - **Saturn** — local SAT/TSP research benchmark, bundled into the ISO and limited to loopback.
 - **NexusDesktopOS for Windows** — single-click Windows setup in `nexus-setup/NexusDesktopOS-Security-Setup-2026.10.exe`; opens the Security Center, Nexus Workspace, and Windows-capable modules directly on the host.
 - **Kali Hyper-V Launcher** — Windows-only companion in `kali-hyperv-launcher/`, for creating a Kali VM on a Windows Hyper-V host. It is not part of the Linux image.

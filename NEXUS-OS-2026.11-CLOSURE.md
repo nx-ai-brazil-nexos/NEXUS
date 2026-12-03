@@ -67,3 +67,18 @@
   (keyboardputstring não disponível no VBoxManage 7.2.22; usar keyboardputscancode
   ou digitar manualmente na VM).
 - Integração da criptografia login no UI de login do desktop (endpoints já expostos).
+
+## Avatar 3D e God's Eye locais (VM `NEXUS-NEW`)
+- `nexus-os/avatar/`: núcleo holográfico Three.js + chat offline na porta 8766.
+  Respostas locais instantâneas para identidade/status/segurança/globo e modelo
+  `qwen2.5:0.5b` via Ollama para perguntas abertas.
+- `nexus-os/godseye/server.py`: servidor estático stdlib do build de produção do
+  God's Eye (Cesium) na porta 3001, com SPA fallback e MIME corretos.
+- `nexus-os/systemd/`: `nexus-avatar.service` e `open-eye.service` rodando como
+  `Salles`, habilitados no boot; autostart validado após reboot da VM.
+- `nexus-os/install-avatar-godseye.sh`: instala app, build, units, ícones,
+  lançadores, atalhos e integra os links ao dashboard.
+- Validação: `/health` e `/api/status` OK; chat local em 0 ms (resposta rápida)
+  e 8-28 s via modelo; globo renderizando a Terra no Firefox ESR.
+- Capturas: `nexus-avatar-3d.png` e `nexus-gods-eye-3d.png`.
+- Documentação: `nexus-os/AVATAR-E-GODSEYE.md`. Commit: `fbb8c4a3`.
