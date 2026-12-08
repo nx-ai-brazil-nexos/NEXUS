@@ -19,6 +19,7 @@ lb config noauto \
   --security false \
   --binary-images iso-hybrid \
   --debian-installer false \
+  --memtest none \
   --bootappend-live "boot=live components username=nexus hostname=nexus locales=pt_BR.UTF-8 keyboard-layouts=br" \
   --firmware-chroot false \
   --firmware-binary false \
