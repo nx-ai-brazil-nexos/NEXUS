@@ -105,6 +105,26 @@ jobs:
           print(f'Adapted {path} to use rsvg-convert for host-side SVG conversion')
           PY
 
+      - name: Adapt Debian live-build bootlogo handling
+        run: |
+          sudo python3 - <<'PY'
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          path = Path(sys.argv[1] if len(sys.argv) > 1 else '/usr/lib/live/build/lb_binary_syslinux')
+          source = path.read_text(encoding='utf-8')
+          old = '# Hack around the removal of support in gfxboot for reading from outside\n# the bootlogo archive.  This makes customisation harder and is not ideal.\ntmpdir="$(mktemp -d)"\n(cd "$tmpdir" && cpio -i) < ${_TARGET}/bootlogo\ncp -a -f\t${_TARGET}/*.fnt \\\n\t\t${_TARGET}/*.hlp \\\n\t\t${_TARGET}/*.jpg \\\n\t\t${_TARGET}/*.pcx \\\n\t\t${_TARGET}/*.tr \\\n\t\t${_TARGET}/*.cfg \\\n\t\t$(test -e ${_TARGET}/lang && echo ${_TARGET}/lang) \\\n\t\t${_TARGET}/langlist \\\n\t\t"$tmpdir/" || true\n(cd "$tmpdir" && ls -1 | cpio --quiet -o) > ${_TARGET}/bootlogo\nrm -rf "$tmpdir"\n'
+          prefix = 'if [ "${LB_MODE}" = "debian" ] && [ "${LB_SYSLINUX_THEME}" = "live-build" ] && [ ! -e "${_TARGET}/bootlogo" ] && [ ! -L "${_TARGET}/bootlogo" ]; then\n\tprintf \'%s\\n\' \'Skipping Ubuntu gfxboot repack: Debian live-build theme has no bootlogo\'\nelse\n'
+          suffix = '\nfi\n'
+          if source.count(old) != 1 or prefix in source:
+              raise SystemExit('Unsupported or already adapted live-build bootlogo block; no changes made')
+          patched = source.replace(old, prefix + old + suffix, 1)
+          subprocess.run(['sh', '-n'], input=patched, text=True, check=True)
+          path.write_text(patched, encoding='utf-8')
+          print(f'Adapted Debian live-build bootlogo handling in {path}')
+          PY
+
       - name: Run focused importer tests
         run: python3 -m unittest discover -s nexu-builder/tests -v
 
