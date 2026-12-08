@@ -40,7 +40,45 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y debootstrap debian-archive-keyring dctrl-tools git live-build nodejs npm perl \
-            librsvg2-bin qemu-system-x86 squashfs-tools syslinux syslinux-common xorriso
+            isolinux librsvg2-bin qemu-system-x86 squashfs-tools syslinux syslinux-common xorriso
+
+      - name: Adapt live-build ISOLINUX paths
+        run: |
+          sudo python3 - <<'PY'
+          import os
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          # A root other than / is supported only for isolated tests.
+          root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('/')
+          theme = root / 'usr/share/live/build/bootloaders/isolinux'
+          version = lambda name: subprocess.check_output(
+              ['dpkg-query', '-W', '-f=${Version}', name], text=True).strip()
+          if version('isolinux') != version('syslinux-common'):
+              raise SystemExit('isolinux and syslinux-common versions must match')
+          modules = root / 'usr/lib/syslinux/modules/bios'
+          for name in ('ldlinux.c32', 'libcom32.c32', 'libutil.c32', 'vesamenu.c32'):
+              if not (modules / name).is_file():
+                  raise SystemExit(f'Missing BIOS module: {modules / name}')
+          links = (
+              (theme / 'isolinux.bin', '/usr/lib/syslinux/isolinux.bin', root / 'usr/lib/ISOLINUX/isolinux.bin'),
+              (theme / 'vesamenu.c32', '/usr/lib/syslinux/vesamenu.c32', modules / 'vesamenu.c32'),
+          )
+          # Validate the whole mapping before touching either link; reject unfamiliar layouts.
+          for link, legacy, target in links:
+              if not target.is_file():
+                  raise SystemExit(f'Missing bootloader file: {target}')
+              if not link.is_symlink() or os.readlink(link) not in (legacy, str(target)):
+                  raise SystemExit(f'Unexpected live-build link: {link}')
+          for link, legacy, target in links:
+              if os.readlink(link) != str(target):
+                  link.unlink()
+                  link.symlink_to(target)
+              if not link.is_file():
+                  raise SystemExit(f'Unresolved live-build link: {link}')
+              print(f'{link} -> {target}')
+          PY
 
       - name: Adapt live-build SVG conversion
         run: |
