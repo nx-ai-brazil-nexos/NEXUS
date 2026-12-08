@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Validacao da instalacao NEXUS OS em disco vazio (simulacao)."""
-import os
 import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path("/mnt/d/submission.zip/NEXUS")
+ROOT = Path(__file__).resolve().parents[2]
 BOOTSTRAP = ROOT / "nexus-os" / "bootstrap"
 CORE = ROOT / "nexus-os" / "core"
 LANGUAGE = ROOT / "nexus-os" / "language"
@@ -86,7 +85,7 @@ class NexusInstallValidationTests(unittest.TestCase):
 
     def test_install_keyboard_has_commands(self):
         content = (BOOTSTRAP / "nexus-install-keyboard.sh").read_text(encoding="utf-8")
-        self.assertIn("keyboardputstring", content.lower()) or self.assertIn("teclado", content.lower())
+        self.assertTrue("keyboardputstring" in content.lower() or "teclado" in content.lower())
 
     def test_nexus_hostname_configured(self):
         content = (BOOTSTRAP / "nexus-autoinstall.sh").read_text(encoding="utf-8")

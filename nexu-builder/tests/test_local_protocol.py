@@ -2,11 +2,13 @@
 import os
 import sys
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-NEXUS_OS = os.path.join(ROOT, "nexus-os")
-if NEXUS_OS not in sys.path:
-    sys.path.insert(0, NEXUS_OS)
+ROOT = Path(__file__).resolve().parents[2]
+NEXUS_OS = ROOT / "nexus-os"
+if str(NEXUS_OS) not in sys.path:
+    sys.path.insert(0, str(NEXUS_OS))
 
 from core.local_protocol import (
     LoginCrypto,
@@ -20,6 +22,9 @@ from core.local_protocol import (
 class LocalProtocolTests(unittest.TestCase):
     def setUp(self):
         self.crypto = LoginCrypto(os.urandom(32))
+        self.record_event_patcher = patch("core.local_protocol.record_event")
+        self.record_event = self.record_event_patcher.start()
+        self.addCleanup(self.record_event_patcher.stop)
 
     def test_resolve_login_key_ephemeral_default(self):
         key = resolve_login_key("")
