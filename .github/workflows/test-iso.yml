@@ -39,8 +39,13 @@ jobs:
       - name: Install build and QEMU dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y debootstrap debian-archive-keyring dctrl-tools git live-build nodejs npm perl \
-            isolinux librsvg2-bin qemu-system-x86 squashfs-tools syslinux syslinux-common xorriso
+          sudo apt-get install -y debootstrap debian-archive-keyring dctrl-tools genisoimage git live-build nodejs npm perl \
+            isolinux librsvg2-bin qemu-system-x86 squashfs-tools syslinux syslinux-common syslinux-utils xorriso
+          sudo sh -c '
+            for tool in genisoimage isohybrid; do
+              command -v "$tool" || { echo "Missing required host command: $tool" >&2; exit 1; }
+            done
+          '
 
       - name: Adapt live-build ISOLINUX paths
         run: |
