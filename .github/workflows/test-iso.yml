@@ -40,7 +40,32 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y debootstrap debian-archive-keyring dctrl-tools git live-build nodejs npm perl \
-            qemu-system-x86 squashfs-tools syslinux syslinux-common xorriso
+            librsvg2-bin qemu-system-x86 squashfs-tools syslinux syslinux-common xorriso
+
+      - name: Adapt live-build SVG conversion
+        run: |
+          sudo python3 - <<'PY'
+          #!/usr/bin/env python3
+          """Adapt the Ubuntu Noble live-build host syslinux stage to rsvg-convert."""
+          import sys
+          from pathlib import Path
+
+          path = Path(sys.argv[1] if len(sys.argv) > 1 else '/usr/lib/live/build/lb_binary_syslinux')
+          source = path.read_text(encoding='utf-8')
+          changes = (
+              ('if [ ! -e /usr/bin/rsvg ]', 'if [ ! -e /usr/bin/rsvg-convert ]'),
+              ('Echo_error "/usr/bin/rsvg - no such file"', 'Echo_error "/usr/bin/rsvg-convert - no such file"'),
+              ('rsvg --format png --height 480 --width 640 "${_TARGET}/splash.svg" "${_TARGET}/splash.png"',
+               'rsvg-convert --format png --height 480 --width 640 --output "${_TARGET}/splash.png" "${_TARGET}/splash.svg"'),
+          )
+          for old, new in changes:
+              if source.count(old) != 1:
+                  raise SystemExit(f'Unsupported live-build script: expected exactly one occurrence of {old!r}')
+          for old, new in changes:
+              source = source.replace(old, new, 1)
+          path.write_text(source, encoding='utf-8')
+          print(f'Adapted {path} to use rsvg-convert for host-side SVG conversion')
+          PY
 
       - name: Run focused importer tests
         run: python3 -m unittest discover -s nexu-builder/tests -v
