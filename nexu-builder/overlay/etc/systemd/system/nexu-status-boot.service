@@ -1,6 +1,6 @@
 [Unit]
 Description=NEXU-OS boot status summary
-After=multi-user.target docker.service nexus-server.service
+After=live-config.service docker.service nexus-server.service
 
 [Service]
 Type=oneshot
