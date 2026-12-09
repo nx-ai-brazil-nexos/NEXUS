@@ -2,6 +2,7 @@
 # No Kali repositories or unreviewed third-party packages are added.
 live-boot
 live-config
+user-setup
 live-config-systemd
 systemd-sysv
 sudo
