@@ -164,6 +164,10 @@ class LiveBuildAutoConfigTests(ScriptTestCase):
         self.assertIn("--build-with-chroot", args)
         self.assertEqual(args[args.index("--build-with-chroot") + 1], "false")
         self.assertEqual(args[args.index("--mode") + 1], "debian")
+        self.assertEqual(args[args.index("--initsystem") + 1], "systemd")
+        packages = (REPO / "iso/config/package-lists/nexus.list.chroot").read_text().splitlines()
+        for package in ("user-setup", "systemd-sysv", "live-config-systemd", "lightdm", "network-manager"):
+            self.assertIn(package, packages)
         for option, mirror in (
             ("--mirror-bootstrap", "https://deb.debian.org/debian/"),
             ("--mirror-chroot", "https://deb.debian.org/debian/"),
@@ -352,7 +356,9 @@ for arg in "$@"; do
   prev="$arg"
 done
 if [ -n "$log" ]; then
-  printf '%s\\n' "${QEMU_LOG_TEXT-NEXU_STATUS: boot}" > "$log"
+  printf '%s\\n' "${QEMU_LOG_TEXT-NEXU_STATUS: boot
+NEXU_CHECK: user-nexus-present
+NEXU_CHECK: systemd-running}" > "$log"
 fi
 exit "${QEMU_EXIT:-0}"
 """
@@ -399,17 +405,27 @@ class IsoBootHeadlessTests(ScriptTestCase):
         result = self.run_qemu()
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("NEXU_STATUS: boot", result.stdout)
-        self.assertIn("Headless ISO boot status verified.", result.stdout)
+        self.assertIn("Headless ISO boot, nexus account and systemd verified.", result.stdout)
 
     def test_timeout_exit_status_is_accepted(self):
         result = self.run_qemu(QEMU_EXIT="124")
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("Headless ISO boot status verified.", result.stdout)
+        self.assertIn("Headless ISO boot, nexus account and systemd verified.", result.stdout)
 
     def test_missing_boot_status_fails(self):
         result = self.run_qemu(QEMU_LOG_TEXT="")
         self.assertEqual(result.returncode, 1)
         self.assertIn("The ISO did not report the expected boot status over serial.", result.stderr)
+
+    def test_missing_user_fails_even_with_boot_and_systemd(self):
+        result = self.run_qemu(QEMU_LOG_TEXT="NEXU_STATUS: boot\nNEXU_CHECK: systemd-running")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("The nexus account was not confirmed", result.stderr)
+
+    def test_missing_systemd_fails_even_with_boot_and_user(self):
+        result = self.run_qemu(QEMU_LOG_TEXT="NEXU_STATUS: boot\nNEXU_CHECK: user-nexus-present")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("systemd as PID 1 was not confirmed", result.stderr)
 
     def test_qemu_failure_is_propagated(self):
         result = self.run_qemu(QEMU_EXIT="1", QEMU_LOG_TEXT="")
@@ -493,6 +509,18 @@ class NexuStatusScriptTests(ScriptTestCase):
         cgroups = [line for line in lines if line.startswith("CGROUPS: ")]
         self.assertEqual(len(cgroups), 1)
         self.assertIn(cgroups[0], ("CGROUPS: mounted", "CGROUPS: unavailable"))
+
+    def test_reports_nexus_account_present(self):
+        self.write_stub("getent", 'test "$1" = passwd && test "$2" = nexus')
+        result = self.run_status()
+        self.assertIn("NEXU_CHECK: user-nexus-present", result.stdout.splitlines())
+        self.assertNotIn("NEXU_CHECK: user-nexus-missing", result.stdout.splitlines())
+
+    def test_reports_nexus_account_missing(self):
+        self.write_stub("getent", 'exit 2')
+        result = self.run_status()
+        self.assertIn("NEXU_CHECK: user-nexus-missing", result.stdout.splitlines())
+        self.assertNotIn("NEXU_CHECK: user-nexus-present", result.stdout.splitlines())
 
     def test_reports_docker_as_unavailable(self):
         result = self.run_status(docker_rc="1")
