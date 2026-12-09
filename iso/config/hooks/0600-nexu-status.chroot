@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+[ -x /usr/local/bin/nexu-status.sh ] || { echo "Missing status reporter" >&2; exit 1; }
+init=$(readlink -f /sbin/init)
+case "$init" in
+    */systemd/systemd) systemctl --root=/ enable nexu-status-boot.service ;;
+    *)
+        if [ "$(dpkg-query -W -f='${Status}' sysvinit-core 2>/dev/null || true)" != 'install ok installed' ]; then
+            echo "Unsupported init: $init" >&2
+            exit 1
+        fi
+        update-rc.d nexu-status-boot defaults ;;
+esac

@@ -6,7 +6,9 @@ printf 'Host: %s\n' "$(hostname)"
 printf 'Kernel: %s\n' "$(uname -r)"
 
 for service in docker postgresql nexus-server nexus-avatar open-jarvis open-eye; do
-    if systemctl is-active --quiet "$service.service"; then
+    if [ ! -d /run/systemd/system ]; then
+        printf 'SERVICE %s: unknown (non-systemd init)\n' "$service"
+    elif systemctl is-active --quiet "$service.service"; then
         printf 'SERVICE %s: active\n' "$service"
     else
         printf 'SERVICE %s: inactive\n' "$service"

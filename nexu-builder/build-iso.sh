@@ -74,6 +74,7 @@ install -D -m 0755 "$BUILDER_DIR/overlay/usr/local/bin/nexu-status.sh" \
 install -D -m 0644 "$PROJECT_ROOT/nexus-os/ui/dragon-mage.svg" \
     "$ISO_DIR/config/includes.chroot/usr/share/icons/hicolor/scalable/apps/nexus-dragon-mage.svg"
 cp "$BUILDER_DIR/hooks/0500-nexus-services.hook.chroot" "$ISO_DIR/config/hooks/live/"
+chmod 0755 "$ISO_DIR/config/includes.chroot/etc/init.d/nexu-status-boot"
 chmod 0755 "$ISO_DIR/config/hooks/live/0500-nexus-services.hook.chroot"
 
 NEXU_BUILD_WRAPPED=1

@@ -1,0 +1,16 @@
+#!/bin/sh
+### BEGIN INIT INFO
+# Provides:          nexu-status-boot
+# Required-Start:    $local_fs
+# Required-Stop:
+# Default-Start:     2 3 4 5
+# Default-Stop:
+# Short-Description: Report NEXU boot status
+### END INIT INFO
+set -eu
+case "${1:-}" in
+ start) /usr/local/bin/nexu-status.sh > /dev/console 2>&1 ;;
+ stop) : ;;
+ restart|force-reload) /usr/local/bin/nexu-status.sh > /dev/console 2>&1 ;;
+ *) echo "Usage: $0 {start|stop|restart|force-reload}" >&2; exit 2 ;;
+esac

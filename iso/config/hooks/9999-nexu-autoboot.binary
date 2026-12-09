@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cfg=binary/isolinux/isolinux.cfg
+live=binary/isolinux/live.cfg
+[ -f "$cfg" ] && [ -f "$live" ] || { echo "Missing ISOLINUX configuration" >&2; exit 1; }
+label=$(awk 'tolower($1)=="label" && $2 ~ /^live-/ && $2 !~ /-failsafe$/ { print $2; exit }' "$live")
+[ -n "$label" ] || { echo "Missing normal Live boot entry" >&2; exit 1; }
+# TIMEOUT is in tenths of a second. ONTIMEOUT avoids an ambiguous menu default.
+tmp=$(mktemp "${cfg}.XXXXXX")
+trap 'rm -f "$tmp"' EXIT HUP INT TERM
+awk 'tolower($1)!="timeout" && tolower($1)!="ontimeout" { print }' "$cfg" > "$tmp"
+printf 'timeout 50\nontimeout %s\n' "$label" >> "$tmp"
+cat "$tmp" > "$cfg"

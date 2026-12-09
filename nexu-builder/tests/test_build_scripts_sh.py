@@ -483,8 +483,12 @@ class NexuStatusScriptTests(ScriptTestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         lines = result.stdout.splitlines()
         self.assertEqual(lines[0], "NEXU_STATUS: boot")
-        self.assertIn("SERVICE docker: active", lines)
-        self.assertIn("SERVICE postgresql: inactive", lines)
+        if Path("/run/systemd/system").is_dir():
+            self.assertIn("SERVICE docker: active", lines)
+            self.assertIn("SERVICE postgresql: inactive", lines)
+        else:
+            self.assertIn("SERVICE docker: unknown (non-systemd init)", lines)
+            self.assertIn("SERVICE postgresql: unknown (non-systemd init)", lines)
         self.assertIn("DOCKER: ready", lines)
         cgroups = [line for line in lines if line.startswith("CGROUPS: ")]
         self.assertEqual(len(cgroups), 1)
