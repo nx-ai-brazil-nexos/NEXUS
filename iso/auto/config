@@ -6,6 +6,7 @@ lb config noauto \
   --ignore-system-defaults \
   --build-with-chroot false \
   --mode debian \
+  --initsystem systemd \
   --distribution bookworm \
   --mirror-bootstrap "https://deb.debian.org/debian/" \
   --mirror-chroot "https://deb.debian.org/debian/" \
