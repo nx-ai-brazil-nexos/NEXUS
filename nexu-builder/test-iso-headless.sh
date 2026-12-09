@@ -31,4 +31,12 @@ if ! grep -q 'NEXU_STATUS: boot' "$log"; then
     echo "The ISO did not report the expected boot status over serial." >&2
     exit 1
 fi
-echo "Headless ISO boot status verified."
+if ! grep -q 'NEXU_CHECK: user-nexus-present' "$log"; then
+    echo "The nexus account was not confirmed over serial." >&2
+    exit 1
+fi
+if ! grep -q 'NEXU_CHECK: systemd-running' "$log"; then
+    echo "systemd as PID 1 was not confirmed over serial." >&2
+    exit 1
+fi
+echo "Headless ISO boot, nexus account and systemd verified."
